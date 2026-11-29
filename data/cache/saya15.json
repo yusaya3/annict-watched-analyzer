@@ -1,7 +1,7 @@
 {
   "username": "saya15",
-  "fetchedAt": "2026-11-25T02:54:39.439Z",
-  "count": 814,
+  "fetchedAt": "2026-11-29T00:11:17.694Z",
+  "count": 815,
   "animes": [
     {
       "id": "10404",
@@ -40,7 +40,7 @@
     },
     {
       "id": "12433",
-      "title": "ヤマトよ永遠に REBEL3199 第七章",
+      "title": "ヤマトよ永遠に REBEL3199 第七章 虹色の輪廻",
       "image": "https://image.annict.com/uEBn6dgys8AXTFkfY-S4sORhldgvcBEQ9ihl-o5nqzI/s:220:293/plain/s3://annict-user-contents/shrine/workimage/8938/image/master-7243c2926c6c0808f0c2eca7d50e3cf9.jpg@webp",
       "season": "2026年秋",
       "url": "https://annict.com/works/12433"
@@ -4286,6 +4286,13 @@
       "image": "https://image.annict.com/rMZBi_coJvYMGX3OhAgxAtomz0arK7DWYU4L4u2VTS8/s:220:293/plain/s3://annict-user-contents/shrine/workimage/551/image/master-bb6a3e19b7940d2725d06ad3f40a51ad.jpg@webp",
       "season": "2014年秋",
       "url": "https://annict.com/works/4141"
+    },
+    {
+      "id": "4211",
+      "title": "楽園追放 -Expelled From Paradise-",
+      "image": "https://image.annict.com/TXP9LlphOLUMMPM0mMz16522V2O1_jytAnYIphFeGGs/s:220:293/plain/s3://annict-user-contents/shrine/workimage/557/image/master-a004686d40fe0750c31430b9ccd3b898.jpg@webp",
+      "season": "2014年秋",
+      "url": "https://annict.com/works/4211"
     },
     {
       "id": "4174",
