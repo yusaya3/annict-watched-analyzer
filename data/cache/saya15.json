@@ -1,7 +1,7 @@
 {
   "username": "saya15",
-  "fetchedAt": "2026-11-29T00:11:17.694Z",
-  "count": 815,
+  "fetchedAt": "2026-11-30T01:02:00.414Z",
+  "count": 816,
   "animes": [
     {
       "id": "10404",
@@ -23,6 +23,13 @@
       "image": "https://image.annict.com/jFys4qcRUD0TQJ_8JhbydyZ9zmbQOXsl20Tr4_y8Qvw/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13803/image/master-4081cccdb0641bc8dc9f3d22028152d3.jpg@webp",
       "season": "2026年秋",
       "url": "https://annict.com/works/17108"
+    },
+    {
+      "id": "12473",
+      "title": "楽園追放 心のレゾナンス",
+      "image": "https://image.annict.com/Y2BCjiYns1_R9cESQVYCi6XYciu2ddIsFFtWRletBU0/s:220:293/plain/s3://annict-user-contents/shrine/workimage/8970/image/master-f7f7bc823b169310e9ef297f26d22227.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/12473"
     },
     {
       "id": "16716",
@@ -4456,18 +4463,18 @@
       "url": "https://annict.com/works/3976"
     },
     {
-      "id": "3982",
-      "title": "メカクシティアクターズ",
-      "image": "https://image.annict.com/f2RT9DHflMAHfEIDuclclMYnlzFYumXjZtnjbw4FraU/s:220:293/plain/s3://annict-user-contents/shrine/workimage/202/image/master-afb62d17de0c71568c8a708cd857ace2.jpg@webp",
-      "season": "2014年春",
-      "url": "https://annict.com/works/3982"
-    },
-    {
       "id": "4070",
       "title": "名探偵コナン 異次元の狙撃手",
       "image": "https://image.annict.com/G_-wXhwRElt51ZQ0TtY4uY-poZ4rd3t8_E2UYHNrpao/s:220:293/plain/s3://annict-user-contents/shrine/workimage/199/image/master-8cdfe08d4185f617a78b928b3123edc9.jpg@webp",
       "season": "2014年春",
       "url": "https://annict.com/works/4070"
+    },
+    {
+      "id": "3982",
+      "title": "メカクシティアクターズ",
+      "image": "https://image.annict.com/f2RT9DHflMAHfEIDuclclMYnlzFYumXjZtnjbw4FraU/s:220:293/plain/s3://annict-user-contents/shrine/workimage/202/image/master-afb62d17de0c71568c8a708cd857ace2.jpg@webp",
+      "season": "2014年春",
+      "url": "https://annict.com/works/3982"
     },
     {
       "id": "4003",

@@ -1,7 +1,7 @@
 {
   "username": "tmist",
-  "fetchedAt": "2026-11-24T04:10:10.791Z",
-  "count": 537,
+  "fetchedAt": "2026-11-30T01:02:14.848Z",
+  "count": 538,
   "animes": [
     {
       "id": "9236",
@@ -16,6 +16,13 @@
       "image": "https://image.annict.com/jFys4qcRUD0TQJ_8JhbydyZ9zmbQOXsl20Tr4_y8Qvw/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13803/image/master-4081cccdb0641bc8dc9f3d22028152d3.jpg@webp",
       "season": "2026年秋",
       "url": "https://annict.com/works/17108"
+    },
+    {
+      "id": "12473",
+      "title": "楽園追放 心のレゾナンス",
+      "image": "https://image.annict.com/Y2BCjiYns1_R9cESQVYCi6XYciu2ddIsFFtWRletBU0/s:220:293/plain/s3://annict-user-contents/shrine/workimage/8970/image/master-f7f7bc823b169310e9ef297f26d22227.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/12473"
     },
     {
       "id": "16294",
@@ -426,7 +433,7 @@
     {
       "id": "10985",
       "title": "Fate/strange Fake",
-      "image": "https://image.annict.com/p361UKi0TuQX6dYAHAwpa0KUoevo0J0p-0f8TDdhRQw/s:220:293/plain/s3://annict-user-contents/shrine/workimage/7421/image/master-846f80e0ca7f09efe1bbdd622b0ad22f.jpg@webp",
+      "image": "https://image.annict.com/QcRva5I2eyrhqIi2neOHsGKNeGG_J5uTQzGB-BpMfCI/s:220:293/plain/s3://annict-user-contents/shrine/workimage/7421/image/master-688f8be824b145f5178f38c4d3f5b00d.jpg@webp",
       "season": "2026年冬",
       "url": "https://annict.com/works/10985"
     },
@@ -676,18 +683,18 @@
       "url": "https://annict.com/works/13808"
     },
     {
-      "id": "16511",
-      "title": "ある日、お姫様になってしまった件について",
-      "image": "https://image.annict.com/FVHUVnaX_oLu7o7tqybab4v13ICf5s3AW36fwuh4-KY/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13165/image/master-251213859229e7a27421bef1e13f9912.jpg@webp",
-      "season": "2025年秋",
-      "url": "https://annict.com/works/16511"
-    },
-    {
       "id": "16509",
       "title": "藤本タツキ 17-26",
       "image": "https://image.annict.com/LIuClDMSRFiTnuXbpeZG6t2WXd5xTjfmJv5sAW8Ravs/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13163/image/master-d28ec527f07f073626de71847461775b.jpg@webp",
       "season": "2025年秋",
       "url": "https://annict.com/works/16509"
+    },
+    {
+      "id": "16511",
+      "title": "ある日、お姫様になってしまった件について",
+      "image": "https://image.annict.com/FVHUVnaX_oLu7o7tqybab4v13ICf5s3AW36fwuh4-KY/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13165/image/master-251213859229e7a27421bef1e13f9912.jpg@webp",
+      "season": "2025年秋",
+      "url": "https://annict.com/works/16511"
     },
     {
       "id": "15109",
@@ -949,18 +956,18 @@
       "url": "https://annict.com/works/13728"
     },
     {
-      "id": "13688",
-      "title": "地獄先生ぬ〜べ〜 (2025)",
-      "image": "https://image.annict.com/qb7oju0nYj1KzTehelEZ6IO_1bR-fyu0NGzAEKOAUv4/s:220:293/plain/s3://annict-user-contents/shrine/workimage/10486/image/master-ccb47a0428dab5f836aacd13709993c8.jpg@webp",
-      "season": "2025年夏",
-      "url": "https://annict.com/works/13688"
-    },
-    {
       "id": "15000",
       "title": "ぷにるはかわいいスライム 第2期",
       "image": "https://image.annict.com/C1ww8CMvVoQZCnaG4EXLJHwP-eZY8cDOIHxe-QVdz1g/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11642/image/master-afa6dd46f0fffeeb543cf3445605c86b.jpg@webp",
       "season": "2025年夏",
       "url": "https://annict.com/works/15000"
+    },
+    {
+      "id": "13688",
+      "title": "地獄先生ぬ〜べ〜 (2025)",
+      "image": "https://image.annict.com/qb7oju0nYj1KzTehelEZ6IO_1bR-fyu0NGzAEKOAUv4/s:220:293/plain/s3://annict-user-contents/shrine/workimage/10486/image/master-ccb47a0428dab5f836aacd13709993c8.jpg@webp",
+      "season": "2025年夏",
+      "url": "https://annict.com/works/13688"
     },
     {
       "id": "15292",
@@ -984,18 +991,18 @@
       "url": "https://annict.com/works/14296"
     },
     {
-      "id": "15115",
-      "title": "不思議の国でアリスと -Dive in Wonderland-",
-      "image": "https://image.annict.com/bpGRNn5rpGuYGfXNVemEMujT8uwJBR-DNJcJYs7Vu1Y/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11780/image/master-07f82762ee37b0f65dc4fcf9fd0f06b9.jpg@webp",
-      "season": "2025年夏",
-      "url": "https://annict.com/works/15115"
-    },
-    {
       "id": "15395",
       "title": "人妻の唇は缶チューハイの味がして",
       "image": "https://image.annict.com/aFqLf9z3oM9-phyzplShfkywYoqNppAcWmb8zkRcTRg/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12003/image/master-816b94dd747753a7cc308c26b40c166c.jpg@webp",
       "season": "2025年夏",
       "url": "https://annict.com/works/15395"
+    },
+    {
+      "id": "15115",
+      "title": "不思議の国でアリスと -Dive in Wonderland-",
+      "image": "https://image.annict.com/bpGRNn5rpGuYGfXNVemEMujT8uwJBR-DNJcJYs7Vu1Y/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11780/image/master-07f82762ee37b0f65dc4fcf9fd0f06b9.jpg@webp",
+      "season": "2025年夏",
+      "url": "https://annict.com/works/15115"
     },
     {
       "id": "15116",
@@ -1292,18 +1299,18 @@
       "url": "https://annict.com/works/12566"
     },
     {
-      "id": "14785",
-      "title": "RINGING FATE",
-      "image": "https://image.annict.com/1RzsrzGm7qiVCiO22K0Hk6m0LWauV9VqDlOddi0tyaQ/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11356/image/master-459e0dcabc90a6e2e955c56173f7b7be.jpg@webp",
-      "season": "2025年冬",
-      "url": "https://annict.com/works/14785"
-    },
-    {
       "id": "14897",
       "title": "ツインズひなひま",
       "image": "https://image.annict.com/Io38x1c1owV78DgV7fsxcZFem5NV1eo64NPRhJyhmh4/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11527/image/master-cf57bb943bbdcd1b84c70b1449023dd6.jpg@webp",
       "season": "2025年冬",
       "url": "https://annict.com/works/14897"
+    },
+    {
+      "id": "14785",
+      "title": "RINGING FATE",
+      "image": "https://image.annict.com/1RzsrzGm7qiVCiO22K0Hk6m0LWauV9VqDlOddi0tyaQ/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11356/image/master-459e0dcabc90a6e2e955c56173f7b7be.jpg@webp",
+      "season": "2025年冬",
+      "url": "https://annict.com/works/14785"
     },
     {
       "id": "10074",
@@ -1775,18 +1782,18 @@
       "url": "https://annict.com/works/10656"
     },
     {
-      "id": "11249",
-      "title": "ワンルーム、日当たり普通、天使つき。",
-      "image": "https://image.annict.com/gfiNkxDuWFh-VjqB1ly2-gzxzXcACL41t7GMoi1T5q0/s:220:293/plain/s3://annict-user-contents/shrine/workimage/7592/image/master-6ba1cd2fee2d63965570a7bb84b7288e.jpg@webp",
-      "season": "2024年春",
-      "url": "https://annict.com/works/11249"
-    },
-    {
       "id": "10259",
       "title": "夜桜さんちの大作戦",
       "image": "https://image.annict.com/pOM0VY8cnW2g6UxNXZi7jDA_jO9YoKLtMyy2c1aqQe4/s:220:293/plain/s3://annict-user-contents/shrine/workimage/6943/image/master-e3bc9ab11513363eb59eb1cd40b9174c.jpg@webp",
       "season": "2024年春",
       "url": "https://annict.com/works/10259"
+    },
+    {
+      "id": "11249",
+      "title": "ワンルーム、日当たり普通、天使つき。",
+      "image": "https://image.annict.com/gfiNkxDuWFh-VjqB1ly2-gzxzXcACL41t7GMoi1T5q0/s:220:293/plain/s3://annict-user-contents/shrine/workimage/7592/image/master-6ba1cd2fee2d63965570a7bb84b7288e.jpg@webp",
+      "season": "2024年春",
+      "url": "https://annict.com/works/11249"
     },
     {
       "id": "12298",

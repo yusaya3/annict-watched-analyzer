@@ -1,7 +1,7 @@
 {
   "username": "hanu",
-  "fetchedAt": "2026-11-26T02:00:35.787Z",
-  "count": 580,
+  "fetchedAt": "2026-11-30T01:02:07.287Z",
+  "count": 581,
   "animes": [
     {
       "id": "10404",
@@ -494,18 +494,18 @@
       "url": "https://annict.com/works/16487"
     },
     {
-      "id": "15885",
-      "title": "カナン様はあくまでチョロい",
-      "image": "https://image.annict.com/XWHZimKuCj-vcLLQwC1X15Bgjb3n14nZRWJ56CHZVNM/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12483/image/master-42cac70a14628a1d821bc4cb39825b16.jpg@webp",
-      "season": "2026年春",
-      "url": "https://annict.com/works/15885"
-    },
-    {
       "id": "16485",
       "title": "LIAR GAME -ライアーゲーム-",
       "image": "https://image.annict.com/rS5mhR1V8RjuDajhhRln3gv3Je5a9oc6GUpsIYPY9uQ/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13137/image/master-8adaa6e9720ca77f76a44c962864b801.jpg@webp",
       "season": "2026年春",
       "url": "https://annict.com/works/16485"
+    },
+    {
+      "id": "15885",
+      "title": "カナン様はあくまでチョロい",
+      "image": "https://image.annict.com/XWHZimKuCj-vcLLQwC1X15Bgjb3n14nZRWJ56CHZVNM/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12483/image/master-42cac70a14628a1d821bc4cb39825b16.jpg@webp",
+      "season": "2026年春",
+      "url": "https://annict.com/works/15885"
     },
     {
       "id": "16160",
@@ -599,18 +599,18 @@
       "url": "https://annict.com/works/16024"
     },
     {
-      "id": "15393",
-      "title": "レプリカだって、恋をする。",
-      "image": "https://image.annict.com/iogSQP1WxnzidVrngf6frrkh0a-JWDAdgu7Rfm9qGsk/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12000/image/master-205a385f0a6f83be7ed459323a38aa82.jpg@webp",
-      "season": "2026年春",
-      "url": "https://annict.com/works/15393"
-    },
-    {
       "id": "14109",
       "title": "姫騎士は蛮族の嫁",
       "image": "https://image.annict.com/BFDN4kUPjaCrqwyvJ6ZtkFDRRhkrIRAk_wfOZOYta1o/s:220:293/plain/s3://annict-user-contents/shrine/workimage/10923/image/master-392483184b21a605afce1d75d1dd8b9c.jpg@webp",
       "season": "2026年春",
       "url": "https://annict.com/works/14109"
+    },
+    {
+      "id": "15393",
+      "title": "レプリカだって、恋をする。",
+      "image": "https://image.annict.com/iogSQP1WxnzidVrngf6frrkh0a-JWDAdgu7Rfm9qGsk/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12000/image/master-205a385f0a6f83be7ed459323a38aa82.jpg@webp",
+      "season": "2026年春",
+      "url": "https://annict.com/works/15393"
     },
     {
       "id": "16264",
@@ -874,7 +874,7 @@
     {
       "id": "10985",
       "title": "Fate/strange Fake",
-      "image": "https://image.annict.com/p361UKi0TuQX6dYAHAwpa0KUoevo0J0p-0f8TDdhRQw/s:220:293/plain/s3://annict-user-contents/shrine/workimage/7421/image/master-846f80e0ca7f09efe1bbdd622b0ad22f.jpg@webp",
+      "image": "https://image.annict.com/QcRva5I2eyrhqIi2neOHsGKNeGG_J5uTQzGB-BpMfCI/s:220:293/plain/s3://annict-user-contents/shrine/workimage/7421/image/master-688f8be824b145f5178f38c4d3f5b00d.jpg@webp",
       "season": "2026年冬",
       "url": "https://annict.com/works/10985"
     },
@@ -1705,18 +1705,18 @@
       "url": "https://annict.com/works/13811"
     },
     {
-      "id": "13593",
-      "title": "クレバテス-魔獣の王と赤子と屍の勇者-",
-      "image": "https://image.annict.com/LvlcGvZAJcZc_Y2boHG3ExedcsO5fDnO8bJwA5tAVEA/s:220:293/plain/s3://annict-user-contents/shrine/workimage/10373/image/master-519dd3582bbd69361e57999ede7a7196.jpg@webp",
-      "season": "2025年夏",
-      "url": "https://annict.com/works/13593"
-    },
-    {
       "id": "12927",
       "title": "桃源暗鬼",
       "image": "https://image.annict.com/w1auegNECs4HXyuUiVplxWoM3egebwedOTg9rYkxHYM/s:220:293/plain/s3://annict-user-contents/shrine/workimage/9604/image/master-01aa748ca1763307bcba1a7c1c5c3734.jpg@webp",
       "season": "2025年夏",
       "url": "https://annict.com/works/12927"
+    },
+    {
+      "id": "13593",
+      "title": "クレバテス-魔獣の王と赤子と屍の勇者-",
+      "image": "https://image.annict.com/LvlcGvZAJcZc_Y2boHG3ExedcsO5fDnO8bJwA5tAVEA/s:220:293/plain/s3://annict-user-contents/shrine/workimage/10373/image/master-519dd3582bbd69361e57999ede7a7196.jpg@webp",
+      "season": "2025年夏",
+      "url": "https://annict.com/works/13593"
     },
     {
       "id": "10986",
@@ -1859,18 +1859,18 @@
       "url": "https://annict.com/works/14894"
     },
     {
-      "id": "15115",
-      "title": "不思議の国でアリスと -Dive in Wonderland-",
-      "image": "https://image.annict.com/bpGRNn5rpGuYGfXNVemEMujT8uwJBR-DNJcJYs7Vu1Y/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11780/image/master-07f82762ee37b0f65dc4fcf9fd0f06b9.jpg@webp",
-      "season": "2025年夏",
-      "url": "https://annict.com/works/15115"
-    },
-    {
       "id": "15395",
       "title": "人妻の唇は缶チューハイの味がして",
       "image": "https://image.annict.com/aFqLf9z3oM9-phyzplShfkywYoqNppAcWmb8zkRcTRg/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12003/image/master-816b94dd747753a7cc308c26b40c166c.jpg@webp",
       "season": "2025年夏",
       "url": "https://annict.com/works/15395"
+    },
+    {
+      "id": "15115",
+      "title": "不思議の国でアリスと -Dive in Wonderland-",
+      "image": "https://image.annict.com/bpGRNn5rpGuYGfXNVemEMujT8uwJBR-DNJcJYs7Vu1Y/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11780/image/master-07f82762ee37b0f65dc4fcf9fd0f06b9.jpg@webp",
+      "season": "2025年夏",
+      "url": "https://annict.com/works/15115"
     },
     {
       "id": "16164",
@@ -4055,6 +4055,13 @@
       "image": "https://image.annict.com/Pzv5si8VSFWyqSTRNGpS1NHmI1qVw61Qo9WkmgMmvnY/s:220:293/plain/s3://annict-user-contents/shrine/workimage/329/image/master-ac75fceda32e73b2a903ee2fb79ad880.jpg@webp",
       "season": "2006年春",
       "url": "https://annict.com/works/1757"
+    },
+    {
+      "id": "1503",
+      "title": "なるたる",
+      "image": "https://image.annict.com/NdTYo9X5WRCiVO8jam3Ast0i2UkSdHiNea55tFTUYoA/s:220:293/plain/s3://annict-user-contents/shrine/workimage/1708/image/master-e275a22438ccdff72c5c2ca264e0da12.jpg@webp",
+      "season": "2003年夏",
+      "url": "https://annict.com/works/1503"
     },
     {
       "id": "892",

@@ -164241,5 +164241,101 @@
     "studios": [
       "サテライト"
     ]
+  },
+  "楽園追放 心のレゾナンス": {
+    "genres": [
+      "Action",
+      "Mecha",
+      "Sci-Fi"
+    ],
+    "tags": [
+      {
+        "name": "Full CGI",
+        "rank": 79
+      },
+      {
+        "name": "Robots",
+        "rank": 79
+      },
+      {
+        "name": "Primarily Female Cast",
+        "rank": 79
+      },
+      {
+        "name": "Female Protagonist",
+        "rank": 79
+      }
+    ],
+    "studios": [
+      "東映アニメーション"
+    ]
+  },
+  "なるたる": {
+    "genres": [
+      "Drama",
+      "Horror",
+      "Supernatural"
+    ],
+    "tags": [
+      {
+        "name": "Bullying",
+        "rank": 85
+      },
+      {
+        "name": "Primarily Female Cast",
+        "rank": 79
+      },
+      {
+        "name": "Terrorism",
+        "rank": 79
+      },
+      {
+        "name": "Urban Fantasy",
+        "rank": 79
+      },
+      {
+        "name": "Seinen",
+        "rank": 79
+      },
+      {
+        "name": "Female Protagonist",
+        "rank": 75
+      },
+      {
+        "name": "Tragedy",
+        "rank": 66
+      },
+      {
+        "name": "Military",
+        "rank": 60
+      },
+      {
+        "name": "Gore",
+        "rank": 60
+      },
+      {
+        "name": "Kuudere",
+        "rank": 60
+      },
+      {
+        "name": "Kaiju",
+        "rank": 60
+      },
+      {
+        "name": "Denpa",
+        "rank": 60
+      },
+      {
+        "name": "Femboy",
+        "rank": 60
+      },
+      {
+        "name": "Transgender",
+        "rank": 26
+      }
+    ],
+    "studios": [
+      "Planet"
+    ]
   }
 }
