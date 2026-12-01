@@ -1,7 +1,7 @@
 {
   "username": "saya15",
-  "fetchedAt": "2026-11-30T01:02:00.414Z",
-  "count": 816,
+  "fetchedAt": "2026-12-01T08:49:05.360Z",
+  "count": 818,
   "animes": [
     {
       "id": "10404",
@@ -39,11 +39,25 @@
       "url": "https://annict.com/works/16716"
     },
     {
+      "id": "16294",
+      "title": "GROTESQQQUE -グロテスク-",
+      "image": "https://image.annict.com/P-ibcUW112ITRCJa5LGNUuJZvgzmd77G5QvcMSkWsLs/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14817/image/master-56ce3f39ed76a7bc30ba27c1d65c9b07.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/16294"
+    },
+    {
       "id": "16454",
       "title": "BanG Dream! Ave Mujica prima aurora",
       "image": "https://image.annict.com/HRL2v_aBUq1_ncMccZy7cMu4PG89wlU7Oh5JTqqmoy8/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13721/image/master-732a8b5a667c048bb3e3a7f7e8fa8949.jpg@webp",
       "season": "2026年秋",
       "url": "https://annict.com/works/16454"
+    },
+    {
+      "id": "17039",
+      "title": "装甲騎兵ボトムズ 灰色の魔女",
+      "image": "https://image.annict.com/wVdLNpMS8-_UPVNx7Se81u1Npxa_hKtE09EUUggjWBo/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13731/image/master-6e9c726b5c869402a7baf196ea3dbcc8.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/17039"
     },
     {
       "id": "12433",
