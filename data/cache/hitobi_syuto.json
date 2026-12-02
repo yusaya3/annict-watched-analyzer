@@ -1,7 +1,7 @@
 {
   "username": "hitobi_syuto",
-  "fetchedAt": "2026-11-10T01:50:56.283Z",
-  "count": 969,
+  "fetchedAt": "2026-12-02T15:24:18.866Z",
+  "count": 970,
   "animes": [
     {
       "id": "17108",
@@ -95,13 +95,6 @@
       "url": "https://annict.com/works/15724"
     },
     {
-      "id": "13010",
-      "title": "さよならララ",
-      "image": "https://image.annict.com/gOOkVwPu2Z7_A9uFiIHev_Kuwbg-rJizf-MoG1mLKok/s:220:293/plain/s3://annict-user-contents/shrine/workimage/9712/image/master-4576dceb2e4fe441fc3a6745edd45cb5.jpg@webp",
-      "season": "2026年夏",
-      "url": "https://annict.com/works/13010"
-    },
-    {
       "id": "16658",
       "title": "君のことが大大大大大好きな100人の彼女 第3期",
       "image": "https://image.annict.com/PqyM5IkpYczSqsUxlZQO1I5gCTjU3Ed1AK1fqLTKN_E/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13305/image/master-cb1a9e417df5b915fdaadada0f404589.jpg@webp",
@@ -109,11 +102,11 @@
       "url": "https://annict.com/works/16658"
     },
     {
-      "id": "16714",
-      "title": "透明な夜に駆ける君と、目に見えない恋をした。",
-      "image": "https://image.annict.com/iIyJyoUC_Sd0rOMzwyu5Y3nW-e3qW_XhlE1FWAzXmBw/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13365/image/master-017e6ac7967bb9d006452c1b5392e58f.jpg@webp",
+      "id": "13010",
+      "title": "さよならララ",
+      "image": "https://image.annict.com/gOOkVwPu2Z7_A9uFiIHev_Kuwbg-rJizf-MoG1mLKok/s:220:293/plain/s3://annict-user-contents/shrine/workimage/9712/image/master-4576dceb2e4fe441fc3a6745edd45cb5.jpg@webp",
       "season": "2026年夏",
-      "url": "https://annict.com/works/16714"
+      "url": "https://annict.com/works/13010"
     },
     {
       "id": "16571",
@@ -121,6 +114,13 @@
       "image": "https://image.annict.com/o_6QGjj1sNFec2e_T_ViXlm2uWUI9QkqpRXcYMFKzfM/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13237/image/master-b1ac0954fec2ddaa0fdc8a2bae8960ed.jpg@webp",
       "season": "2026年夏",
       "url": "https://annict.com/works/16571"
+    },
+    {
+      "id": "16714",
+      "title": "透明な夜に駆ける君と、目に見えない恋をした。",
+      "image": "https://image.annict.com/iIyJyoUC_Sd0rOMzwyu5Y3nW-e3qW_XhlE1FWAzXmBw/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13365/image/master-017e6ac7967bb9d006452c1b5392e58f.jpg@webp",
+      "season": "2026年夏",
+      "url": "https://annict.com/works/16714"
     },
     {
       "id": "16677",
@@ -158,18 +158,18 @@
       "url": "https://annict.com/works/16856"
     },
     {
-      "id": "11193",
-      "title": "転校先の清楚可憐な美少女が、昔男子と思って一緒に遊んだ幼馴染だった件",
-      "image": "https://image.annict.com/zEQOZ1o5hwee-HNwTox_rDrmFKcYzEMkW6YJpgb0-bk/s:220:293/plain/s3://annict-user-contents/shrine/workimage/7557/image/master-5fc4fae4aea12c92792702557bdd7a65.jpg@webp",
-      "season": "2026年夏",
-      "url": "https://annict.com/works/11193"
-    },
-    {
       "id": "16606",
       "title": "ここは俺に任せて先に行けと言ってから10年がたったら伝説になっていた。",
       "image": "https://image.annict.com/QHkUjsvvh3YNIm5BfkCmsyGS9O_NCL_8GQcg_cqk9eY/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13261/image/master-1ac47c141a5c2f34019c8b0813a85e9d.jpg@webp",
       "season": "2026年夏",
       "url": "https://annict.com/works/16606"
+    },
+    {
+      "id": "11193",
+      "title": "転校先の清楚可憐な美少女が、昔男子と思って一緒に遊んだ幼馴染だった件",
+      "image": "https://image.annict.com/zEQOZ1o5hwee-HNwTox_rDrmFKcYzEMkW6YJpgb0-bk/s:220:293/plain/s3://annict-user-contents/shrine/workimage/7557/image/master-5fc4fae4aea12c92792702557bdd7a65.jpg@webp",
+      "season": "2026年夏",
+      "url": "https://annict.com/works/11193"
     },
     {
       "id": "10352",
@@ -179,18 +179,18 @@
       "url": "https://annict.com/works/10352"
     },
     {
-      "id": "16023",
-      "title": "ヒロイン？聖女？いいえ、オールワークスメイドです（誇）！",
-      "image": "https://image.annict.com/k_e0nmy02t6H-Pnh5OFzwrjiWdFJq8O0R7gP8-UjKZQ/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12608/image/master-490243428a434b1b9b0b7d98cb0f3bea.jpg@webp",
-      "season": "2026年夏",
-      "url": "https://annict.com/works/16023"
-    },
-    {
       "id": "17353",
       "title": "ヘルモード ～やり込み好きのゲーマーは廃設定の異世界で無双する～ 2nd Season",
       "image": "https://image.annict.com/Q5q3QVB8k7RnpByH6j18KCZZDvGAMvW3dBxEnylz9hE/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14079/image/master-71196005ff8e47daccb8b8bac054308f.jpg@webp",
       "season": "2026年夏",
       "url": "https://annict.com/works/17353"
+    },
+    {
+      "id": "16023",
+      "title": "ヒロイン？聖女？いいえ、オールワークスメイドです（誇）！",
+      "image": "https://image.annict.com/k_e0nmy02t6H-Pnh5OFzwrjiWdFJq8O0R7gP8-UjKZQ/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12608/image/master-490243428a434b1b9b0b7d98cb0f3bea.jpg@webp",
+      "season": "2026年夏",
+      "url": "https://annict.com/works/16023"
     },
     {
       "id": "17131",
@@ -207,11 +207,11 @@
       "url": "https://annict.com/works/16519"
     },
     {
-      "id": "14969",
-      "title": "株式会社マジルミエ 第2期",
-      "image": "https://image.annict.com/pTJafSHdw9RhU9P-EVYsATPWJySJxYR3pY-ygCIMUB4/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11609/image/master-a6b2c4375d9730f6ef93741031ae1076.jpg@webp",
+      "id": "16538",
+      "title": "手札が多めのビクトリア",
+      "image": "https://image.annict.com/Jp4QMLYPC8eqy5_cbV_xOIwujSGClJstSCtkn9Lg838/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13197/image/master-a03297c312c70198eb6c5702b4f9e8f3.jpg@webp",
       "season": "2026年夏",
-      "url": "https://annict.com/works/14969"
+      "url": "https://annict.com/works/16538"
     },
     {
       "id": "16405",
@@ -221,11 +221,11 @@
       "url": "https://annict.com/works/16405"
     },
     {
-      "id": "16538",
-      "title": "手札が多めのビクトリア",
-      "image": "https://image.annict.com/Jp4QMLYPC8eqy5_cbV_xOIwujSGClJstSCtkn9Lg838/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13197/image/master-a03297c312c70198eb6c5702b4f9e8f3.jpg@webp",
+      "id": "14969",
+      "title": "株式会社マジルミエ 第2期",
+      "image": "https://image.annict.com/pTJafSHdw9RhU9P-EVYsATPWJySJxYR3pY-ygCIMUB4/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11609/image/master-a6b2c4375d9730f6ef93741031ae1076.jpg@webp",
       "season": "2026年夏",
-      "url": "https://annict.com/works/16538"
+      "url": "https://annict.com/works/14969"
     },
     {
       "id": "16468",
@@ -347,18 +347,18 @@
       "url": "https://annict.com/works/6528"
     },
     {
-      "id": "17043",
-      "title": "岩元先輩ノ推薦",
-      "image": "https://image.annict.com/LY0ThuY2M768g_-HRIPGnRdAWhnqjbLinuVAyy7O14c/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13734/image/master-f104241ece8f994c2ff208655144a7a2.jpg@webp",
-      "season": "2026年夏",
-      "url": "https://annict.com/works/17043"
-    },
-    {
       "id": "13779",
       "title": "トイ・ストーリー5",
       "image": "https://image.annict.com/yiTCjsBFy-bi95YGgsqiXw-Bt6PHZOQ4B1rErvw1SfE/s:220:293/plain/s3://annict-user-contents/shrine/workimage/10583/image/master-14a8b84fbf88a345a7518cdd47d0d29e.jpg@webp",
       "season": "2026年夏",
       "url": "https://annict.com/works/13779"
+    },
+    {
+      "id": "17043",
+      "title": "岩元先輩ノ推薦",
+      "image": "https://image.annict.com/LY0ThuY2M768g_-HRIPGnRdAWhnqjbLinuVAyy7O14c/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13734/image/master-f104241ece8f994c2ff208655144a7a2.jpg@webp",
+      "season": "2026年夏",
+      "url": "https://annict.com/works/17043"
     },
     {
       "id": "15787",
@@ -599,6 +599,13 @@
       "url": "https://annict.com/works/16422"
     },
     {
+      "id": "17128",
+      "title": "異世界の沙汰は社畜次第 OVA「思いを馳せました」",
+      "image": "https://image.annict.com/UKVw32vIOALlkDbYW1eMbczN4f2j8G5MK_I2ZlWw5mU/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14288/image/master-23f4d517e0c7ea7e544b2d4140f96a5b.jpg@webp",
+      "season": "2026年春",
+      "url": "https://annict.com/works/17128"
+    },
+    {
       "id": "16694",
       "title": "超かぐや姫！",
       "image": "https://image.annict.com/OeKdo4cVr_ILDV3-C8VVgm3ZC6PGvI4ryAFtW1G5fk8/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13348/image/master-766692a4f0836c191121c6a2132b7c11.jpg@webp",
@@ -732,18 +739,18 @@
       "url": "https://annict.com/works/15653"
     },
     {
-      "id": "15006",
-      "title": "嘆きの亡霊は引退したい 第2クール",
-      "image": "https://image.annict.com/NwxBuLGMkKlZVV-jBMNNWXtv18hqyCw7H12-wNyL1HM/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12370/image/master-a09f70ef34062259b8b3e3c654ce860f.jpg@webp",
-      "season": "2025年秋",
-      "url": "https://annict.com/works/15006"
-    },
-    {
       "id": "16572",
       "title": "わたしが恋人になれるわけないじゃん、ムリムリ!（※ムリじゃなかった!?） ～ネクストシャイン！～",
       "image": "https://image.annict.com/2Y-MWjFf3DGdHRo0MPovwJ5T0S6K5q-IU9vej_qc4YI/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13238/image/master-b46897e4e53e8c7a07022e727da6fb77.jpg@webp",
       "season": "2025年秋",
       "url": "https://annict.com/works/16572"
+    },
+    {
+      "id": "15006",
+      "title": "嘆きの亡霊は引退したい 第2クール",
+      "image": "https://image.annict.com/NwxBuLGMkKlZVV-jBMNNWXtv18hqyCw7H12-wNyL1HM/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12370/image/master-a09f70ef34062259b8b3e3c654ce860f.jpg@webp",
+      "season": "2025年秋",
+      "url": "https://annict.com/works/15006"
     },
     {
       "id": "15505",
@@ -816,18 +823,18 @@
       "url": "https://annict.com/works/15252"
     },
     {
-      "id": "13735",
-      "title": "アンデッドアンラック Winter編",
-      "image": "https://image.annict.com/FuIKipmbTQrmIqepXZYAXN72J3vn64Aae4eWSwdS0q8/s:220:293/plain/s3://annict-user-contents/shrine/workimage/10541/image/master-34b9db2208008feb6bc3f767e7487666.jpg@webp",
-      "season": "2025年秋",
-      "url": "https://annict.com/works/13735"
-    },
-    {
       "id": "12461",
       "title": "父は英雄、母は精霊、娘の私は転生者。",
       "image": "https://image.annict.com/lI1cai2WU43IKlcyRLSRtPH1ALqZskv0gdiUB_cXXiA/s:220:293/plain/s3://annict-user-contents/shrine/workimage/8956/image/master-31f2cef51f8a987c78e3ff9ad2f000ab.jpg@webp",
       "season": "2025年秋",
       "url": "https://annict.com/works/12461"
+    },
+    {
+      "id": "13735",
+      "title": "アンデッドアンラック Winter編",
+      "image": "https://image.annict.com/FuIKipmbTQrmIqepXZYAXN72J3vn64Aae4eWSwdS0q8/s:220:293/plain/s3://annict-user-contents/shrine/workimage/10541/image/master-34b9db2208008feb6bc3f767e7487666.jpg@webp",
+      "season": "2025年秋",
+      "url": "https://annict.com/works/13735"
     },
     {
       "id": "13752",
@@ -1103,18 +1110,18 @@
       "url": "https://annict.com/works/13604"
     },
     {
-      "id": "11307",
-      "title": "公女殿下の家庭教師",
-      "image": "https://image.annict.com/O0KO_VnkrIW3yPgYuuskqG81c9VwDDIomORzg31_ykY/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11404/image/master-1779a0b3a68df8602935b1849656d1e1.jpg@webp",
-      "season": "2025年夏",
-      "url": "https://annict.com/works/11307"
-    },
-    {
       "id": "13809",
       "title": "雨と君と",
       "image": "https://image.annict.com/t2E34F3LDwYq3MMSOtcEocNFGxv4K2e0LSudjN2Tzlk/s:220:293/plain/s3://annict-user-contents/shrine/workimage/10621/image/master-6b120d1ea4586b44b0bdfcb182b0a063.jpg@webp",
       "season": "2025年夏",
       "url": "https://annict.com/works/13809"
+    },
+    {
+      "id": "11307",
+      "title": "公女殿下の家庭教師",
+      "image": "https://image.annict.com/O0KO_VnkrIW3yPgYuuskqG81c9VwDDIomORzg31_ykY/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11404/image/master-1779a0b3a68df8602935b1849656d1e1.jpg@webp",
+      "season": "2025年夏",
+      "url": "https://annict.com/works/11307"
     },
     {
       "id": "10353",
@@ -1404,18 +1411,18 @@
       "url": "https://annict.com/works/12904"
     },
     {
-      "id": "11028",
-      "title": "男女の友情は成立する？（いや、しないっ!!）",
-      "image": "https://image.annict.com/5SrQR-mp6vUlT_ubDMUhfDe0c42LJKdo8r6CCG95060/s:220:293/plain/s3://annict-user-contents/shrine/workimage/7452/image/master-bb18f876668b759b529e42c455baa154.jpg@webp",
-      "season": "2025年春",
-      "url": "https://annict.com/works/11028"
-    },
-    {
       "id": "12588",
       "title": "紫雲寺家の子供たち",
       "image": "https://image.annict.com/cKgilW99qLC3jLgTgG9vVK4fGXHVMWmQ-RwP4HIvTYM/s:220:293/plain/s3://annict-user-contents/shrine/workimage/9115/image/master-2ebc1021d378a1468e45cd8833862227.jpg@webp",
       "season": "2025年春",
       "url": "https://annict.com/works/12588"
+    },
+    {
+      "id": "11028",
+      "title": "男女の友情は成立する？（いや、しないっ!!）",
+      "image": "https://image.annict.com/5SrQR-mp6vUlT_ubDMUhfDe0c42LJKdo8r6CCG95060/s:220:293/plain/s3://annict-user-contents/shrine/workimage/7452/image/master-bb18f876668b759b529e42c455baa154.jpg@webp",
+      "season": "2025年春",
+      "url": "https://annict.com/works/11028"
     },
     {
       "id": "13534",
@@ -2223,18 +2230,18 @@
       "url": "https://annict.com/works/11043"
     },
     {
-      "id": "12739",
-      "title": "僕の妻は感情がない",
-      "image": "https://image.annict.com/8Nxw6D3w_d5RPJOOgRj6Fgzjqqb77xtmfh9KSirHofU/s:220:293/plain/s3://annict-user-contents/shrine/workimage/9325/image/master-853bf770c9d5b3227692a745ada9e4d7.jpg@webp",
-      "season": "2024年夏",
-      "url": "https://annict.com/works/12739"
-    },
-    {
       "id": "8975",
       "title": "キミと僕の最後の戦場、あるいは世界が始まる聖戦 season II",
       "image": "https://image.annict.com/PzslFEWf6cIVCvBKAk0RQQxxC6VD4nW9SkKkApgdDAQ/s:220:293/plain/s3://annict-user-contents/shrine/workimage/5896/image/master-cff2a4eae8590af9ef49690a9b0770ee.jpg@webp",
       "season": "2024年夏",
       "url": "https://annict.com/works/8975"
+    },
+    {
+      "id": "12739",
+      "title": "僕の妻は感情がない",
+      "image": "https://image.annict.com/8Nxw6D3w_d5RPJOOgRj6Fgzjqqb77xtmfh9KSirHofU/s:220:293/plain/s3://annict-user-contents/shrine/workimage/9325/image/master-853bf770c9d5b3227692a745ada9e4d7.jpg@webp",
+      "season": "2024年夏",
+      "url": "https://annict.com/works/12739"
     },
     {
       "id": "12299",
@@ -3672,18 +3679,18 @@
       "url": "https://annict.com/works/7997"
     },
     {
-      "id": "6291",
-      "title": "ゆるキャン△ SEASON2",
-      "image": "https://image.annict.com/x-BgxVs96I02TSNdf7m7zdCkaoTg4u7ciSW-sOQljhM/s:220:293/plain/s3://annict-user-contents/shrine/workimage/3111/image/master-18f0558cc4073e7c113d25215037df0c.jpg@webp",
-      "season": "2021年冬",
-      "url": "https://annict.com/works/6291"
-    },
-    {
       "id": "7541",
       "title": "Re:ゼロから始める異世界生活 2nd season 第2部",
       "image": "https://image.annict.com/PhHHr0ZhWPcNRgqp6lzaO5TZK3uGvathXiWd4mc9f9g/s:220:293/plain/s3://annict-user-contents/shrine/workimage/4615/image/master-082de4cffebd5d22ffcfeefad5c496bd.jpg@webp",
       "season": "2021年冬",
       "url": "https://annict.com/works/7541"
+    },
+    {
+      "id": "6291",
+      "title": "ゆるキャン△ SEASON2",
+      "image": "https://image.annict.com/x-BgxVs96I02TSNdf7m7zdCkaoTg4u7ciSW-sOQljhM/s:220:293/plain/s3://annict-user-contents/shrine/workimage/3111/image/master-18f0558cc4073e7c113d25215037df0c.jpg@webp",
+      "season": "2021年冬",
+      "url": "https://annict.com/works/6291"
     },
     {
       "id": "6666",
