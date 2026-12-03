@@ -1,8 +1,15 @@
 {
   "username": "hitobi_syuto",
-  "fetchedAt": "2026-12-02T15:24:18.866Z",
-  "count": 970,
+  "fetchedAt": "2026-12-03T20:03:03.770Z",
+  "count": 971,
   "animes": [
+    {
+      "id": "9236",
+      "title": "魔法使いの夜",
+      "image": "https://image.annict.com/e_AtsNLfs1AA1mN4F3wKaif8WtAWvD9m0wNSHF-GW9k/s:220:293/plain/s3://annict-user-contents/shrine/workimage/6180/image/master-d2d442d4451ebe7e76c13666c678a863.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/9236"
+    },
     {
       "id": "17108",
       "title": "どこよりも遠い場所にいる君へ",
