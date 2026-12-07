@@ -1,7 +1,7 @@
 {
   "username": "hitobi_syuto",
-  "fetchedAt": "2026-12-03T20:03:03.770Z",
-  "count": 971,
+  "fetchedAt": "2026-12-07T00:52:02.191Z",
+  "count": 972,
   "animes": [
     {
       "id": "9236",
@@ -151,18 +151,18 @@
       "url": "https://annict.com/works/16910"
     },
     {
-      "id": "17057",
-      "title": "ワールド イズ ダンシング",
-      "image": "https://image.annict.com/Gnm-a0VUcPM80wMiYD7uwIVq9TuoKF88WPwEjTi4118/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13749/image/master-e7fbce99be950b53cb9f4e1313ea5bf1.jpg@webp",
-      "season": "2026年夏",
-      "url": "https://annict.com/works/17057"
-    },
-    {
       "id": "16856",
       "title": "鉄鍋のジャン！",
       "image": "https://image.annict.com/UMUnup4Q4uc_0JJGRaaKZuDBgDrPUrpmLKCgFH7qs84/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13504/image/master-38a1bb436c9e9ac578b7196bbcde7a5c.jpg@webp",
       "season": "2026年夏",
       "url": "https://annict.com/works/16856"
+    },
+    {
+      "id": "17057",
+      "title": "ワールド イズ ダンシング",
+      "image": "https://image.annict.com/Gnm-a0VUcPM80wMiYD7uwIVq9TuoKF88WPwEjTi4118/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13749/image/master-e7fbce99be950b53cb9f4e1313ea5bf1.jpg@webp",
+      "season": "2026年夏",
+      "url": "https://annict.com/works/17057"
     },
     {
       "id": "16606",
@@ -744,6 +744,13 @@
       "image": "https://image.annict.com/tCutiMk_j85QH6gtVBnmxrktnFvY61rBOVQzeREoOao/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12269/image/master-533b71bfcec64851afae80ff1324eaf4.jpg@webp",
       "season": "2025年秋",
       "url": "https://annict.com/works/15653"
+    },
+    {
+      "id": "13763",
+      "title": "千歳くんはラムネ瓶のなか",
+      "image": "https://image.annict.com/a3KAwUju0K3TrzwlPohbn6hWTw7dUBaVC6h7A7-Oqck/s:220:293/plain/s3://annict-user-contents/shrine/workimage/10569/image/master-a946c67c610a5ca756c3f78bdb9f8d94.jpg@webp",
+      "season": "2025年秋",
+      "url": "https://annict.com/works/13763"
     },
     {
       "id": "16572",
