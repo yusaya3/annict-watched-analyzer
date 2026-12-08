@@ -1,8 +1,15 @@
 {
   "username": "saya15",
-  "fetchedAt": "2026-12-01T08:49:05.360Z",
-  "count": 818,
+  "fetchedAt": "2026-12-08T06:19:43.397Z",
+  "count": 819,
   "animes": [
+    {
+      "id": "16586",
+      "title": "青春ブタ野郎はディアフレンドの夢を見ない",
+      "image": "https://image.annict.com/aC849G6btRHl__dywwp2j0zpHCuWJ-A0mrvbozeG5yA/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13250/image/master-1096bbabba9e8f39c817d6204486bceb.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/16586"
+    },
     {
       "id": "10404",
       "title": "メイドインアビス 目覚める神秘",
@@ -2069,18 +2076,18 @@
       "url": "https://annict.com/works/7678"
     },
     {
-      "id": "7836",
-      "title": "SELECTION PROJECT",
-      "image": "https://image.annict.com/EM6Ibxr6WN3cUg06aqV6ks7ZOA1Z-m7e2Bnu2QiAytg/s:220:293/plain/s3://annict-user-contents/shrine/workimage/4934/image/master-8e494abbbc2128af8bb45daa0533fcf0.jpg@webp",
-      "season": "2021年秋",
-      "url": "https://annict.com/works/7836"
-    },
-    {
       "id": "8684",
       "title": "ロード・エルメロイII世の事件簿 -魔眼蒐集列車 Grace note- 特別編",
       "image": "https://image.annict.com/yMa5DqE9LRXmx8CTnEwVlLajQvyU1VSU3uG3fJq7Hyw/s:220:293/plain/s3://annict-user-contents/shrine/workimage/5662/image/master-5af0645d2bffa39a28de056125bece91.jpg@webp",
       "season": "2021年秋",
       "url": "https://annict.com/works/8684"
+    },
+    {
+      "id": "7836",
+      "title": "SELECTION PROJECT",
+      "image": "https://image.annict.com/EM6Ibxr6WN3cUg06aqV6ks7ZOA1Z-m7e2Bnu2QiAytg/s:220:293/plain/s3://annict-user-contents/shrine/workimage/4934/image/master-8e494abbbc2128af8bb45daa0533fcf0.jpg@webp",
+      "season": "2021年秋",
+      "url": "https://annict.com/works/7836"
     },
     {
       "id": "8129",
