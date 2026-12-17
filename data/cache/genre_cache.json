@@ -164525,5 +164525,142 @@
     "studios": [
       "GeyeG Pictures"
     ]
+  },
+  "FX戦士くるみちゃん": {
+    "genres": [
+      "Drama",
+      "Slice of Life"
+    ],
+    "tags": [
+      {
+        "name": "Economics",
+        "rank": 97
+      },
+      {
+        "name": "Female Protagonist",
+        "rank": 94
+      },
+      {
+        "name": "Gambling",
+        "rank": 90
+      },
+      {
+        "name": "Denpa",
+        "rank": 82
+      },
+      {
+        "name": "Tragedy",
+        "rank": 81
+      },
+      {
+        "name": "Primarily Female Cast",
+        "rank": 80
+      },
+      {
+        "name": "Primarily Adult Cast",
+        "rank": 78
+      },
+      {
+        "name": "Seinen",
+        "rank": 77
+      },
+      {
+        "name": "Educational",
+        "rank": 75
+      },
+      {
+        "name": "Work",
+        "rank": 65
+      },
+      {
+        "name": "Time Skip",
+        "rank": 60
+      }
+    ],
+    "studios": [
+      "Passione"
+    ]
+  },
+  "フールナイト": {
+    "genres": [
+      "Drama",
+      "Psychological",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "tags": [
+      {
+        "name": "Politics",
+        "rank": 100
+      },
+      {
+        "name": "Class Struggle",
+        "rank": 96
+      },
+      {
+        "name": "Eco-Horror",
+        "rank": 95
+      },
+      {
+        "name": "Dystopian",
+        "rank": 92
+      },
+      {
+        "name": "Post-Apocalyptic",
+        "rank": 89
+      },
+      {
+        "name": "Seinen",
+        "rank": 89
+      },
+      {
+        "name": "Body Horror",
+        "rank": 81
+      },
+      {
+        "name": "Primarily Adult Cast",
+        "rank": 81
+      },
+      {
+        "name": "Philosophy",
+        "rank": 79
+      },
+      {
+        "name": "Crime",
+        "rank": 78
+      },
+      {
+        "name": "Urban Fantasy",
+        "rank": 74
+      },
+      {
+        "name": "Urban",
+        "rank": 72
+      },
+      {
+        "name": "Work",
+        "rank": 72
+      },
+      {
+        "name": "Cyberpunk",
+        "rank": 65
+      },
+      {
+        "name": "Suicide",
+        "rank": 62
+      },
+      {
+        "name": "Anti-Hero",
+        "rank": 53
+      },
+      {
+        "name": "CGI",
+        "rank": 44
+      }
+    ],
+    "studios": [
+      "シャフト",
+      "サンライズ"
+    ]
   }
 }
