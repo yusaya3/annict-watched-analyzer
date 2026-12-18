@@ -1,7 +1,7 @@
 {
   "username": "fs495",
-  "fetchedAt": "2026-12-15T14:32:13.799Z",
-  "count": 806,
+  "fetchedAt": "2026-12-18T22:35:35.405Z",
+  "count": 807,
   "animes": [
     {
       "id": "14998",
@@ -9,6 +9,13 @@
       "image": "https://image.annict.com/xHhf7Pi_TA3pxEkMKZQOjDl95tyx4Iket2TcW1DEKic/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11640/image/master-820e10105a607e9579c9f82b257ed2c7.jpg@webp",
       "season": "2026年秋",
       "url": "https://annict.com/works/14998"
+    },
+    {
+      "id": "17556",
+      "title": "傷だらけ聖女より報復をこめて Season2",
+      "image": "https://image.annict.com/XjffvUV9sgqNAZt1XL_2OXVFAO8H4leg7wl0wUEHmsM/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14547/image/master-0beccf13184a5f2dbee9836e7ffb4dec.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/17556"
     },
     {
       "id": "18233",
@@ -354,18 +361,18 @@
       "url": "https://annict.com/works/14901"
     },
     {
-      "id": "16007",
-      "title": "29歳独身中堅冒険者の日常",
-      "image": "https://image.annict.com/rg3JsoeHtA2bpuic1Q41aFnAuKsLykvDdlwC1oV3jIA/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12593/image/master-1ce5a9bae205cba59abd3d32cd6721c6.jpg@webp",
-      "season": "2026年冬",
-      "url": "https://annict.com/works/16007"
-    },
-    {
       "id": "14511",
       "title": "カヤちゃんはコワくない",
       "image": "https://image.annict.com/VAu5D-hQIJTdLnoBADf6LfGH80vjFH-Etg6mF-uZd5Y/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11190/image/master-0a30837627b8bb346ed20411b76938b8.jpg@webp",
       "season": "2026年冬",
       "url": "https://annict.com/works/14511"
+    },
+    {
+      "id": "16007",
+      "title": "29歳独身中堅冒険者の日常",
+      "image": "https://image.annict.com/rg3JsoeHtA2bpuic1Q41aFnAuKsLykvDdlwC1oV3jIA/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12593/image/master-1ce5a9bae205cba59abd3d32cd6721c6.jpg@webp",
+      "season": "2026年冬",
+      "url": "https://annict.com/works/16007"
     },
     {
       "id": "14562",

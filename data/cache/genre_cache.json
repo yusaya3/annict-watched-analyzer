@@ -164662,5 +164662,89 @@
       "シャフト",
       "サンライズ"
     ]
+  },
+  "野生のラスボスが現れた！ 第2期": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "tags": [
+      {
+        "name": "Isekai",
+        "rank": 86
+      },
+      {
+        "name": "Magic",
+        "rank": 84
+      },
+      {
+        "name": "Travel",
+        "rank": 79
+      },
+      {
+        "name": "Female Protagonist",
+        "rank": 79
+      },
+      {
+        "name": "Gender Bending",
+        "rank": 79
+      },
+      {
+        "name": "Virtual World",
+        "rank": 40
+      },
+      {
+        "name": "Fairy",
+        "rank": 20
+      },
+      {
+        "name": "Desert",
+        "rank": 20
+      },
+      {
+        "name": "Centaur",
+        "rank": 20
+      },
+      {
+        "name": "Kemonomimi",
+        "rank": 20
+      },
+      {
+        "name": "Vampire",
+        "rank": 20
+      },
+      {
+        "name": "Demons",
+        "rank": 20
+      }
+    ],
+    "studios": [
+      "WAO World"
+    ]
+  },
+  "傷だらけ聖女より報復をこめて Season2": {
+    "genres": [
+      "Fantasy",
+      "Romance"
+    ],
+    "tags": [
+      {
+        "name": "Female Protagonist",
+        "rank": 79
+      },
+      {
+        "name": "Flash",
+        "rank": 60
+      }
+    ],
+    "studios": [
+      "Imageworks Studio"
+    ]
+  },
+  "無脳魔女 ブレインレス・ウィッチ season2": {
+    "genres": [],
+    "tags": [],
+    "studios": []
   }
 }

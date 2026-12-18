@@ -1,7 +1,7 @@
 {
   "username": "hanu",
-  "fetchedAt": "2026-12-17T22:38:54.066Z",
-  "count": 589,
+  "fetchedAt": "2026-12-18T22:35:22.976Z",
+  "count": 593,
   "animes": [
     {
       "id": "17053",
@@ -39,6 +39,13 @@
       "url": "https://annict.com/works/17818"
     },
     {
+      "id": "16906",
+      "title": "野生のラスボスが現れた！ 第2期",
+      "image": "https://image.annict.com/7DSsC-MwWsmO_9so16dR8VMP8QrUrtBVpESCQXxNeXM/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13557/image/master-8cff8f837a3c773a23984f6a9ca86c24.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/16906"
+    },
+    {
       "id": "17600",
       "title": "人付き合いが苦手な未亡人の雪女さんと呪いの指輪",
       "image": "https://image.annict.com/giZHlJWY52aGyKU4xNSYgIGjXEtPUg0cUjz6FH3ICEo/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14324/image/master-9a3669409421721b7fe5d17ae918e227.jpg@webp",
@@ -60,11 +67,32 @@
       "url": "https://annict.com/works/17071"
     },
     {
+      "id": "17556",
+      "title": "傷だらけ聖女より報復をこめて Season2",
+      "image": "https://image.annict.com/XjffvUV9sgqNAZt1XL_2OXVFAO8H4leg7wl0wUEHmsM/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14547/image/master-0beccf13184a5f2dbee9836e7ffb4dec.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/17556"
+    },
+    {
+      "id": "18263",
+      "title": "無脳魔女 ブレインレス・ウィッチ",
+      "image": "https://image.annict.com/CkNOej7wSl7ydok_DD9oQRNO_Ssnv4YfqPTgfr0sRHE/s:220:293/plain/s3://annict-user-contents/shrine/workimage/16814/image/master-c7b3bd1d78969d89f2a9599e1ba27024.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/18263"
+    },
+    {
       "id": "18102",
       "title": "Duel Masters LOST ～断罪の少年～",
       "image": "https://image.annict.com/XNfJcCS4ez1vn1JpF8JpARjEYsGfHaSNHERWgh4XFb4/s:220:293/plain/s3://annict-user-contents/shrine/workimage/16296/image/master-e897c684bf39787b531eeef138d09a1d.jpg@webp",
       "season": "2026年秋",
       "url": "https://annict.com/works/18102"
+    },
+    {
+      "id": "18401",
+      "title": "無脳魔女 ブレインレス・ウィッチ season2",
+      "image": "https://image.annict.com/Pj9BqvtystzsbkmlgBBTK5dm8mMVLksYOSDY6yIn6rw/s:220:293/plain/s3://annict-user-contents/shrine/workimage/16918/image/master-04977bf04cad04d354170d5e27beec7f.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/18401"
     },
     {
       "id": "13582",
@@ -620,18 +648,18 @@
       "url": "https://annict.com/works/16725"
     },
     {
-      "id": "16024",
-      "title": "自称悪役令嬢な婚約者の観察記録。",
-      "image": "https://image.annict.com/g3lt3WI3fVyiGD2rARPQtKwc-5DverponALuyWqjn_A/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12609/image/master-9de3b2144bebea94e94927a59b06a9f0.jpg@webp",
-      "season": "2026年春",
-      "url": "https://annict.com/works/16024"
-    },
-    {
       "id": "16271",
       "title": "灰原くんの強くて青春ニューゲーム",
       "image": "https://image.annict.com/9JqL2gzXSdAPiqDjhwMYdfrTM5j4ap3VuUvDgFbUvRY/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12975/image/master-92ea4cb454cf3c1e369c188f3260755c.jpg@webp",
       "season": "2026年春",
       "url": "https://annict.com/works/16271"
+    },
+    {
+      "id": "16024",
+      "title": "自称悪役令嬢な婚約者の観察記録。",
+      "image": "https://image.annict.com/g3lt3WI3fVyiGD2rARPQtKwc-5DverponALuyWqjn_A/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12609/image/master-9de3b2144bebea94e94927a59b06a9f0.jpg@webp",
+      "season": "2026年春",
+      "url": "https://annict.com/works/16024"
     },
     {
       "id": "14000",
@@ -1068,18 +1096,18 @@
       "url": "https://annict.com/works/14901"
     },
     {
-      "id": "16007",
-      "title": "29歳独身中堅冒険者の日常",
-      "image": "https://image.annict.com/rg3JsoeHtA2bpuic1Q41aFnAuKsLykvDdlwC1oV3jIA/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12593/image/master-1ce5a9bae205cba59abd3d32cd6721c6.jpg@webp",
-      "season": "2026年冬",
-      "url": "https://annict.com/works/16007"
-    },
-    {
       "id": "14511",
       "title": "カヤちゃんはコワくない",
       "image": "https://image.annict.com/VAu5D-hQIJTdLnoBADf6LfGH80vjFH-Etg6mF-uZd5Y/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11190/image/master-0a30837627b8bb346ed20411b76938b8.jpg@webp",
       "season": "2026年冬",
       "url": "https://annict.com/works/14511"
+    },
+    {
+      "id": "16007",
+      "title": "29歳独身中堅冒険者の日常",
+      "image": "https://image.annict.com/rg3JsoeHtA2bpuic1Q41aFnAuKsLykvDdlwC1oV3jIA/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12593/image/master-1ce5a9bae205cba59abd3d32cd6721c6.jpg@webp",
+      "season": "2026年冬",
+      "url": "https://annict.com/works/16007"
     },
     {
       "id": "15002",
@@ -1250,18 +1278,18 @@
       "url": "https://annict.com/works/16835"
     },
     {
-      "id": "17318",
-      "title": "Mr.War -最強の元軍人-",
-      "image": "https://image.annict.com/iayrQst9nMv_cxlLR791knfSzD0GHyXNztrk6Y3c6fs/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14044/image/master-defe7c5f0378970a14d6921254f05774.jpg@webp",
-      "season": "2026年冬",
-      "url": "https://annict.com/works/17318"
-    },
-    {
       "id": "17319",
       "title": "心臓に復讐を誓って",
       "image": "https://image.annict.com/CZiew1Cy24jtMcKPFdW0_6VIatQgwYjD-sBP4vTBZxI/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14045/image/master-fa6f8c0c35b4289593eaf201034ab915.jpg@webp",
       "season": "2026年冬",
       "url": "https://annict.com/works/17319"
+    },
+    {
+      "id": "17318",
+      "title": "Mr.War -最強の元軍人-",
+      "image": "https://image.annict.com/iayrQst9nMv_cxlLR791knfSzD0GHyXNztrk6Y3c6fs/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14044/image/master-defe7c5f0378970a14d6921254f05774.jpg@webp",
+      "season": "2026年冬",
+      "url": "https://annict.com/works/17318"
     },
     {
       "id": "14333",
