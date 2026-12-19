@@ -162906,7 +162906,9 @@
         "rank": 20
       }
     ],
-    "studios": []
+    "studios": [
+      "SMDE"
+    ]
   },
   "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった": {
     "genres": [
@@ -164746,5 +164748,140 @@
     "genres": [],
     "tags": [],
     "studios": []
+  },
+  "うちの弟どもがすみません": {
+    "genres": [
+      "Comedy",
+      "Romance",
+      "Slice of Life"
+    ],
+    "tags": [
+      {
+        "name": "Shoujo",
+        "rank": 97
+      },
+      {
+        "name": "Heterosexual",
+        "rank": 84
+      },
+      {
+        "name": "Family Life",
+        "rank": 84
+      },
+      {
+        "name": "Inseki",
+        "rank": 77
+      },
+      {
+        "name": "Female Protagonist",
+        "rank": 77
+      },
+      {
+        "name": "Male Harem",
+        "rank": 57
+      },
+      {
+        "name": "School",
+        "rank": 55
+      },
+      {
+        "name": "Urban",
+        "rank": 53
+      },
+      {
+        "name": "Age Gap",
+        "rank": 37
+      },
+      {
+        "name": "Crossdressing",
+        "rank": 30
+      }
+    ],
+    "studios": [
+      "Lay-duce"
+    ]
+  },
+  "薬屋のひとりごと 第3期": {
+    "genres": [
+      "Drama",
+      "Mystery"
+    ],
+    "tags": [
+      {
+        "name": "Medicine",
+        "rank": 97
+      },
+      {
+        "name": "Female Protagonist",
+        "rank": 96
+      },
+      {
+        "name": "Work",
+        "rank": 96
+      },
+      {
+        "name": "Politics",
+        "rank": 93
+      },
+      {
+        "name": "Historical",
+        "rank": 83
+      },
+      {
+        "name": "Ancient China",
+        "rank": 82
+      },
+      {
+        "name": "Detective",
+        "rank": 82
+      },
+      {
+        "name": "Primarily Adult Cast",
+        "rank": 79
+      },
+      {
+        "name": "Survival",
+        "rank": 79
+      },
+      {
+        "name": "Royal Affairs",
+        "rank": 79
+      },
+      {
+        "name": "Prostitution",
+        "rank": 76
+      },
+      {
+        "name": "Foreign",
+        "rank": 75
+      },
+      {
+        "name": "Drugs",
+        "rank": 73
+      },
+      {
+        "name": "Class Struggle",
+        "rank": 72
+      },
+      {
+        "name": "Heterosexual",
+        "rank": 71
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 70
+      },
+      {
+        "name": "Seinen",
+        "rank": 60
+      },
+      {
+        "name": "Maids",
+        "rank": 60
+      }
+    ],
+    "studios": [
+      "OLM"
+    ]
   }
 }
