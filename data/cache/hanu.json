@@ -1,7 +1,7 @@
 {
   "username": "hanu",
-  "fetchedAt": "2026-12-19T21:49:56.686Z",
-  "count": 594,
+  "fetchedAt": "2026-12-20T22:04:06.046Z",
+  "count": 597,
   "animes": [
     {
       "id": "17053",
@@ -23,6 +23,27 @@
       "image": "https://image.annict.com/xHhf7Pi_TA3pxEkMKZQOjDl95tyx4Iket2TcW1DEKic/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11640/image/master-820e10105a607e9579c9f82b257ed2c7.jpg@webp",
       "season": "2026年秋",
       "url": "https://annict.com/works/14998"
+    },
+    {
+      "id": "11196",
+      "title": "マジカル★エクスプローラー",
+      "image": "https://image.annict.com/Wop0IqLKiLVbw5_wRcqUid7bAPhDNHWBEGTgLz4Uw64/s:220:293/plain/s3://annict-user-contents/shrine/workimage/7560/image/master-1d568e2101eed3f1224c0f1b6590299e.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/11196"
+    },
+    {
+      "id": "16708",
+      "title": "貸した魔力は【リボ払い】で強制徴収",
+      "image": "https://image.annict.com/V6dgyY7F7ks7IFnTp1zFW1262DYubEzxKnAln4tmyRM/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13358/image/master-9a27a8f127f543250e617d8f4f714061.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/16708"
+    },
+    {
+      "id": "13957",
+      "title": "ロメリア戦記",
+      "image": "https://image.annict.com/D-ff64NQ0koyP4oYGy2t6wOwKvv7LRqFTS7fJr2AqlU/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13355/image/master-f5b23c1f52d166bdebd62390cead1063.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/13957"
     },
     {
       "id": "17314",
@@ -298,18 +319,18 @@
       "url": "https://annict.com/works/17354"
     },
     {
-      "id": "16569",
-      "title": "花織さんは転生しても喧嘩がしたい",
-      "image": "https://image.annict.com/NMr0gYl0FZPUWpF0YN9UjvKxaD8mhO_hVEHmymDmkqU/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13234/image/master-aafbe14029e3bbc1c62427402b38d66f.jpg@webp",
-      "season": "2026年夏",
-      "url": "https://annict.com/works/16569"
-    },
-    {
       "id": "16555",
       "title": "クレバテスⅡ-魔獣の王と偽りの勇者伝承-",
       "image": "https://image.annict.com/mwzDqfvFNXONYOrJtjs5JZlapewlqZkrQAI3piBDmHk/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13221/image/master-e7e715fc17dd13a9255f575ab7a08234.jpg@webp",
       "season": "2026年夏",
       "url": "https://annict.com/works/16555"
+    },
+    {
+      "id": "16569",
+      "title": "花織さんは転生しても喧嘩がしたい",
+      "image": "https://image.annict.com/NMr0gYl0FZPUWpF0YN9UjvKxaD8mhO_hVEHmymDmkqU/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13234/image/master-aafbe14029e3bbc1c62427402b38d66f.jpg@webp",
+      "season": "2026年夏",
+      "url": "https://annict.com/works/16569"
     },
     {
       "id": "11195",
@@ -676,18 +697,18 @@
       "url": "https://annict.com/works/14000"
     },
     {
-      "id": "14109",
-      "title": "姫騎士は蛮族の嫁",
-      "image": "https://image.annict.com/BFDN4kUPjaCrqwyvJ6ZtkFDRRhkrIRAk_wfOZOYta1o/s:220:293/plain/s3://annict-user-contents/shrine/workimage/10923/image/master-392483184b21a605afce1d75d1dd8b9c.jpg@webp",
-      "season": "2026年春",
-      "url": "https://annict.com/works/14109"
-    },
-    {
       "id": "15393",
       "title": "レプリカだって、恋をする。",
       "image": "https://image.annict.com/iogSQP1WxnzidVrngf6frrkh0a-JWDAdgu7Rfm9qGsk/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12000/image/master-205a385f0a6f83be7ed459323a38aa82.jpg@webp",
       "season": "2026年春",
       "url": "https://annict.com/works/15393"
+    },
+    {
+      "id": "14109",
+      "title": "姫騎士は蛮族の嫁",
+      "image": "https://image.annict.com/BFDN4kUPjaCrqwyvJ6ZtkFDRRhkrIRAk_wfOZOYta1o/s:220:293/plain/s3://annict-user-contents/shrine/workimage/10923/image/master-392483184b21a605afce1d75d1dd8b9c.jpg@webp",
+      "season": "2026年春",
+      "url": "https://annict.com/works/14109"
     },
     {
       "id": "16264",
@@ -739,18 +760,18 @@
       "url": "https://annict.com/works/13537"
     },
     {
-      "id": "16340",
-      "title": "神の庭付き楠木邸",
-      "image": "https://image.annict.com/bMQMQBKDNCTGyLj7FOPZo4PIGqarcz0O4ba1ivi9HPo/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13038/image/master-de38c6c4eec9e0d9dbe3e170918329cd.jpg@webp",
-      "season": "2026年春",
-      "url": "https://annict.com/works/16340"
-    },
-    {
       "id": "16730",
       "title": "茉莉花ちゃんの好感度はぶっ壊れている",
       "image": "https://image.annict.com/52mLtQtVN0Mo8XZBZ8Lkdkh0D6Z8BfWvObxR3oK3aqA/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13384/image/master-0a028a505ef190573d2e32a6534f7d68.jpg@webp",
       "season": "2026年春",
       "url": "https://annict.com/works/16730"
+    },
+    {
+      "id": "16340",
+      "title": "神の庭付き楠木邸",
+      "image": "https://image.annict.com/bMQMQBKDNCTGyLj7FOPZo4PIGqarcz0O4ba1ivi9HPo/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13038/image/master-de38c6c4eec9e0d9dbe3e170918329cd.jpg@webp",
+      "season": "2026年春",
+      "url": "https://annict.com/works/16340"
     },
     {
       "id": "17075",
@@ -830,18 +851,18 @@
       "url": "https://annict.com/works/16729"
     },
     {
-      "id": "16737",
-      "title": "ただいま、おじゃまされます！",
-      "image": "https://image.annict.com/sGAbijN0G5eaSit4ZGfkj-EmdcZxlkEytd2-lTn0Lcs/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13389/image/master-8501f39555a4c9c1a8ae8964c6448ab5.jpg@webp",
-      "season": "2026年春",
-      "url": "https://annict.com/works/16737"
-    },
-    {
       "id": "16422",
       "title": "嫌な顔されながらおパンツ見せてもらいたいR",
       "image": "https://image.annict.com/k_0nOKSNLQ7q1roqrT2BoH66AXlTXiTZcy4bdBnsYkQ/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13069/image/master-3f5d5b2961380a10ce281533034da547.jpg@webp",
       "season": "2026年春",
       "url": "https://annict.com/works/16422"
+    },
+    {
+      "id": "16737",
+      "title": "ただいま、おじゃまされます！",
+      "image": "https://image.annict.com/sGAbijN0G5eaSit4ZGfkj-EmdcZxlkEytd2-lTn0Lcs/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13389/image/master-8501f39555a4c9c1a8ae8964c6448ab5.jpg@webp",
+      "season": "2026年春",
+      "url": "https://annict.com/works/16737"
     },
     {
       "id": "17099",
@@ -1103,18 +1124,18 @@
       "url": "https://annict.com/works/14901"
     },
     {
-      "id": "16007",
-      "title": "29歳独身中堅冒険者の日常",
-      "image": "https://image.annict.com/rg3JsoeHtA2bpuic1Q41aFnAuKsLykvDdlwC1oV3jIA/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12593/image/master-1ce5a9bae205cba59abd3d32cd6721c6.jpg@webp",
-      "season": "2026年冬",
-      "url": "https://annict.com/works/16007"
-    },
-    {
       "id": "14511",
       "title": "カヤちゃんはコワくない",
       "image": "https://image.annict.com/VAu5D-hQIJTdLnoBADf6LfGH80vjFH-Etg6mF-uZd5Y/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11190/image/master-0a30837627b8bb346ed20411b76938b8.jpg@webp",
       "season": "2026年冬",
       "url": "https://annict.com/works/14511"
+    },
+    {
+      "id": "16007",
+      "title": "29歳独身中堅冒険者の日常",
+      "image": "https://image.annict.com/rg3JsoeHtA2bpuic1Q41aFnAuKsLykvDdlwC1oV3jIA/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12593/image/master-1ce5a9bae205cba59abd3d32cd6721c6.jpg@webp",
+      "season": "2026年冬",
+      "url": "https://annict.com/works/16007"
     },
     {
       "id": "15002",
@@ -1467,18 +1488,18 @@
       "url": "https://annict.com/works/13829"
     },
     {
-      "id": "13808",
-      "title": "ワンダンス",
-      "image": "https://image.annict.com/R-0yDpSVejxMh9XKEGuaIWEQq1-5JHqxKfvfSM8cMx0/s:220:293/plain/s3://annict-user-contents/shrine/workimage/10618/image/master-650beeafa5c9324cf06870fe1fb19876.jpg@webp",
-      "season": "2025年秋",
-      "url": "https://annict.com/works/13808"
-    },
-    {
       "id": "16511",
       "title": "ある日、お姫様になってしまった件について",
       "image": "https://image.annict.com/FVHUVnaX_oLu7o7tqybab4v13ICf5s3AW36fwuh4-KY/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13165/image/master-251213859229e7a27421bef1e13f9912.jpg@webp",
       "season": "2025年秋",
       "url": "https://annict.com/works/16511"
+    },
+    {
+      "id": "13808",
+      "title": "ワンダンス",
+      "image": "https://image.annict.com/R-0yDpSVejxMh9XKEGuaIWEQq1-5JHqxKfvfSM8cMx0/s:220:293/plain/s3://annict-user-contents/shrine/workimage/10618/image/master-650beeafa5c9324cf06870fe1fb19876.jpg@webp",
+      "season": "2025年秋",
+      "url": "https://annict.com/works/13808"
     },
     {
       "id": "12617",
@@ -2412,18 +2433,18 @@
       "url": "https://annict.com/works/13710"
     },
     {
-      "id": "14897",
-      "title": "ツインズひなひま",
-      "image": "https://image.annict.com/Io38x1c1owV78DgV7fsxcZFem5NV1eo64NPRhJyhmh4/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11527/image/master-cf57bb943bbdcd1b84c70b1449023dd6.jpg@webp",
-      "season": "2025年冬",
-      "url": "https://annict.com/works/14897"
-    },
-    {
       "id": "14785",
       "title": "RINGING FATE",
       "image": "https://image.annict.com/1RzsrzGm7qiVCiO22K0Hk6m0LWauV9VqDlOddi0tyaQ/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11356/image/master-459e0dcabc90a6e2e955c56173f7b7be.jpg@webp",
       "season": "2025年冬",
       "url": "https://annict.com/works/14785"
+    },
+    {
+      "id": "14897",
+      "title": "ツインズひなひま",
+      "image": "https://image.annict.com/Io38x1c1owV78DgV7fsxcZFem5NV1eo64NPRhJyhmh4/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11527/image/master-cf57bb943bbdcd1b84c70b1449023dd6.jpg@webp",
+      "season": "2025年冬",
+      "url": "https://annict.com/works/14897"
     },
     {
       "id": "10596",

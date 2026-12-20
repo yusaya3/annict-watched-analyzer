@@ -1,7 +1,7 @@
 {
   "username": "hitobi_syuto",
-  "fetchedAt": "2026-12-19T21:50:04.212Z",
-  "count": 975,
+  "fetchedAt": "2026-12-20T22:04:14.690Z",
+  "count": 981,
   "animes": [
     {
       "id": "9236",
@@ -18,6 +18,34 @@
       "url": "https://annict.com/works/17108"
     },
     {
+      "id": "16708",
+      "title": "貸した魔力は【リボ払い】で強制徴収",
+      "image": "https://image.annict.com/V6dgyY7F7ks7IFnTp1zFW1262DYubEzxKnAln4tmyRM/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13358/image/master-9a27a8f127f543250e617d8f4f714061.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/16708"
+    },
+    {
+      "id": "17314",
+      "title": "バーテックスフォース",
+      "image": "https://image.annict.com/JEDpLaE04X7PkMY7MoASwSEFhDFXuYHBlhn0q83jUHY/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14042/image/master-535ae87becbb260f2e3fc9ad072dc31a.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/17314"
+    },
+    {
+      "id": "17132",
+      "title": "ダークサモナーとデキている",
+      "image": "https://image.annict.com/HdwI4HSNlkTS9zrI-SRl14cvTY7SZgkHGdNrC5XnF1U/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13821/image/master-9a30f1b7e88f30c75a82e219e1a40745.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/17132"
+    },
+    {
+      "id": "17295",
+      "title": "TANK CHAIR-戦車椅子-",
+      "image": "https://image.annict.com/kuzXwVnIn9O3yoS-nokuolfgkCOvVP682xCyUd50CRw/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14024/image/master-6aae1458d11c2e52bef6df7306027e25.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/17295"
+    },
+    {
       "id": "17600",
       "title": "人付き合いが苦手な未亡人の雪女さんと呪いの指輪",
       "image": "https://image.annict.com/giZHlJWY52aGyKU4xNSYgIGjXEtPUg0cUjz6FH3ICEo/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14324/image/master-9a3669409421721b7fe5d17ae918e227.jpg@webp",
@@ -25,11 +53,25 @@
       "url": "https://annict.com/works/17600"
     },
     {
+      "id": "17547",
+      "title": "彼女の友達",
+      "image": "https://image.annict.com/Sd0KsCwEN_E9YyZQp8Y611ngltZTGpg3nkQPJkyiz2Q/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14284/image/master-22af0d07580dd71090e0bbe2785a1e4c.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/17547"
+    },
+    {
       "id": "17071",
       "title": "マウスカーソルで現実を操作できるようになったので、女の子をいっぱいクリックしまーす",
       "image": "https://image.annict.com/YmE5BiC9MfWiUP4n1YfeZRkYihCuQPstQ15tei6fs0Q/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13760/image/master-526c4cf4fdce1808e3abc606d895fb4a.jpg@webp",
       "season": "2026年秋",
       "url": "https://annict.com/works/17071"
+    },
+    {
+      "id": "16703",
+      "title": "おじさんはカワイイものがお好き。",
+      "image": "https://image.annict.com/jLmH5R8YuifRTvGMCMFrEJOZAEDir0l5QpSJfO2hRRk/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13353/image/master-45031429bb39a657dc30aaad142c6b61.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/16703"
     },
     {
       "id": "17316",
