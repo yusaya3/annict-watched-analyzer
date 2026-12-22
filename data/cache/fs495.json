@@ -1,7 +1,7 @@
 {
   "username": "fs495",
-  "fetchedAt": "2026-12-19T21:50:12.974Z",
-  "count": 808,
+  "fetchedAt": "2026-12-22T23:38:50.567Z",
+  "count": 810,
   "animes": [
     {
       "id": "16290",
@@ -11,11 +11,25 @@
       "url": "https://annict.com/works/16290"
     },
     {
+      "id": "17089",
+      "title": "どうも、好きな人に惚れ薬を依頼された魔女です。",
+      "image": "https://image.annict.com/z1dscIJVvieMXUV_XhAtzGAxqYGy_-v2g3_U1fX5qQY/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13778/image/master-174e73d730d79c2938800951775c82e7.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/17089"
+    },
+    {
       "id": "14998",
       "title": "転生貴族、鑑定スキルで成り上がる 第3期",
       "image": "https://image.annict.com/xHhf7Pi_TA3pxEkMKZQOjDl95tyx4Iket2TcW1DEKic/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11640/image/master-820e10105a607e9579c9f82b257ed2c7.jpg@webp",
       "season": "2026年秋",
       "url": "https://annict.com/works/14998"
+    },
+    {
+      "id": "16646",
+      "title": "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった",
+      "image": "https://image.annict.com/T44K5p4fcptSAkbm8auspNY9HLbnpvVkzxODFTIIgYU/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13292/image/master-a4948b281f034719604661302cd09a51.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/16646"
     },
     {
       "id": "17556",
@@ -102,18 +116,18 @@
       "url": "https://annict.com/works/17353"
     },
     {
-      "id": "17131",
-      "title": "落第賢者の学院無双 ～二度目の転生、Sランクチート魔術師冒険録～",
-      "image": "https://image.annict.com/rNh9rO3zyGf9TEHT3e_UdEba3uwUgX8PBObIfzna6fc/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13819/image/master-144b3bb55ac940b6aff40be5f4351498.jpg@webp",
-      "season": "2026年夏",
-      "url": "https://annict.com/works/17131"
-    },
-    {
       "id": "16023",
       "title": "ヒロイン？聖女？いいえ、オールワークスメイドです（誇）！",
       "image": "https://image.annict.com/k_e0nmy02t6H-Pnh5OFzwrjiWdFJq8O0R7gP8-UjKZQ/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12608/image/master-490243428a434b1b9b0b7d98cb0f3bea.jpg@webp",
       "season": "2026年夏",
       "url": "https://annict.com/works/16023"
+    },
+    {
+      "id": "17131",
+      "title": "落第賢者の学院無双 ～二度目の転生、Sランクチート魔術師冒険録～",
+      "image": "https://image.annict.com/rNh9rO3zyGf9TEHT3e_UdEba3uwUgX8PBObIfzna6fc/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13819/image/master-144b3bb55ac940b6aff40be5f4351498.jpg@webp",
+      "season": "2026年夏",
+      "url": "https://annict.com/works/17131"
     },
     {
       "id": "16468",
@@ -228,18 +242,18 @@
       "url": "https://annict.com/works/16725"
     },
     {
-      "id": "14109",
-      "title": "姫騎士は蛮族の嫁",
-      "image": "https://image.annict.com/BFDN4kUPjaCrqwyvJ6ZtkFDRRhkrIRAk_wfOZOYta1o/s:220:293/plain/s3://annict-user-contents/shrine/workimage/10923/image/master-392483184b21a605afce1d75d1dd8b9c.jpg@webp",
-      "season": "2026年春",
-      "url": "https://annict.com/works/14109"
-    },
-    {
       "id": "15393",
       "title": "レプリカだって、恋をする。",
       "image": "https://image.annict.com/iogSQP1WxnzidVrngf6frrkh0a-JWDAdgu7Rfm9qGsk/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12000/image/master-205a385f0a6f83be7ed459323a38aa82.jpg@webp",
       "season": "2026年春",
       "url": "https://annict.com/works/15393"
+    },
+    {
+      "id": "14109",
+      "title": "姫騎士は蛮族の嫁",
+      "image": "https://image.annict.com/BFDN4kUPjaCrqwyvJ6ZtkFDRRhkrIRAk_wfOZOYta1o/s:220:293/plain/s3://annict-user-contents/shrine/workimage/10923/image/master-392483184b21a605afce1d75d1dd8b9c.jpg@webp",
+      "season": "2026年春",
+      "url": "https://annict.com/works/14109"
     },
     {
       "id": "16554",
@@ -368,18 +382,18 @@
       "url": "https://annict.com/works/14901"
     },
     {
-      "id": "16007",
-      "title": "29歳独身中堅冒険者の日常",
-      "image": "https://image.annict.com/rg3JsoeHtA2bpuic1Q41aFnAuKsLykvDdlwC1oV3jIA/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12593/image/master-1ce5a9bae205cba59abd3d32cd6721c6.jpg@webp",
-      "season": "2026年冬",
-      "url": "https://annict.com/works/16007"
-    },
-    {
       "id": "14511",
       "title": "カヤちゃんはコワくない",
       "image": "https://image.annict.com/VAu5D-hQIJTdLnoBADf6LfGH80vjFH-Etg6mF-uZd5Y/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11190/image/master-0a30837627b8bb346ed20411b76938b8.jpg@webp",
       "season": "2026年冬",
       "url": "https://annict.com/works/14511"
+    },
+    {
+      "id": "16007",
+      "title": "29歳独身中堅冒険者の日常",
+      "image": "https://image.annict.com/rg3JsoeHtA2bpuic1Q41aFnAuKsLykvDdlwC1oV3jIA/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12593/image/master-1ce5a9bae205cba59abd3d32cd6721c6.jpg@webp",
+      "season": "2026年冬",
+      "url": "https://annict.com/works/16007"
     },
     {
       "id": "14562",

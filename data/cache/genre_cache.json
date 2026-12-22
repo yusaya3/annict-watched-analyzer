@@ -162942,7 +162942,9 @@
         "rank": 60
       }
     ],
-    "studios": []
+    "studios": [
+      "寿門堂"
+    ]
   },
   "領民０人スタートの辺境領主様": {
     "genres": [
@@ -165439,6 +165441,146 @@
     ],
     "studios": [
       "studio A-CAT"
+    ]
+  },
+  "魔法少女育成計画restart": {
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Mahou Shoujo",
+      "Thriller"
+    ],
+    "tags": [
+      {
+        "name": "Magic",
+        "rank": 100
+      },
+      {
+        "name": "Female Protagonist",
+        "rank": 94
+      },
+      {
+        "name": "Primarily Female Cast",
+        "rank": 93
+      },
+      {
+        "name": "Kuudere",
+        "rank": 55
+      },
+      {
+        "name": "Ensemble Cast",
+        "rank": 53
+      },
+      {
+        "name": "Urban Fantasy",
+        "rank": 40
+      },
+      {
+        "name": "Detective",
+        "rank": 35
+      },
+      {
+        "name": "Spearplay",
+        "rank": 26
+      },
+      {
+        "name": "Swordplay",
+        "rank": 20
+      },
+      {
+        "name": "Denpa",
+        "rank": 13
+      },
+      {
+        "name": "Maids",
+        "rank": 10
+      },
+      {
+        "name": "Tsundere",
+        "rank": 10
+      },
+      {
+        "name": "Super Robot",
+        "rank": 10
+      },
+      {
+        "name": "Guns",
+        "rank": 10
+      },
+      {
+        "name": "Henshin",
+        "rank": 10
+      },
+      {
+        "name": "Super Power",
+        "rank": 10
+      }
+    ],
+    "studios": [
+      "SynergySP"
+    ]
+  },
+  "どうも、好きな人に惚れ薬を依頼された魔女です。": {
+    "genres": [
+      "Fantasy",
+      "Romance"
+    ],
+    "tags": [
+      {
+        "name": "Witch",
+        "rank": 91
+      },
+      {
+        "name": "Female Protagonist",
+        "rank": 91
+      },
+      {
+        "name": "Heterosexual",
+        "rank": 87
+      },
+      {
+        "name": "Josei",
+        "rank": 78
+      },
+      {
+        "name": "Hikikomori",
+        "rank": 68
+      },
+      {
+        "name": "Iyashikei",
+        "rank": 68
+      },
+      {
+        "name": "Medicine",
+        "rank": 61
+      },
+      {
+        "name": "Food",
+        "rank": 60
+      },
+      {
+        "name": "Medieval",
+        "rank": 52
+      },
+      {
+        "name": "Rural",
+        "rank": 40
+      },
+      {
+        "name": "Coming of Age",
+        "rank": 33
+      },
+      {
+        "name": "Slapstick",
+        "rank": 31
+      },
+      {
+        "name": "Magic",
+        "rank": 20
+      }
+    ],
+    "studios": [
+      "ディオメディア"
     ]
   }
 }

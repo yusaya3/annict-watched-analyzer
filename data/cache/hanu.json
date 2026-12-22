@@ -1,7 +1,7 @@
 {
   "username": "hanu",
-  "fetchedAt": "2026-12-22T01:10:07.900Z",
-  "count": 598,
+  "fetchedAt": "2026-12-22T23:38:35.514Z",
+  "count": 599,
   "animes": [
     {
       "id": "17053",
@@ -23,6 +23,13 @@
       "image": "https://image.annict.com/xHhf7Pi_TA3pxEkMKZQOjDl95tyx4Iket2TcW1DEKic/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11640/image/master-820e10105a607e9579c9f82b257ed2c7.jpg@webp",
       "season": "2026年秋",
       "url": "https://annict.com/works/14998"
+    },
+    {
+      "id": "14903",
+      "title": "魔法少女育成計画restart",
+      "image": "https://image.annict.com/3Sah1yB3D5eLvqjdYRIbdExSeTEEFdTymyZ2c7U8_f4/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11534/image/master-9e1a470782727ca42431a3c6f11a192a.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/14903"
     },
     {
       "id": "11196",
@@ -242,18 +249,18 @@
       "url": "https://annict.com/works/17353"
     },
     {
-      "id": "17131",
-      "title": "落第賢者の学院無双 ～二度目の転生、Sランクチート魔術師冒険録～",
-      "image": "https://image.annict.com/rNh9rO3zyGf9TEHT3e_UdEba3uwUgX8PBObIfzna6fc/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13819/image/master-144b3bb55ac940b6aff40be5f4351498.jpg@webp",
-      "season": "2026年夏",
-      "url": "https://annict.com/works/17131"
-    },
-    {
       "id": "16023",
       "title": "ヒロイン？聖女？いいえ、オールワークスメイドです（誇）！",
       "image": "https://image.annict.com/k_e0nmy02t6H-Pnh5OFzwrjiWdFJq8O0R7gP8-UjKZQ/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12608/image/master-490243428a434b1b9b0b7d98cb0f3bea.jpg@webp",
       "season": "2026年夏",
       "url": "https://annict.com/works/16023"
+    },
+    {
+      "id": "17131",
+      "title": "落第賢者の学院無双 ～二度目の転生、Sランクチート魔術師冒険録～",
+      "image": "https://image.annict.com/rNh9rO3zyGf9TEHT3e_UdEba3uwUgX8PBObIfzna6fc/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13819/image/master-144b3bb55ac940b6aff40be5f4351498.jpg@webp",
+      "season": "2026年夏",
+      "url": "https://annict.com/works/17131"
     },
     {
       "id": "16519",
@@ -704,18 +711,18 @@
       "url": "https://annict.com/works/14000"
     },
     {
-      "id": "14109",
-      "title": "姫騎士は蛮族の嫁",
-      "image": "https://image.annict.com/BFDN4kUPjaCrqwyvJ6ZtkFDRRhkrIRAk_wfOZOYta1o/s:220:293/plain/s3://annict-user-contents/shrine/workimage/10923/image/master-392483184b21a605afce1d75d1dd8b9c.jpg@webp",
-      "season": "2026年春",
-      "url": "https://annict.com/works/14109"
-    },
-    {
       "id": "15393",
       "title": "レプリカだって、恋をする。",
       "image": "https://image.annict.com/iogSQP1WxnzidVrngf6frrkh0a-JWDAdgu7Rfm9qGsk/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12000/image/master-205a385f0a6f83be7ed459323a38aa82.jpg@webp",
       "season": "2026年春",
       "url": "https://annict.com/works/15393"
+    },
+    {
+      "id": "14109",
+      "title": "姫騎士は蛮族の嫁",
+      "image": "https://image.annict.com/BFDN4kUPjaCrqwyvJ6ZtkFDRRhkrIRAk_wfOZOYta1o/s:220:293/plain/s3://annict-user-contents/shrine/workimage/10923/image/master-392483184b21a605afce1d75d1dd8b9c.jpg@webp",
+      "season": "2026年春",
+      "url": "https://annict.com/works/14109"
     },
     {
       "id": "16264",
@@ -1313,18 +1320,18 @@
       "url": "https://annict.com/works/16835"
     },
     {
-      "id": "17319",
-      "title": "心臓に復讐を誓って",
-      "image": "https://image.annict.com/CZiew1Cy24jtMcKPFdW0_6VIatQgwYjD-sBP4vTBZxI/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14045/image/master-fa6f8c0c35b4289593eaf201034ab915.jpg@webp",
-      "season": "2026年冬",
-      "url": "https://annict.com/works/17319"
-    },
-    {
       "id": "17318",
       "title": "Mr.War -最強の元軍人-",
       "image": "https://image.annict.com/iayrQst9nMv_cxlLR791knfSzD0GHyXNztrk6Y3c6fs/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14044/image/master-defe7c5f0378970a14d6921254f05774.jpg@webp",
       "season": "2026年冬",
       "url": "https://annict.com/works/17318"
+    },
+    {
+      "id": "17319",
+      "title": "心臓に復讐を誓って",
+      "image": "https://image.annict.com/CZiew1Cy24jtMcKPFdW0_6VIatQgwYjD-sBP4vTBZxI/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14045/image/master-fa6f8c0c35b4289593eaf201034ab915.jpg@webp",
+      "season": "2026年冬",
+      "url": "https://annict.com/works/17319"
     },
     {
       "id": "14333",
@@ -1943,18 +1950,18 @@
       "url": "https://annict.com/works/15596"
     },
     {
-      "id": "12641",
-      "title": "ニャイト・オブ・ザ・リビングキャット",
-      "image": "https://image.annict.com/ClVP-PB3bi5Th1PACyO6DFrjLQjIRw8dkFYah9o4zCc/s:220:293/plain/s3://annict-user-contents/shrine/workimage/9213/image/master-6587f849c31bcbabe9c0921894b2b0ce.jpg@webp",
-      "season": "2025年夏",
-      "url": "https://annict.com/works/12641"
-    },
-    {
       "id": "14063",
       "title": "傷だらけ聖女より報復をこめて",
       "image": "https://image.annict.com/UJpov4eBLrbg5a1CBUU_dxSCjQ7BPHpgcz2QJgXXoiM/s:220:293/plain/s3://annict-user-contents/shrine/workimage/10879/image/master-a46bdaa1c3823071b69d0d63d427cab9.jpg@webp",
       "season": "2025年夏",
       "url": "https://annict.com/works/14063"
+    },
+    {
+      "id": "12641",
+      "title": "ニャイト・オブ・ザ・リビングキャット",
+      "image": "https://image.annict.com/ClVP-PB3bi5Th1PACyO6DFrjLQjIRw8dkFYah9o4zCc/s:220:293/plain/s3://annict-user-contents/shrine/workimage/9213/image/master-6587f849c31bcbabe9c0921894b2b0ce.jpg@webp",
+      "season": "2025年夏",
+      "url": "https://annict.com/works/12641"
     },
     {
       "id": "14894",

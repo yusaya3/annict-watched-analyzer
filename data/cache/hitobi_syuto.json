@@ -1,7 +1,7 @@
 {
   "username": "hitobi_syuto",
-  "fetchedAt": "2026-12-20T22:04:14.690Z",
-  "count": 981,
+  "fetchedAt": "2026-12-22T23:38:43.014Z",
+  "count": 982,
   "animes": [
     {
       "id": "9236",
@@ -30,6 +30,13 @@
       "image": "https://image.annict.com/JEDpLaE04X7PkMY7MoASwSEFhDFXuYHBlhn0q83jUHY/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14042/image/master-535ae87becbb260f2e3fc9ad072dc31a.jpg@webp",
       "season": "2026年秋",
       "url": "https://annict.com/works/17314"
+    },
+    {
+      "id": "16646",
+      "title": "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった",
+      "image": "https://image.annict.com/T44K5p4fcptSAkbm8auspNY9HLbnpvVkzxODFTIIgYU/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13292/image/master-a4948b281f034719604661302cd09a51.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/16646"
     },
     {
       "id": "17132",
@@ -249,18 +256,18 @@
       "url": "https://annict.com/works/17353"
     },
     {
-      "id": "17131",
-      "title": "落第賢者の学院無双 ～二度目の転生、Sランクチート魔術師冒険録～",
-      "image": "https://image.annict.com/rNh9rO3zyGf9TEHT3e_UdEba3uwUgX8PBObIfzna6fc/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13819/image/master-144b3bb55ac940b6aff40be5f4351498.jpg@webp",
-      "season": "2026年夏",
-      "url": "https://annict.com/works/17131"
-    },
-    {
       "id": "16023",
       "title": "ヒロイン？聖女？いいえ、オールワークスメイドです（誇）！",
       "image": "https://image.annict.com/k_e0nmy02t6H-Pnh5OFzwrjiWdFJq8O0R7gP8-UjKZQ/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12608/image/master-490243428a434b1b9b0b7d98cb0f3bea.jpg@webp",
       "season": "2026年夏",
       "url": "https://annict.com/works/16023"
+    },
+    {
+      "id": "17131",
+      "title": "落第賢者の学院無双 ～二度目の転生、Sランクチート魔術師冒険録～",
+      "image": "https://image.annict.com/rNh9rO3zyGf9TEHT3e_UdEba3uwUgX8PBObIfzna6fc/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13819/image/master-144b3bb55ac940b6aff40be5f4351498.jpg@webp",
+      "season": "2026年夏",
+      "url": "https://annict.com/works/17131"
     },
     {
       "id": "16519",
