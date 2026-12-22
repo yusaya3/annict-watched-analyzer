@@ -165381,5 +165381,64 @@
     "studios": [
       "ライデンフィルム"
     ]
+  },
+  "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい": {
+    "genres": [
+      "Action",
+      "Comedy",
+      "Drama",
+      "Mecha",
+      "Romance",
+      "Sci-Fi"
+    ],
+    "tags": [
+      {
+        "name": "Space",
+        "rank": 100
+      },
+      {
+        "name": "Isekai",
+        "rank": 98
+      },
+      {
+        "name": "Heterosexual",
+        "rank": 93
+      },
+      {
+        "name": "Female Harem",
+        "rank": 89
+      },
+      {
+        "name": "Elf",
+        "rank": 85
+      },
+      {
+        "name": "Space Opera",
+        "rank": 80
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 80
+      },
+      {
+        "name": "Maids",
+        "rank": 66
+      },
+      {
+        "name": "Guns",
+        "rank": 60
+      },
+      {
+        "name": "Robots",
+        "rank": 50
+      },
+      {
+        "name": "Seinen",
+        "rank": 50
+      }
+    ],
+    "studios": [
+      "studio A-CAT"
+    ]
   }
 }
