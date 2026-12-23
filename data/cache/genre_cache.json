@@ -165582,5 +165582,52 @@
     "studios": [
       "ディオメディア"
     ]
+  },
+  "塩対応の佐藤さんが俺にだけ甘い": {
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "tags": [
+      {
+        "name": "Heterosexual",
+        "rank": 96
+      },
+      {
+        "name": "Photography",
+        "rank": 68
+      },
+      {
+        "name": "Primarily Teen Cast",
+        "rank": 66
+      },
+      {
+        "name": "Food",
+        "rank": 60
+      },
+      {
+        "name": "School",
+        "rank": 60
+      },
+      {
+        "name": "Work",
+        "rank": 40
+      },
+      {
+        "name": "Iyashikei",
+        "rank": 30
+      },
+      {
+        "name": "Seinen",
+        "rank": 20
+      },
+      {
+        "name": "Kuudere",
+        "rank": 10
+      }
+    ],
+    "studios": [
+      "手塚プロダクション"
+    ]
   }
 }
