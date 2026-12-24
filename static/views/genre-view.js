@@ -372,7 +372,7 @@
               root.UIUtils.createAnimeCardHtml(item.anime, {
                 showGenre: false,
                 watchers: item.watchers,
-                showStoryBtn: true,
+                showStoryBtn: false,
                 eager: idx < 12
               }),
               { batchSize }
@@ -380,7 +380,7 @@
           } else {
             const sorted = root.AnalyzerEngine.sortAnimes(g.animesByUser?.[currentTab] || [], 'season-desc');
             root.UIUtils.renderLazyGrid(grid, sorted, (anime, idx) =>
-              root.UIUtils.createAnimeCardHtml(anime, { showGenre: false, showStoryBtn: true, eager: idx < 12 }),
+              root.UIUtils.createAnimeCardHtml(anime, { showGenre: false, showStoryBtn: false, eager: idx < 12 }),
               { batchSize }
             );
           }

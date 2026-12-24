@@ -173,7 +173,7 @@
         ({ anime, watchers }, idx) => root.UIUtils.createAnimeCardHtml(anime, {
           showGenre: false,
           watchers: watchers.length > 0 ? watchers : null,
-          showStoryBtn: true,
+          showStoryBtn: false,
           eager: idx < 12,
           extraMeta: watchers.length > 0
             ? `<span class="badge badge-blue" style="padding:0.06rem 0.35rem;font-size:0.66rem;">${watchers.length}人視聴</span>`

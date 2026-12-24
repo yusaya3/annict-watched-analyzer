@@ -387,7 +387,7 @@
           return root.UIUtils.createAnimeCardHtml(w, {
             showGenre: false,
             watchers: isUnion ? item.watchers : null,
-            showStoryBtn: true,
+            showStoryBtn: false,
             eager: idx < 12,
             extraMeta: extra
           });

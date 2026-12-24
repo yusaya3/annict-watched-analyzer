@@ -420,7 +420,7 @@
       }
 
       root.UIUtils.renderLazyGrid(grid, sorted, (anime, idx) =>
-        root.UIUtils.createAnimeCardHtml(anime, { showGenre: false, showStoryBtn: true, eager: idx < 12 })
+        root.UIUtils.createAnimeCardHtml(anime, { showGenre: false, showStoryBtn: false, eager: idx < 12 })
       );
     }
   };

@@ -381,6 +381,7 @@ async function run() {
     assert(vennRegionBtns >= 3, 'Venn region buttons missing');
     assert.strictEqual(await page.locator('#venn-genre-filter').count(), 0, 'Venn genre filter must be removed');
     assert.strictEqual(await page.locator('#venn-detail-grid .anime-card-genre-inline').count(), 0, 'Venn card genre label must be hidden');
+    assert.strictEqual(await page.locator('#venn-detail-grid .js-jump-story').count(), 0, 'Venn story button must be hidden');
 
     const waitVisibleThumbs = async (p, selector) => {
       await p.waitForFunction((sel) => {
@@ -424,6 +425,7 @@ async function run() {
     assert(initialInsightCards > 0, 'Insights initial view rendered 0 cards');
     assert.strictEqual(await page.locator('#insight-genre-select').count(), 0, 'Insights genre filter must be removed');
     assert.strictEqual(await page.locator('#insight-grid .anime-card-genre-inline').count(), 0, 'Insights card genre label must be hidden');
+    assert.strictEqual(await page.locator('#insight-grid .js-jump-story').count(), 0, 'Insights story button must be hidden');
     await waitVisibleThumbs(page, '#insight-grid .anime-card-thumb');
     await page.screenshot({ path: path.join(SS_DIR, 'pc_03_insights_dark.png') });
     await page.click('.insight-kpi-card[data-insight-mode="exclusive"]');
@@ -437,6 +439,7 @@ async function run() {
     await page.waitForSelector('#group-works-grid .anime-card', { timeout: 5000 });
     assert.strictEqual(await page.locator('#group-genre-select').count(), 1, 'Catalog genre filter must remain');
     assert.strictEqual(await page.locator('#group-works-grid .anime-card-genre-inline').count(), 0, 'Catalog card genre label must be hidden');
+    assert.strictEqual(await page.locator('#group-works-grid .js-jump-story').count(), 0, 'Catalog story button must be hidden');
     assert.strictEqual(await page.locator('#group-media-chips .chip-btn').count(), 7, 'Expected 7 media filter chips in catalog');
     const unionAllMeta = await page.textContent('#group-results-meta');
     await page.click('#group-media-chips .chip-btn[data-media="MOVIE"]');
@@ -506,6 +509,7 @@ async function run() {
     await page.screenshot({ path: path.join(SS_DIR, 'pc_06_genre_dark.png') });
     await page.locator('.genre-accordion-head').first().click();
     await page.waitForSelector('.genre-accordion-card.open .anime-card', { timeout: 5000 });
+    assert.strictEqual(await page.locator('.genre-accordion-card.open .js-jump-story').count(), 0, 'Genre view story button must be hidden');
     await waitVisibleThumbs(page, '.genre-accordion-card.open .anime-card-thumb');
     await page.screenshot({ path: path.join(SS_DIR, 'pc_06c_genre_expanded.png') });
     await page.click('[data-genre-subtab="inspector"]');
@@ -522,6 +526,7 @@ async function run() {
     await page.waitForSelector('#global-search-results .anime-card', { timeout: 5000 });
     assert.strictEqual(await page.locator('#search-genre-select').count(), 0, 'Search genre filter must be removed');
     assert.strictEqual(await page.locator('#global-search-results .anime-card-genre-inline').count(), 0, 'Search card genre label must be hidden');
+    assert.strictEqual(await page.locator('#global-search-results .js-jump-story').count(), 0, 'Search story button must be hidden');
     await waitVisibleThumbs(page, '#global-search-results .anime-card-thumb');
     await page.screenshot({ path: path.join(SS_DIR, 'pc_07_search_dark.png') });
     console.log('  ✔ 作品検索・逆引き 確認完了');
