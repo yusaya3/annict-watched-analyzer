@@ -6,6 +6,20 @@ const path = require('path');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 const IMG_PREFIX = 'https://image.annict.com/';
+const WORK_MEDIA_CACHE_PATH = path.join(ROOT_DIR, 'data/cache/work_media_cache.json');
+
+let _mediaCacheMemo = undefined;
+function loadWorkMediaCache() {
+  if (_mediaCacheMemo !== undefined) return _mediaCacheMemo;
+  try {
+    if (fs.existsSync(WORK_MEDIA_CACHE_PATH)) {
+      _mediaCacheMemo = JSON.parse(fs.readFileSync(WORK_MEDIA_CACHE_PATH, 'utf8'));
+      return _mediaCacheMemo;
+    }
+  } catch (e) {}
+  _mediaCacheMemo = null;
+  return null;
+}
 
 function shortenImg(url) {
   if (!url || url.includes('no-image') || url.includes('color-white-')) return '';
@@ -17,6 +31,9 @@ function shortenImg(url) {
  * 大文字小文字を無視してユーザーリストと視聴データを確実にマッピングする
  */
 function buildBootstrapPayload(userWatchedLists = {}, usersOrder = null) {
+  const mediaCache = loadWorkMediaCache();
+  const mediaById = mediaCache?.byId || {};
+  const mediaByTitle = mediaCache?.byTitle || {};
   const lowerKeyMap = new Map();
   for (const k of Object.keys(userWatchedLists)) {
     lowerKeyMap.set(k.toLowerCase(), k);
@@ -43,7 +60,7 @@ function buildBootstrapPayload(userWatchedLists = {}, usersOrder = null) {
         ids.push(id);
       }
       const ep = a.episodesCount ? Number(a.episodesCount) : 0;
-      const media = a.media ? String(a.media) : '';
+      const media = a.media ? String(a.media) : (mediaById[id] || mediaByTitle[a.title] || '');
       if (!works[id]) {
         const tuple = [a.title || '', a.season || '', shortenImg(a.image || '')];
         if (ep || media) {

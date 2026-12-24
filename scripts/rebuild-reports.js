@@ -19,7 +19,7 @@ async function main() {
   }
 
   const userFiles = fs.readdirSync(cacheDir).filter(
-    f => f.endsWith('.json') && !f.includes('genre') && !f.includes('image') && !f.includes('hires')
+    f => f.endsWith('.json') && !f.includes('genre') && !f.includes('image') && !f.includes('hires') && !f.includes('media')
   );
   const userWatchedLists = {};
   const lowerKeyMap = new Map();

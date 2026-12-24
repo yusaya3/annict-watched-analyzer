@@ -6,7 +6,6 @@
     container: null,
     scope: 'members', // 'members' | 'all'
     query: '',
-    genreFilter: 'ALL',
 
     mount(container) {
       if (this.mounted) return;
@@ -36,9 +35,6 @@
                     <i class="fa-solid fa-globe"></i> Annict全作品
                   </button>
                 </div>
-                <select id="search-genre-select" class="select-control" aria-label="ジャンル絞り込み">
-                  <option value="ALL">ジャンル: すべて</option>
-                </select>
               </div>
 
               <div class="search-field">
@@ -52,16 +48,6 @@
           </div>
         </div>
       `;
-
-      const genreSel = container.querySelector('#search-genre-select');
-      if (genreSel && root.GenreEngine) {
-        root.GenreEngine.GENRE_DEFINITIONS.forEach(g => {
-          const opt = document.createElement('option');
-          opt.value = g.id;
-          opt.textContent = `ジャンル: ${g.label}`;
-          genreSel.appendChild(opt);
-        });
-      }
 
       container.querySelectorAll('[data-search-scope]').forEach(btn => {
         btn.addEventListener('click', async () => {
@@ -93,11 +79,6 @@
         clearBtn.style.display = 'none';
         this.renderResults();
         input?.focus();
-      });
-
-      genreSel?.addEventListener('change', (e) => {
-        this.genreFilter = e.target.value;
-        this.renderResults();
       });
     },
 
@@ -178,9 +159,6 @@
           return tLower.includes(qLower) || String(anime.id) === qLower;
         });
       }
-      if (this.genreFilter !== 'ALL') {
-        items = items.filter(({ anime }) => root.AppStore.getWorkCategory(anime.title) === this.genreFilter);
-      }
 
       if (this.scope === 'members') {
         const parseW = root.AnalyzerEngine.parseSeasonWeight;
@@ -193,7 +171,7 @@
         grid,
         items,
         ({ anime, watchers }, idx) => root.UIUtils.createAnimeCardHtml(anime, {
-          showGenre: true,
+          showGenre: false,
           watchers: watchers.length > 0 ? watchers : null,
           showStoryBtn: true,
           eager: idx < 12,

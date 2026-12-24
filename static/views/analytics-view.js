@@ -306,7 +306,7 @@
                   root.UIUtils.renderLazyGrid(
                     gridEl,
                     animes,
-                    (a, idx) => root.UIUtils.createAnimeCardHtml(a, { showGenre: true, eager: idx < 12 }),
+                    (a, idx) => root.UIUtils.createAnimeCardHtml(a, { showGenre: false, eager: idx < 12 }),
                     { batchSize: 48 }
                   );
                 }

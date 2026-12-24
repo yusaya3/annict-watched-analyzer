@@ -586,6 +586,7 @@
       if (!bestMedia) return null;
 
       return {
+        format: bestMedia.format || '',
         genres: bestMedia.genres || [],
         tags: (bestMedia.tags || []).filter(tag => !tag.isMediaSpoiler).map(tag => ({ name: tag.name, rank: tag.rank })),
         studios: extractAniListStudios(bestMedia)

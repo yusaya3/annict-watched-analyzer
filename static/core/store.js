@@ -102,6 +102,10 @@
     return cat;
   }
 
+  function getWorkMedia(work) {
+    return root.AnalyzerEngine.resolveWorkMedia(work, state.genreMap);
+  }
+
   function getEffectiveUsers() {
     const effective = state.enabledUsers.filter(u =>
       state.registeredUsers.some(r => r.toLowerCase() === u.toLowerCase())
@@ -193,7 +197,7 @@
     }
   }
 
-  const GENRE_SCHEMA_VER = 'v3.2';
+  const GENRE_SCHEMA_VER = 'v3.3';
 
   function mergeWorkGenreEntry(prev, val) {
     if (!val || typeof val !== 'object') return { changed: false, entry: prev };
@@ -205,10 +209,12 @@
     const nextS = (Array.isArray(val.s) && val.s.length > 0) ? val.s : prevS;
     const prevG = Array.isArray(prev.g) ? prev.g : [];
     const nextG = (Array.isArray(val.g) && val.g.length > 0) ? val.g : prevG;
+    const nextF = val.f || prev.f || '';
     const studiosChanged = nextS.length !== prevS.length || nextS.some((x, idx) => x !== prevS[idx]);
-    const changed = nextCat !== prev.c || studiosChanged;
+    const changed = nextCat !== prev.c || studiosChanged || nextF !== (prev.f || '');
     const entry = { c: nextCat, g: nextG };
     if (nextS.length > 0) entry.s = nextS;
+    if (nextF) entry.f = nextF;
     return { changed, entry };
   }
 
@@ -406,6 +412,8 @@
                 const studios = Array.isArray(media.studios) ? media.studios : [];
                 const nextEntry = { c: cat, g: media.genres || [] };
                 if (studios.length > 0) nextEntry.s = studios;
+                const normFmt = root.AnalyzerEngine.normalizeWorkMedia(media.format || '');
+                if (normFmt) nextEntry.f = normFmt;
                 state.genreMap[a.title] = nextEntry;
               }
             } catch (e) {}
@@ -574,10 +582,11 @@
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const data = await res.json();
         const items = data.items || [];
-        state.popularWorks = items.map(([id, title, season], idx) => ({
+        state.popularWorks = items.map(([id, title, season, mediaCode], idx) => ({
           id: String(id),
           title: title || '',
           season: season || '',
+          media: root.AnalyzerEngine.normalizeWorkMedia(mediaCode || ''),
           image: '',
           url: `https://annict.com/works/${id}`,
           popularRank: idx + 1
@@ -668,6 +677,7 @@
     selectAllEnabledUsers,
     keepSingleEnabledUser,
     getWorkCategory,
+    getWorkMedia,
     recalculate,
     markAllDirty,
     markViewsDirty,

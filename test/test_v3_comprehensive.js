@@ -8,7 +8,7 @@ const { chromium } = require('playwright');
 const { createApp } = require('../bin/annict-analyzer.js');
 const GenreEngine = require('../static/core/genre-engine.js');
 const StudioDictionary = require('../static/core/studio-dictionary.js');
-const { AnalyzerEngine, matchEra, resolveCategoryId } = require('../static/core/analyzer-engine.js');
+const { AnalyzerEngine, matchEra, resolveCategoryId, normalizeWorkMedia, resolveWorkMedia } = require('../static/core/analyzer-engine.js');
 const { GenreClient } = require('../lib/labs/genre-client.js');
 const { buildBootstrapPayload } = require('../scripts/build-bootstrap.js');
 const { PersistentMapCache } = require('../lib/services/cache-service.js');
@@ -52,6 +52,16 @@ async function run() {
   assert.strictEqual(matchEra('', 'classic'), false);
   assert.strictEqual(matchEra('', 'unknown'), true);
   assert.strictEqual(matchEra('1995年春', 'classic'), true);
+  assert.strictEqual(normalizeWorkMedia('T'), 'TV');
+  assert.strictEqual(normalizeWorkMedia('M'), 'MOVIE');
+  assert.strictEqual(normalizeWorkMedia('S'), 'SHORT');
+  assert.strictEqual(normalizeWorkMedia('TV_SHORT'), 'SHORT');
+  assert.strictEqual(normalizeWorkMedia('O'), 'OVA');
+  assert.strictEqual(normalizeWorkMedia('W'), 'WEB');
+  assert.strictEqual(normalizeWorkMedia('X'), 'OTHER');
+  assert.strictEqual(resolveWorkMedia({ title: 'あいうら' }, builtWg), 'SHORT');
+  assert.strictEqual(resolveWorkMedia({ title: '君の名は。' }, builtWg), 'MOVIE');
+  assert.strictEqual(resolveWorkMedia({ title: '劇場版 未知のアニメ' }, {}), 'MOVIE');
   assert.strictEqual(StudioDictionary.identifyStudio('男子高校生の日常')?.name, 'サンライズ');
   assert.strictEqual(StudioDictionary.identifyStudio('異能バトルは日常系のなかで')?.name, 'TRIGGER');
   assert.strictEqual(StudioDictionary.identifyStudio('ワンパンマン 第2期')?.name, 'J.C.STAFF');
@@ -74,10 +84,13 @@ async function run() {
   assert.deepStrictEqual(StudioDictionary.resolveStudiosForAnime('怪物王女-Princess Resurrection-', builtWg), ['マッドハウス']);
   assert.deepStrictEqual(StudioDictionary.resolveStudiosForAnime('THE IDOLM@STER', builtWg), ['A-1 Pictures']);
 
-  // story 全128バケットスコア[0, 1000]クランプ & featured正規化 & popular #1 検証
+  // story 全128バケットスコア[0, 1000]クランプ & featured正規化 & popular #1 & メディア種別 検証
   const popIndex = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../static/res/popular/index.json'), 'utf8'));
   assert(popIndex.items.length > 17000, 'popular index item count too low');
   assert(popIndex.items[0][1].includes('まどか'), `popular #1 expected Madoka got ${popIndex.items[0][1]}`);
+  assert.strictEqual(popIndex.items[0][3], 'T', `popular #1 expected media code T got ${popIndex.items[0][3]}`);
+  const popMovie = popIndex.items.find(it => it[1] === '君の名は。');
+  assert(popMovie && popMovie[3] === 'M', `expected 君の名は。 to have media code M, got ${popMovie?.[3]}`);
   const storyIdx = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../static/res/story/index.json'), 'utf8'));
   assert(storyIdx.featured.every(id => typeof id === 'string'), 'story featured IDs must be strings');
   for (let b = 0; b < 128; b++) {
@@ -363,9 +376,11 @@ async function run() {
     assert(!layoutCheck.xssHtml.includes('<img'), 'escapeHtml failed');
     assert.strictEqual(layoutCheck.safeHttp, 'https://annict.com/works/1');
 
-    // ベン図領域ボタン確認
+    // ベン図領域ボタン確認 & ジャンル表記/フィルタ非表示確認
     const vennRegionBtns = await page.locator('.js-venn-region-btn').count();
     assert(vennRegionBtns >= 3, 'Venn region buttons missing');
+    assert.strictEqual(await page.locator('#venn-genre-filter').count(), 0, 'Venn genre filter must be removed');
+    assert.strictEqual(await page.locator('#venn-detail-grid .anime-card-genre-inline').count(), 0, 'Venn card genre label must be hidden');
 
     const waitVisibleThumbs = async (p, selector) => {
       await p.waitForFunction((sel) => {
@@ -396,6 +411,7 @@ async function run() {
     assert.strictEqual(await page.locator('#pair-modal-search').count(), 1, 'Pair modal search missing');
     assert.strictEqual(await page.locator('#pair-modal-sort').count(), 1, 'Pair modal sort missing');
     await page.waitForSelector('#pair-modal-grid .anime-card', { timeout: 5000 });
+    assert.strictEqual(await page.locator('#pair-modal-grid .anime-card-genre-inline').count(), 0, 'Pair modal card genre label must be hidden');
     await waitVisibleThumbs(page, '#pair-modal-grid .anime-card-thumb');
     await page.screenshot({ path: path.join(SS_DIR, 'pc_02b_pair_modal.png') });
     await page.click('#btn-done-pair-modal');
@@ -406,6 +422,8 @@ async function run() {
     await page.waitForSelector('.insight-kpi-card', { timeout: 5000 });
     const initialInsightCards = await page.locator('#insight-grid .anime-card').count();
     assert(initialInsightCards > 0, 'Insights initial view rendered 0 cards');
+    assert.strictEqual(await page.locator('#insight-genre-select').count(), 0, 'Insights genre filter must be removed');
+    assert.strictEqual(await page.locator('#insight-grid .anime-card-genre-inline').count(), 0, 'Insights card genre label must be hidden');
     await waitVisibleThumbs(page, '#insight-grid .anime-card-thumb');
     await page.screenshot({ path: path.join(SS_DIR, 'pc_03_insights_dark.png') });
     await page.click('.insight-kpi-card[data-insight-mode="exclusive"]');
@@ -414,9 +432,23 @@ async function run() {
     await page.waitForTimeout(200);
     console.log(`  ✔ 視聴インサイト 初期表示(${initialInsightCards}件) & 3モード切替 確認完了`);
 
-    // グループ作品カタログビュー
+    // グループ作品カタログビュー (ジャンルフィルタ維持・カードジャンル表記非表示・作品種別絞り込み検証)
     await page.click('.nav-item[data-view="group"]');
     await page.waitForSelector('#group-works-grid .anime-card', { timeout: 5000 });
+    assert.strictEqual(await page.locator('#group-genre-select').count(), 1, 'Catalog genre filter must remain');
+    assert.strictEqual(await page.locator('#group-works-grid .anime-card-genre-inline').count(), 0, 'Catalog card genre label must be hidden');
+    assert.strictEqual(await page.locator('#group-media-chips .chip-btn').count(), 7, 'Expected 7 media filter chips in catalog');
+    const unionAllMeta = await page.textContent('#group-results-meta');
+    await page.click('#group-media-chips .chip-btn[data-media="MOVIE"]');
+    await page.waitForTimeout(150);
+    const unionMovieMeta = await page.textContent('#group-results-meta');
+    assert(unionMovieMeta !== unionAllMeta && !unionMovieMeta.includes('該当 0 件'), `Catalog union MOVIE filter failed: ${unionMovieMeta}`);
+    await page.click('#group-media-chips .chip-btn[data-media="SHORT"]');
+    await page.waitForTimeout(150);
+    const unionShortMeta = await page.textContent('#group-results-meta');
+    assert(unionShortMeta !== unionAllMeta && !unionShortMeta.includes('該当 0 件'), `Catalog union SHORT filter failed: ${unionShortMeta}`);
+    await page.click('#group-media-chips .chip-btn[data-media="all"]');
+    await page.waitForTimeout(150);
     await waitVisibleThumbs(page, '#group-works-grid .anime-card-thumb');
     await page.screenshot({ path: path.join(SS_DIR, 'pc_04_group_union.png') });
     await page.click('[data-group-subtab="unwatched"]');
@@ -425,13 +457,19 @@ async function run() {
       return b && b.textContent !== '読込中' && parseInt(b.textContent.replace(/,/g, ''), 10) > 10000;
     }, { timeout: 10000 });
     await page.waitForSelector('#group-works-grid .anime-card-thumb', { timeout: 8000 });
+    await page.click('#group-media-chips .chip-btn[data-media="SHORT"]');
+    await page.waitForTimeout(150);
+    const unwatchedShortMeta = await page.textContent('#group-results-meta');
+    assert(!unwatchedShortMeta.includes('該当 0 件'), `Catalog unwatched SHORT filter failed: ${unwatchedShortMeta}`);
+    await page.click('#group-media-chips .chip-btn[data-media="all"]');
+    await page.waitForTimeout(150);
     await page.waitForFunction(() => {
       const imgs = Array.from(document.querySelectorAll('#group-works-grid .anime-card-thumb')).slice(0, 6);
       return imgs.length >= 1 && imgs.some(img => img.complete && img.naturalWidth > 0 && img.classList.contains('is-loaded'));
     }, { timeout: 8000 }).catch(() => {});
     await page.waitForTimeout(300);
     await page.screenshot({ path: path.join(SS_DIR, 'pc_04b_group_unwatched.png') });
-    console.log('  ✔ グループカタログ (和集合 + 未視聴17,350作分割ロード + 画像シャード) 確認完了');
+    console.log(`  ✔ グループカタログ (種別絞り込み 映画:${unionMovieMeta.split('/')[0].trim()} / ショート:${unionShortMeta.split('/')[0].trim()} / 未視聴ショート:${unwatchedShortMeta.split('/')[0].trim()}) 確認完了`);
 
     // 視聴アナリティクスビュー
     await page.click('.nav-item[data-view="analytics"]');
@@ -449,6 +487,7 @@ async function run() {
     await page.screenshot({ path: path.join(SS_DIR, 'pc_05b_analytics_timeline.png') });
     await page.locator('.timeline-row-head').first().click();
     await page.waitForSelector('.timeline-drawer .anime-card', { timeout: 3000 });
+    assert.strictEqual(await page.locator('.timeline-drawer .anime-card-genre-inline').count(), 0, 'Timeline drawer card genre label must be hidden');
     await page.locator('#analytics-studio-grid').scrollIntoViewIfNeeded();
     await page.waitForSelector('#analytics-studio-grid .studio-card .studio-item', { timeout: 5000 });
     await page.locator('#analytics-studio-grid .studio-item-head').first().click();
@@ -481,6 +520,8 @@ async function run() {
     await page.waitForSelector('#global-search-input', { timeout: 5000 });
     await page.fill('#global-search-input', 'まどか');
     await page.waitForSelector('#global-search-results .anime-card', { timeout: 5000 });
+    assert.strictEqual(await page.locator('#search-genre-select').count(), 0, 'Search genre filter must be removed');
+    assert.strictEqual(await page.locator('#global-search-results .anime-card-genre-inline').count(), 0, 'Search card genre label must be hidden');
     await waitVisibleThumbs(page, '#global-search-results .anime-card-thumb');
     await page.screenshot({ path: path.join(SS_DIR, 'pc_07_search_dark.png') });
     console.log('  ✔ 作品検索・逆引き 確認完了');
@@ -493,14 +534,14 @@ async function run() {
     const storyStats = await page.evaluate(() => {
       const pills = Array.from(document.querySelectorAll('.sim-card-score-pill')).map(el => parseFloat(el.textContent));
       const presets = Array.from(document.querySelectorAll('.js-story-preset')).map(el => parseFloat(el.getAttribute('data-w')));
-      const genres = Array.from(document.querySelectorAll('#story-filter-genre option')).map(el => el.value);
-      return { pills, presets, genres };
+      const genreFilterCount = document.querySelectorAll('#story-filter-genre').length;
+      const genreChipCount = document.querySelectorAll('#story-top30-section .anime-card-genre-inline').length;
+      return { pills, presets, genreFilterCount, genreChipCount };
     });
     assert(storyStats.pills.every(p => p >= 0 && p <= 100), `Found story score > 100%: ${JSON.stringify(storyStats.pills)}`);
     assert.deepStrictEqual(storyStats.presets, [0.2, 0.5, 0.8], `Preset order mismatch: ${storyStats.presets}`);
-    assert(!storyStats.genres.some(g => g !== 'ALL' && g.includes(',')), 'Composite comma-joined genres still present in dropdown');
-    assert(!storyStats.genres.includes('etc.'), 'Genre slash split corrupted dropdown (found etc.)');
-    assert(storyStats.genres.includes('SF/ファンタジー'), 'Expected slash genre SF/ファンタジー intact');
+    assert.strictEqual(storyStats.genreFilterCount, 0, 'Story genre filter must be removed');
+    assert.strictEqual(storyStats.genreChipCount, 0, 'Story card genre chip must be hidden');
     await waitVisibleThumbs(page, '#story-top30-section .anime-card-thumb');
     await page.screenshot({ path: path.join(SS_DIR, 'pc_08_story_dark.png') });
     await page.locator('#story-top30-section .card-header').scrollIntoViewIfNeeded();

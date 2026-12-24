@@ -7,7 +7,6 @@
     activeAnimes: [],
     activeRegionTitle: '',
     filterQuery: '',
-    filterGenre: 'ALL',
     sortMode: 'season-desc',
     sets: [],
     activeRegionKey: '',
@@ -56,9 +55,6 @@
                   <input type="text" id="venn-detail-search" class="input-text" placeholder="この領域内をタイトル絞り込み..." />
                   <button type="button" id="venn-detail-clear" class="input-clear-btn" style="display:none;"><i class="fa-solid fa-xmark"></i></button>
                 </div>
-                <select id="venn-genre-filter" class="select-control" aria-label="ジャンル絞り込み">
-                  <option value="ALL">ジャンル: すべて</option>
-                </select>
                 <select id="venn-sort-select" class="select-control" aria-label="並び替え">
                   <option value="season-desc">放送時期が新しい順</option>
                   <option value="season-asc">放送時期が古い順</option>
@@ -72,17 +68,6 @@
         </div>
       `;
 
-      // ジャンル選択肢生成
-      const genreSel = container.querySelector('#venn-genre-filter');
-      if (genreSel && root.GenreEngine) {
-        root.GenreEngine.GENRE_DEFINITIONS.forEach(g => {
-          const opt = document.createElement('option');
-          opt.value = g.id;
-          opt.textContent = `ジャンル: ${g.label}`;
-          genreSel.appendChild(opt);
-        });
-      }
-
       const searchInput = container.querySelector('#venn-detail-search');
       const clearBtn = container.querySelector('#venn-detail-clear');
       searchInput?.addEventListener('input', (e) => {
@@ -94,11 +79,6 @@
         if (searchInput) searchInput.value = '';
         this.filterQuery = '';
         clearBtn.style.display = 'none';
-        this.renderFilteredGrid();
-      });
-
-      genreSel?.addEventListener('change', (e) => {
-        this.filterGenre = e.target.value;
         this.renderFilteredGrid();
       });
 
@@ -429,9 +409,6 @@
       if (this.filterQuery) {
         list = list.filter(a => (a.title || '').toLowerCase().includes(this.filterQuery));
       }
-      if (this.filterGenre && this.filterGenre !== 'ALL') {
-        list = list.filter(a => root.AppStore.getWorkCategory(a.title) === this.filterGenre);
-      }
 
       const sorted = root.AnalyzerEngine.sortAnimes(list, this.sortMode);
 
@@ -443,7 +420,7 @@
       }
 
       root.UIUtils.renderLazyGrid(grid, sorted, (anime, idx) =>
-        root.UIUtils.createAnimeCardHtml(anime, { showGenre: true, showStoryBtn: true, eager: idx < 12 })
+        root.UIUtils.createAnimeCardHtml(anime, { showGenre: false, showStoryBtn: true, eager: idx < 12 })
       );
     }
   };

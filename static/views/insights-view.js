@@ -7,7 +7,6 @@
     activeMode: 'all', // 'all' | 'exclusive' | 'missing'
     _hasUserInteracted: false,
     activeUser: null,
-    filterGenre: 'ALL',
     filterQuery: '',
     sortMode: 'season-desc',
 
@@ -55,9 +54,6 @@
                 <input type="text" id="insight-search-input" class="input-text" placeholder="タイトルで絞り込み..." />
                 <button type="button" id="insight-search-clear" class="input-clear-btn" style="display:none;"><i class="fa-solid fa-xmark"></i></button>
               </div>
-              <select id="insight-genre-select" class="select-control" aria-label="ジャンル絞り込み">
-                <option value="ALL">ジャンル: すべて</option>
-              </select>
               <select id="insight-sort-select" class="select-control" aria-label="並び替え">
                 <option value="season-desc">放送時期が新しい順</option>
                 <option value="season-asc">放送時期が古い順</option>
@@ -69,16 +65,6 @@
           </div>
         </div>
       `;
-
-      const genreSel = container.querySelector('#insight-genre-select');
-      if (genreSel && root.GenreEngine) {
-        root.GenreEngine.GENRE_DEFINITIONS.forEach(g => {
-          const opt = document.createElement('option');
-          opt.value = g.id;
-          opt.textContent = `ジャンル: ${g.label}`;
-          genreSel.appendChild(opt);
-        });
-      }
 
       container.querySelectorAll('.insight-kpi-card').forEach(btn => {
         btn.addEventListener('click', () => {
@@ -99,11 +85,6 @@
         if (searchInput) searchInput.value = '';
         this.filterQuery = '';
         clearBtn.style.display = 'none';
-        this.renderGrid();
-      });
-
-      genreSel?.addEventListener('change', (e) => {
-        this.filterGenre = e.target.value;
         this.renderGrid();
       });
 
@@ -233,16 +214,13 @@
       if (this.filterQuery) {
         list = list.filter(a => (a.title || '').toLowerCase().includes(this.filterQuery));
       }
-      if (this.filterGenre && this.filterGenre !== 'ALL') {
-        list = list.filter(a => root.AppStore.getWorkCategory(a.title) === this.filterGenre);
-      }
 
       const sorted = root.AnalyzerEngine.sortAnimes(list, this.sortMode);
 
       if (badge) badge.textContent = `${sorted.length.toLocaleString()}作品`;
 
       root.UIUtils.renderLazyGrid(grid, sorted, (anime, idx) =>
-        root.UIUtils.createAnimeCardHtml(anime, { showGenre: true, showStoryBtn: true, eager: idx < 12 })
+        root.UIUtils.createAnimeCardHtml(anime, { showGenre: false, showStoryBtn: true, eager: idx < 12 })
       );
     }
   };

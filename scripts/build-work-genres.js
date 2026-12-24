@@ -6,6 +6,19 @@ const GenreEngine = require('../static/core/genre-engine.js');
 const StudioDictionary = require('../static/core/studio-dictionary.js');
 const { resolveCategoryId } = require('../static/core/analyzer-engine.js');
 
+const WORK_MEDIA_CACHE_PATH = path.join(__dirname, '../data/cache/work_media_cache.json');
+const MEDIA_TO_CODE = { TV: 'T', MOVIE: 'M', SHORT: 'S', TV_SHORT: 'S', OVA: 'O', OAD: 'O', WEB: 'W', ONA: 'W', OTHER: 'X', SPECIAL: 'X', MUSIC: 'X' };
+
+function loadMediaByTitle() {
+  try {
+    if (fs.existsSync(WORK_MEDIA_CACHE_PATH)) {
+      const d = JSON.parse(fs.readFileSync(WORK_MEDIA_CACHE_PATH, 'utf8'));
+      return d?.byTitle || {};
+    }
+  } catch (e) {}
+  return {};
+}
+
 function normalizeStudiosList(rawStudios) {
   if (!Array.isArray(rawStudios) || rawStudios.length === 0) return [];
   const out = [];
@@ -114,6 +127,16 @@ function buildWorkGenresMap(rawGenreCache, storyIndexPath = path.join(__dirname,
   for (const [title, studios] of cachedStudiosByTitle.entries()) {
     if (compact[title] && (!compact[title].s || compact[title].s.length === 0)) {
       compact[title].s = studios;
+    }
+  }
+
+  // 第6パス: 作品種別コード (T/M/S/O/W/X) を付与（既存IndexedDB環境でも即座に種別絞り込みを有効化）
+  const mediaByTitle = loadMediaByTitle();
+  for (const [title, entry] of Object.entries(compact)) {
+    const rawMedia = mediaByTitle[title];
+    const code = rawMedia ? MEDIA_TO_CODE[String(rawMedia).toUpperCase()] : '';
+    if (code) {
+      entry.f = code;
     }
   }
 

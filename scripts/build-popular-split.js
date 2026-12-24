@@ -7,6 +7,41 @@ const path = require('path');
 const ROOT_DIR = path.resolve(__dirname, '..');
 const IMG_PREFIX = 'https://image.annict.com/';
 const SHARD_COUNT = 16;
+const WORK_MEDIA_CACHE_PATH = path.join(ROOT_DIR, 'data/cache/work_media_cache.json');
+
+const MEDIA_TO_CODE = {
+  TV: 'T',
+  MOVIE: 'M',
+  SHORT: 'S',
+  TV_SHORT: 'S',
+  OVA: 'O',
+  OAD: 'O',
+  WEB: 'W',
+  ONA: 'W',
+  OTHER: 'X',
+  SPECIAL: 'X',
+  MUSIC: 'X',
+  T: 'T',
+  M: 'M',
+  S: 'S',
+  O: 'O',
+  W: 'W',
+  X: 'X'
+};
+
+function toMediaCode(raw) {
+  if (!raw) return '';
+  return MEDIA_TO_CODE[String(raw).trim().toUpperCase()] || '';
+}
+
+function loadWorkMediaCache() {
+  try {
+    if (fs.existsSync(WORK_MEDIA_CACHE_PATH)) {
+      return JSON.parse(fs.readFileSync(WORK_MEDIA_CACHE_PATH, 'utf8'));
+    }
+  } catch (e) {}
+  return null;
+}
 
 function shortenImg(url) {
   if (!url) return '';
@@ -32,13 +67,18 @@ function getShardIndex(id) {
 function writePopularSplitAssets(works, outDir = path.join(ROOT_DIR, 'static/res/popular')) {
   fs.mkdirSync(outDir, { recursive: true });
 
+  const mediaCache = loadWorkMediaCache();
+  const mediaById = mediaCache?.byId || {};
+  const mediaByTitle = mediaCache?.byTitle || {};
+
   const items = [];
   const imgShards = Array.from({ length: SHARD_COUNT }, () => ({}));
 
   for (const w of works) {
     if (!w || !w.id) continue;
     const id = String(w.id);
-    items.push([id, w.title || '', w.season || '']);
+    const mediaCode = toMediaCode(w.media || mediaById[id] || mediaByTitle[w.title] || '');
+    items.push(mediaCode ? [id, w.title || '', w.season || '', mediaCode] : [id, w.title || '', w.season || '']);
     const cleanImg = shortenImg(w.image || '');
     if (cleanImg) {
       const sIdx = getShardIndex(id);
@@ -47,7 +87,7 @@ function writePopularSplitAssets(works, outDir = path.join(ROOT_DIR, 'static/res
   }
 
   const indexPayload = {
-    version: 2,
+    version: 3,
     generatedAt: new Date().toISOString(),
     count: items.length,
     items
@@ -77,12 +117,13 @@ function cleanAndRebuildPopular() {
       const f = path.join(popularDir, `imgs_${String(i).padStart(2, '0')}.json`);
       return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : {};
     });
-    rawWorks = (idx.items || []).map(([id, title, season]) => {
+    rawWorks = (idx.items || []).map(([id, title, season, mediaCode]) => {
       const rawImg = shards[getShardIndex(id)]?.[id] || '';
       return {
         id: String(id),
         title: title || '',
         season: season || '',
+        media: mediaCode || '',
         image: rawImg ? (rawImg.startsWith('http') ? rawImg : `${IMG_PREFIX}${rawImg}`) : ''
       };
     });

@@ -186,7 +186,7 @@
             : `該当: ${filtered.length.toLocaleString()} / ${common.length.toLocaleString()} 作`;
         }
         root.UIUtils.renderLazyGrid(gridEl, sorted, (anime, idx) =>
-          root.UIUtils.createAnimeCardHtml(anime, { showGenre: true, showStoryBtn: false, eager: idx < 12 })
+          root.UIUtils.createAnimeCardHtml(anime, { showGenre: false, showStoryBtn: false, eager: idx < 12 })
         );
       };
 

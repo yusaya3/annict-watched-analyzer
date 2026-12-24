@@ -579,7 +579,9 @@ function createApp() {
               : ((Array.isArray(entry.studios) && entry.studios.length > 0)
                   ? entry.studios
                   : (Array.isArray(compactBase[t]?.s) ? compactBase[t].s : []));
-            workGenres[t] = studios.length > 0 ? { c, g: genres, s: studios } : { c, g: genres };
+            const wgEntry = studios.length > 0 ? { c, g: genres, s: studios } : { c, g: genres };
+            if (compactBase[t]?.f) wgEntry.f = compactBase[t].f;
+            workGenres[t] = wgEntry;
           }
         }).catch(() => {});
       } catch (genreErr) {}

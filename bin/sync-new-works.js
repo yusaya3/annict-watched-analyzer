@@ -41,7 +41,7 @@ function loadExistingWorks() {
         }
         return {};
       });
-      return (idxData.items || []).map(([id, title, season]) => {
+      return (idxData.items || []).map(([id, title, season, mediaCode]) => {
         const shard = imgMaps[getShardIndex(id)];
         const rawImg = shard ? (shard[id] || '') : '';
         const image = rawImg && !rawImg.startsWith('http') ? `${IMG_PREFIX}${rawImg}` : rawImg;
@@ -49,6 +49,7 @@ function loadExistingWorks() {
           id: String(id),
           title: title || '',
           season: season || '',
+          media: mediaCode || '',
           image,
           url: `https://annict.com/works/${id}`
         };

@@ -43,7 +43,6 @@
     history: [],
     plotWeight: 0.5,
     filterEra: 'ALL',
-    filterGenre: 'ALL',
     onlyUnwatchedByGroup: false,
     synopsisTab: 'summary',
     pendingJumpTitle: null,
@@ -95,9 +94,6 @@
                 <option value="2010s">2010年代 (2010〜2019)</option>
                 <option value="2000s">2000年代 (2000〜2009)</option>
                 <option value="1990s">1990年代 (1990〜1999)</option>
-              </select>
-              <select id="story-filter-genre" class="select-control" aria-label="ジャンル絞り込み">
-                <option value="ALL">ジャンル: すべて</option>
               </select>
               <label class="chip-btn" style="cursor:pointer;">
                 <input type="checkbox" id="story-filter-unwatched" style="accent-color:var(--accent-pink);" />
@@ -176,10 +172,6 @@
 
       this.container.querySelector('#story-filter-era')?.addEventListener('change', (e) => {
         this.filterEra = e.target.value;
-        this.renderTop30();
-      });
-      this.container.querySelector('#story-filter-genre')?.addEventListener('change', (e) => {
-        this.filterGenre = e.target.value;
         this.renderTop30();
       });
       this.container.querySelector('#story-filter-unwatched')?.addEventListener('change', (e) => {
@@ -350,18 +342,12 @@
           const data = await res.json();
           this.indexData = data;
           this.worksMeta = {};
-          const genreFreq = new Map();
 
           for (const [wid, tuple] of Object.entries(data.works || {})) {
-            const rawG = tuple[2] || '';
-            const tokens = rawG.split(/[,、]/).map(s => s.trim()).filter(s => s && s !== 'その他');
-            tokens.forEach(t => genreFreq.set(t, (genreFreq.get(t) || 0) + 1));
             this.worksMeta[wid] = {
               id: wid,
               t: tuple[0] || '',
               y: tuple[1] || null,
-              g: rawG,
-              genreTokens: tokens,
               img: root.AnalyzerEngine.expandAnnictImg(tuple[3] || ''),
               aid: tuple[4] || ''
             };
@@ -369,15 +355,6 @@
 
           const totalBadge = this.container.querySelector('#story-total-label');
           if (totalBadge) totalBadge.textContent = `${(data.total || 0).toLocaleString()} 作品収録`;
-
-          const genreSel = this.container.querySelector('#story-filter-genre');
-          if (genreSel) {
-            const baseGenres = Array.from(genreFreq.entries())
-              .sort((a, b) => b[1] - a[1] || root.AnalyzerEngine.compareTitlesJa(a[0], b[0]))
-              .map(([name]) => name);
-            genreSel.innerHTML = '<option value="ALL">ジャンル: すべて</option>' +
-              baseGenres.map(g => `<option value="${root.UIUtils.escapeHtml(g)}">${root.UIUtils.escapeHtml(g)}</option>`).join('');
-          }
 
           const chipsEl = this.container.querySelector('#story-featured-chips');
           if (chipsEl && data.featured) {
@@ -575,7 +552,6 @@
               <h3 style="font-size:1.2rem;font-weight:800;margin-bottom:0.4rem;">${esc(m.t)}</h3>
               <div class="chips-wrap">
                 <span class="badge">${m.y ? `${m.y}年` : '年代不明'}</span>
-                <span class="badge badge-blue">${esc(m.g || 'その他')}</span>
                 <span class="badge badge-purple"><i class="fa-solid fa-crosshairs"></i> 起点作品</span>
                 ${watchers.length > 0 ? watchers.map(u => `<span class="watcher-pill">@${esc(u)} 視聴済</span>`).join('') : ''}
               </div>
@@ -662,10 +638,6 @@
           if (this.filterEra === '1990s' && (y < 1990 || y > 1999)) continue;
         }
 
-        if (this.filterGenre !== 'ALL' && !target.genreTokens?.includes(this.filterGenre)) {
-          continue;
-        }
-
         const watchers = this.getWorkWatchers(target);
         if (this.onlyUnwatchedByGroup && watchers.length > 0) continue;
 
@@ -690,21 +662,6 @@
         const setPct = Math.min(100, Math.round(item.settingScore * 1000) / 10);
         const rankCls = rank <= 3 ? `rank-${rank}` : '';
         const imgSrc = w.img ? sanitize(w.img, '') : '';
-        const firstGenre = w.genreTokens?.[0] || (w.g || '').split(',')[0] || '';
-
-        let genreChipHtml = '';
-        if (root.AppStore && root.GenreEngine) {
-          const catId = root.AppStore.getWorkCategory(w.t);
-          const def = root.GenreEngine.GENRE_DEF_MAP[catId];
-          if (def && catId !== 'other') {
-            const gcl = def.colorLight || def.color;
-            const cardLabel = def.shortLabel || def.label;
-            genreChipHtml = `<div class="anime-card-genre-inline" style="--gc:${def.color};--gcl:${gcl};"><i class="${def.icon}"></i> <span>${esc(cardLabel)}</span></div>`;
-          }
-        }
-        if (!genreChipHtml) {
-          genreChipHtml = `<div class="anime-card-genre-inline is-muted"><i class="fa-solid fa-tag"></i> <span>${esc(firstGenre || 'その他')}</span></div>`;
-        }
 
         return `
           <div class="sim-card js-sim-card" data-wid="${esc(item.wid)}">
@@ -717,7 +674,6 @@
                 <span class="sim-card-score-pill">${pct}%</span>
               </div>
               <div class="anime-card-title" title="${esc(w.t)}">${esc(w.t)}</div>
-              ${genreChipHtml}
               <div class="anime-card-meta">
                 <span><i class="fa-regular fa-calendar"></i> ${w.y ? `${w.y}年` : '年代不明'}</span>
               </div>

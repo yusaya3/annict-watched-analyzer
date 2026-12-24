@@ -9,6 +9,7 @@
     subtab: 'union', // 'union' | 'unwatched'
     searchQuery: '',
     eraFilter: 'all',
+    mediaFilter: 'all',
     genreFilter: 'ALL',
     sortMode: 'watchers',
 
@@ -74,6 +75,17 @@
                   <option value="season-asc">放送時期が古い順</option>
                   <option value="title">タイトル順</option>
                 </select>
+              </div>
+
+              <div id="group-media-chips" class="chips-wrap">
+                <span class="small text-muted"><i class="fa-solid fa-clapperboard"></i> 種別:</span>
+                <button type="button" class="chip-btn active" data-media="all">すべて</button>
+                <button type="button" class="chip-btn" data-media="TV">TVアニメ</button>
+                <button type="button" class="chip-btn" data-media="MOVIE">映画</button>
+                <button type="button" class="chip-btn" data-media="SHORT">ショート</button>
+                <button type="button" class="chip-btn" data-media="OVA">OVA</button>
+                <button type="button" class="chip-btn" data-media="WEB">Web</button>
+                <button type="button" class="chip-btn" data-media="OTHER">その他</button>
               </div>
 
               <div id="group-era-chips" class="chips-wrap">
@@ -168,6 +180,15 @@
 
       container.querySelector('#group-sort-select')?.addEventListener('change', (e) => {
         this.sortMode = e.target.value;
+        this.renderGrid();
+      });
+
+      container.querySelector('#group-media-chips')?.addEventListener('click', (e) => {
+        const chip = e.target.closest('.chip-btn');
+        if (!chip) return;
+        container.querySelectorAll('#group-media-chips .chip-btn').forEach(c => c.classList.remove('active'));
+        chip.classList.add('active');
+        this.mediaFilter = chip.getAttribute('data-media') || 'all';
         this.renderGrid();
       });
 
@@ -327,6 +348,7 @@
       const filtered = sourceItems.filter(item => {
         const w = item.work;
         if (this.searchQuery && !(w.title || '').toLowerCase().includes(this.searchQuery)) return false;
+        if (this.mediaFilter !== 'all' && root.AppStore.getWorkMedia(w) !== this.mediaFilter) return false;
         if (this.eraFilter !== 'all' && !matchEra(w.season, this.eraFilter)) return false;
         if (this.genreFilter !== 'ALL' && root.AppStore.getWorkCategory(w.title) !== this.genreFilter) return false;
         return true;
@@ -363,7 +385,7 @@
             ? `<span class="badge badge-pink" style="padding:0.08rem 0.4rem;font-size:0.68rem;">${item.watchers.length}人</span>`
             : `<span class="text-muted">#${item.popularRank}</span>`;
           return root.UIUtils.createAnimeCardHtml(w, {
-            showGenre: true,
+            showGenre: false,
             watchers: isUnion ? item.watchers : null,
             showStoryBtn: true,
             eager: idx < 12,

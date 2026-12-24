@@ -99,6 +99,64 @@
     return false;
   }
 
+  const MEDIA_CODE_TO_TYPE = {
+    T: 'TV',
+    M: 'MOVIE',
+    S: 'SHORT',
+    O: 'OVA',
+    W: 'WEB',
+    X: 'OTHER'
+  };
+
+  /**
+   * 作品種別（TV / MOVIE / SHORT / OVA / WEB / OTHER）の正規化
+   * @param {string} raw
+   * @returns {string}
+   */
+  function normalizeWorkMedia(raw) {
+    if (!raw) return '';
+    const s = String(raw).trim().toUpperCase();
+    if (!s) return '';
+    if (MEDIA_CODE_TO_TYPE[s]) return MEDIA_CODE_TO_TYPE[s];
+    if (s === 'TV' || s === 'TVアニメ') return 'TV';
+    if (s === 'MOVIE' || s === '映画') return 'MOVIE';
+    if (s === 'SHORT' || s === 'TV_SHORT' || s === 'ショート') return 'SHORT';
+    if (s === 'OVA' || s === 'OAD') return 'OVA';
+    if (s === 'WEB' || s === 'ONA') return 'WEB';
+    if (s === 'OTHER' || s === 'SPECIAL' || s === 'MUSIC' || s === 'その他') return 'OTHER';
+    return '';
+  }
+
+  /**
+   * 作品の種別を公式データ優先＋タイトル推論フォールバックで解決
+   * @param {Object} work
+   * @param {Object} genreMap
+   * @returns {'TV'|'MOVIE'|'SHORT'|'OVA'|'WEB'|'OTHER'}
+   */
+  function resolveWorkMedia(work, genreMap = null) {
+    if (!work) return 'OTHER';
+    const direct = normalizeWorkMedia(work.media);
+    if (direct) return direct;
+
+    const title = work.title || '';
+    if (genreMap && title && genreMap[title]?.f) {
+      const fromMap = normalizeWorkMedia(genreMap[title].f);
+      if (fromMap) return fromMap;
+    }
+
+    const lower = title.toLowerCase();
+    if (lower.includes('劇場版') || lower.includes('映画') || lower.includes('the movie') || /\bfilm\b/.test(lower)) {
+      return 'MOVIE';
+    }
+    if (/\bova\b|\boad\b/.test(lower)) {
+      return 'OVA';
+    }
+    if (/ミニアニメ|ショートアニメ|ぷち/.test(lower)) {
+      return 'SHORT';
+    }
+    return 'TV';
+  }
+
   const _genreNormIndexCache = new WeakMap();
 
   function getGenreNormIndex(genreMap) {
@@ -423,6 +481,9 @@
           if (media === 'MOVIE' || (!isTvSeries && (title.includes('劇場版') || title.includes('映画') || title.includes('the movie') || /\bfilm\b/.test(title)))) {
             totalMinutes += 110;
             movieCount++;
+          } else if (media === 'SHORT' || media === 'TV_SHORT') {
+            totalMinutes += (Number.isFinite(epCount) && epCount > 0) ? epCount * 5 : 60;
+            tvCount++;
           } else if (media === 'OVA' || (!isTvSeries && /\bova\b|\boad\b|短編|特別編/.test(title))) {
             totalMinutes += (Number.isFinite(epCount) && epCount > 0) ? epCount * 24 : 45;
             ovaCount++;
@@ -788,6 +849,8 @@
     parseSeasonWeight,
     extractYear,
     matchEra,
+    normalizeWorkMedia,
+    resolveWorkMedia,
     resolveCategoryId,
     sortAnimes,
     compareTitlesJa,

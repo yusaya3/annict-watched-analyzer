@@ -25,7 +25,7 @@ async function fetchPopularWorks(totalPages = 65) {
   const idToSeason = new Map();
   if (fs.existsSync(CACHE_DIR)) {
     const cacheFiles = fs.readdirSync(CACHE_DIR).filter(
-      f => f.endsWith('.json') && !f.includes('genre') && !f.includes('hires')
+      f => f.endsWith('.json') && !f.includes('genre') && !f.includes('hires') && !f.includes('media')
     );
     for (const f of cacheFiles) {
       try {

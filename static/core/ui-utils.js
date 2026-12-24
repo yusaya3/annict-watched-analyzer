@@ -154,7 +154,7 @@
    */
   function createAnimeCardHtml(anime, options = {}) {
     const {
-      showGenre = true,
+      showGenre = false,
       watchers = null,
       showStoryBtn = false,
       extraMeta = '',
