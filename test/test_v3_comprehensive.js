@@ -13,7 +13,7 @@ const { GenreClient } = require('../lib/labs/genre-client.js');
 const { buildBootstrapPayload } = require('../scripts/build-bootstrap.js');
 const { PersistentMapCache } = require('../lib/services/cache-service.js');
 const { resolveSimilarityImage } = require('../lib/services/image-resolver.js');
-const { normalizeDbSeason, parseAnnictDbPage } = require('../lib/services/annict-catalog-sync.js');
+const { normalizeDbSeason, extractAnnictS3Path, isLowResDbThumb, parseAnnictDbPage } = require('../lib/services/annict-catalog-sync.js');
 
 const SS_DIR = path.resolve(__dirname, '../scratch/v3_audit');
 
@@ -101,6 +101,20 @@ async function run() {
   assert.strictEqual(normalizeDbSeason('2027年春'), '2027年春');
   assert.strictEqual(normalizeDbSeason('2027年 (季節未登録)'), '2027年');
   assert.strictEqual(normalizeDbSeason('-'), '');
+  assert.strictEqual(
+    extractAnnictS3Path('https://image.annict.com/x/s:328:437/plain/s3://annict-user-contents/shrine/workimage/295/image/master-199564da9e9475fd6aa1b290f942cc1d.jpg@webp'),
+    's3://annict-user-contents/shrine/workimage/295/image/master-199564da9e9475fd6aa1b290f942cc1d.jpg'
+  );
+  assert.strictEqual(
+    extractAnnictS3Path('https://image.annict.com/x/resize:fit:140:186:0/format:webp/czM6Ly9hbm5pY3QtdXNlci1jb250ZW50cy9zaHJpbmUvd29ya2ltYWdlLzI5NS9pbWFnZS9tYXN0ZXItMTk5NTY0ZGE5ZTk0NzVmZDZhYTFiMjkwZjk0MmNjMWQuanBn.webp'),
+    's3://annict-user-contents/shrine/workimage/295/image/master-199564da9e9475fd6aa1b290f942cc1d.jpg'
+  );
+  assert.strictEqual(isLowResDbThumb('https://image.annict.com/x/resize:fit:140:186:0/format:webp/abc.webp'), true);
+  assert.strictEqual(isLowResDbThumb('https://image.annict.com/x/s:328:437/plain/s3://x.jpg@webp'), false);
+  const shard00 = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../static/res/popular/imgs_00.json'), 'utf8'));
+  const shard00Vals = Object.values(shard00);
+  const lowResCount = shard00Vals.filter(u => isLowResDbThumb(u)).length;
+  assert(lowResCount <= 20, `Too many low-res 140px thumbnails in imgs_00.json: ${lowResCount} / ${shard00Vals.length}`);
   const sampleDbHtml = `
     <table><tbody>
       <tr>
