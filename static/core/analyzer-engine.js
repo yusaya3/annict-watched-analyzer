@@ -99,6 +99,34 @@
     return false;
   }
 
+  /**
+   * 放送完了済み作品かどうかをJST基準の現在クールで判定
+   * - 時期未設定（未放送・制作決定のみ等）は除外
+   * - 現在放送中クール（同クール）および未来クールは除外
+   * - 季節未登録の「YYYY年」は前年以前のみ放送完了とみなす
+   * @param {string} seasonStr
+   * @param {Date} [now]
+   * @returns {boolean}
+   */
+  function isFinishedBroadcast(seasonStr, now = new Date()) {
+    if (!seasonStr) return false;
+    const m = String(seasonStr).match(/(\d{4})年?\s*(冬|春|夏|秋)?/);
+    if (!m) return false;
+    const year = parseInt(m[1], 10);
+    if (!year) return false;
+
+    const jst = new Date(now.getTime() + 9 * 60 * 60 * 1000);
+    const curYear = jst.getUTCFullYear();
+    const curQuarter = Math.floor(jst.getUTCMonth() / 3) + 1; // 1:冬, 2:春, 3:夏, 4:秋
+    const curWeight = curYear * 10 + curQuarter;
+
+    const quarter = m[2] ? (SEASON_WEIGHT_MAP[m[2]] || 0) : 0;
+    if (quarter > 0) {
+      return (year * 10 + quarter) < curWeight;
+    }
+    return year < curYear;
+  }
+
   const MEDIA_CODE_TO_TYPE = {
     T: 'TV',
     M: 'MOVIE',
@@ -849,6 +877,7 @@
     parseSeasonWeight,
     extractYear,
     matchEra,
+    isFinishedBroadcast,
     normalizeWorkMedia,
     resolveWorkMedia,
     resolveCategoryId,

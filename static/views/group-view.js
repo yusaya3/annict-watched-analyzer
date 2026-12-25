@@ -298,15 +298,26 @@
       const descEl = this.container?.querySelector('#group-subtab-desc');
       const syncBar = this.container?.querySelector('#group-unwatched-sync-bar');
       const updatedEl = this.container?.querySelector('#group-popular-updated');
+      const unknownEraBtn = this.container?.querySelector('#group-era-chips .chip-btn[data-era="unknown"]');
       if (!descEl) return;
 
       if (this.subtab === 'union') {
         descEl.textContent = '選択メンバーのうち「誰か1人以上が見ている作品」の全一覧です。';
         if (syncBar) syncBar.style.display = 'none';
+        if (unknownEraBtn) unknownEraBtn.style.display = '';
       } else {
-        const count = root.AppStore.state.popularWorks?.length;
-        const countStr = count ? `（全 ${count.toLocaleString()} 作）` : '';
-        descEl.textContent = `Annict全公開作品インデックス${countStr}から、選択メンバーが「誰も見ていない」作品を人気順・放送時期順で探索できます。`;
+        if (unknownEraBtn) unknownEraBtn.style.display = 'none';
+        if (this.eraFilter === 'unknown') {
+          this.eraFilter = 'all';
+          this.container?.querySelectorAll('#group-era-chips .chip-btn').forEach(c => {
+            c.classList.toggle('active', c.getAttribute('data-era') === 'all');
+          });
+        }
+        const popList = root.AppStore.state.popularWorks;
+        const isFinished = root.AnalyzerEngine.isFinishedBroadcast;
+        const finishedCount = popList ? popList.filter(pw => isFinished(pw.season)).length : 0;
+        const countStr = finishedCount ? `（放送完了 ${finishedCount.toLocaleString()} 作）` : '';
+        descEl.textContent = `放送完了したAnnict公開作品${countStr}から、選択メンバーが「誰も見ていない」作品を人気順・放送時期順で探索できます（放送中・放送予定は除外）。`;
         if (syncBar) syncBar.style.display = 'flex';
         if (updatedEl) {
           const gen = root.AppStore.state.popularGeneratedAt;
@@ -351,12 +362,16 @@
 
       const popularList = root.AppStore.state.popularWorks;
       const popularError = root.AppStore.state.popularLoadError;
+      const isFinished = root.AnalyzerEngine.isFinishedBroadcast;
       let unwatchedList = [];
       if (popularList) {
+        let finishedRank = 0;
         for (let i = 0; i < popularList.length; i++) {
           const pw = popularList[i];
+          if (!isFinished(pw.season)) continue;
+          finishedRank++;
           if (!unionMap.has(pw.id)) {
-            unwatchedList.push({ work: pw, popularRank: pw.popularRank || i + 1 });
+            unwatchedList.push({ work: pw, popularRank: finishedRank });
           }
         }
         if (unwatchedBadge) unwatchedBadge.textContent = unwatchedList.length.toLocaleString();

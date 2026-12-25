@@ -8,7 +8,7 @@ const { chromium } = require('playwright');
 const { createApp } = require('../bin/annict-analyzer.js');
 const GenreEngine = require('../static/core/genre-engine.js');
 const StudioDictionary = require('../static/core/studio-dictionary.js');
-const { AnalyzerEngine, matchEra, resolveCategoryId, normalizeWorkMedia, resolveWorkMedia } = require('../static/core/analyzer-engine.js');
+const { AnalyzerEngine, matchEra, isFinishedBroadcast, resolveCategoryId, normalizeWorkMedia, resolveWorkMedia } = require('../static/core/analyzer-engine.js');
 const { GenreClient } = require('../lib/labs/genre-client.js');
 const { buildBootstrapPayload } = require('../scripts/build-bootstrap.js');
 const { PersistentMapCache } = require('../lib/services/cache-service.js');
@@ -53,6 +53,18 @@ async function run() {
   assert.strictEqual(matchEra('', 'classic'), false);
   assert.strictEqual(matchEra('', 'unknown'), true);
   assert.strictEqual(matchEra('1995年春', 'classic'), true);
+  // isFinishedBroadcast 境界テスト (2026年12月25日 JST = 2026年秋クール中 / 2027年1月1日 JST = 2027年冬クール中)
+  const ref2026Autumn = new Date('2026-12-25T07:00:00Z'); // JST 2026-12-25 16:00 (2026秋)
+  const ref2027Winter = new Date('2027-01-01T00:00:00Z'); // JST 2027-01-01 09:00 (2027冬)
+  assert.strictEqual(isFinishedBroadcast('2026年夏', ref2026Autumn), true);
+  assert.strictEqual(isFinishedBroadcast('2026年秋', ref2026Autumn), false);
+  assert.strictEqual(isFinishedBroadcast('2027年冬', ref2026Autumn), false);
+  assert.strictEqual(isFinishedBroadcast('2026年', ref2026Autumn), false);
+  assert.strictEqual(isFinishedBroadcast('2025年', ref2026Autumn), true);
+  assert.strictEqual(isFinishedBroadcast('', ref2026Autumn), false);
+  assert.strictEqual(isFinishedBroadcast('2026年秋', ref2027Winter), true);
+  assert.strictEqual(isFinishedBroadcast('2026年', ref2027Winter), true);
+  assert.strictEqual(isFinishedBroadcast('2027年冬', ref2027Winter), false);
   assert.strictEqual(normalizeWorkMedia('T'), 'TV');
   assert.strictEqual(normalizeWorkMedia('M'), 'MOVIE');
   assert.strictEqual(normalizeWorkMedia('S'), 'SHORT');
@@ -512,8 +524,15 @@ async function run() {
     assert.strictEqual(await page.locator('#btn-group-sync-latest').isVisible(), true, 'Catalog sync latest button must be visible on unwatched tab');
     await page.selectOption('#group-sort-select', 'season-desc');
     await page.waitForTimeout(150);
-    const firstNewestSeasonText = await page.locator('#group-works-grid .anime-card-meta').first().textContent();
-    assert(/202[6-9]年/.test(firstNewestSeasonText || ''), `Expected newest unwatched work to be 2026+, got: ${firstNewestSeasonText}`);
+    const newestSeasonsCheck = await page.evaluate(() => {
+      const metas = Array.from(document.querySelectorAll('#group-works-grid .anime-card-meta')).slice(0, 12).map(el => el.textContent.trim());
+      const allFinished = metas.every(txt => {
+        const m = txt.match(/(\d{4}年(?:冬|春|夏|秋)?)/);
+        return m && window.AnalyzerEngine.isFinishedBroadcast(m[1]);
+      });
+      return { first: metas[0] || '', allFinished };
+    });
+    assert(newestSeasonsCheck.allFinished, `Found airing/upcoming work in unwatched catalog: ${newestSeasonsCheck.first}`);
     await page.selectOption('#group-sort-select', 'watchers');
     await page.waitForTimeout(150);
     await page.click('#group-media-chips .chip-btn[data-media="SHORT"]');
