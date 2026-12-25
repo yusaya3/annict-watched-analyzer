@@ -9,6 +9,7 @@
     "build:genres": "node scripts/build-work-genres.js",
     "build:story": "node scripts/build-story-buckets.js",
     "build:popular": "node scripts/build-popular-split.js",
+    "sync:catalog": "node bin/sync-new-works.js --full",
     "fetch": "node bin/annict-analyzer.js --fetch-only",
     "serve": "node bin/annict-analyzer.js --serve-only",
     "test": "node test/test_v3_comprehensive.js"

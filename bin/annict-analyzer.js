@@ -502,10 +502,11 @@ function createApp() {
       if (fs.existsSync(idxPath)) {
         try {
           const idx = JSON.parse(fs.readFileSync(idxPath, 'utf8'));
-          const works = (idx.items || []).map(([id, title, season]) => ({
+          const works = (idx.items || []).map(([id, title, season, mediaCode]) => ({
             id: String(id),
             title: title || '',
             season: season || '',
+            media: mediaCode || '',
             image: '',
             url: `https://annict.com/works/${id}`
           }));

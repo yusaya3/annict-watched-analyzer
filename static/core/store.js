@@ -79,10 +79,12 @@
     report: null,
     selectedVennUsers: [],
     popularWorks: null,
+    popularGeneratedAt: null,
     popularLoadError: null,
     popularImgShards: {},
     popularShardPromises: {},
     popularLoadingPromise: null,
+    isSyncingPopular: false,
     activeView: 'venn',
     dirtyViews: new Set(VIEW_IDS),
     listeners: new Set(),
@@ -555,15 +557,7 @@
           console.warn(`@${u} 更新スキップ:`, err.message);
         }
       }
-      fetch('/api/sync-new-works')
-        .then(r => r.json())
-        .then(res => {
-          if (res?.added > 0) {
-            state.popularWorks = null;
-            state.popularImgShards = {};
-          }
-        })
-        .catch(() => {});
+      await syncLatestPopularWorks({ silent: true });
       root.UIUtils.showToast('全選択メンバーの最新データを同期しました', 'success');
     } finally {
       state.isRefreshingAll = false;
@@ -571,17 +565,18 @@
     }
   }
 
-  async function ensurePopularIndex() {
-    if (state.popularWorks) return state.popularWorks;
-    if (state.popularLoadingPromise) return state.popularLoadingPromise;
+  async function ensurePopularIndex(forceReload = false) {
+    if (!forceReload && state.popularWorks) return state.popularWorks;
+    if (!forceReload && state.popularLoadingPromise) return state.popularLoadingPromise;
     state.popularLoadError = null;
 
     state.popularLoadingPromise = (async () => {
       try {
-        const res = await fetch('./res/popular/index.json');
+        const res = await fetch('./res/popular/index.json', { cache: 'no-cache' });
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const data = await res.json();
         const items = data.items || [];
+        state.popularGeneratedAt = data.generatedAt || null;
         state.popularWorks = items.map(([id, title, season, mediaCode], idx) => ({
           id: String(id),
           title: title || '',
@@ -601,6 +596,85 @@
     })();
 
     return state.popularLoadingPromise;
+  }
+
+  async function syncLatestPopularWorks({ silent = false } = {}) {
+    if (state.isSyncingPopular) return null;
+    state.isSyncingPopular = true;
+    try {
+      const res = await fetch('/api/sync-new-works');
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const data = await res.json();
+      const synced = Array.isArray(data?.syncedWorks) ? data.syncedWorks : [];
+      const added = Number(data?.added || 0);
+      const updated = Number(data?.updated || 0);
+
+      if (data?.generatedAt) {
+        state.popularGeneratedAt = data.generatedAt;
+      }
+
+      if (synced.length > 0 && Array.isArray(state.popularWorks)) {
+        const byId = new Map();
+        for (let i = 0; i < state.popularWorks.length; i++) {
+          byId.set(state.popularWorks[i].id, state.popularWorks[i]);
+        }
+        let nextRank = state.popularWorks.length + 1;
+        for (const item of synced) {
+          if (!item || !item.id) continue;
+          const sid = String(item.id);
+          const normMedia = root.AnalyzerEngine.normalizeWorkMedia(item.media || '');
+          const cleanImg = item.image ? root.AnalyzerEngine.expandAnnictImg(item.image) : '';
+          const existing = byId.get(sid);
+          if (existing) {
+            if (item.title) existing.title = item.title;
+            if (item.season) existing.season = item.season;
+            if (normMedia) existing.media = normMedia;
+            if (cleanImg) existing.image = cleanImg;
+          } else {
+            const newWork = {
+              id: sid,
+              title: item.title || '',
+              season: item.season || '',
+              media: normMedia,
+              image: cleanImg,
+              url: item.url || `https://annict.com/works/${sid}`,
+              popularRank: nextRank++
+            };
+            state.popularWorks.push(newWork);
+            byId.set(sid, newWork);
+          }
+          if (cleanImg) {
+            const sIdx = getShardIndex(sid);
+            if (!state.popularImgShards[sIdx]) state.popularImgShards[sIdx] = {};
+            state.popularImgShards[sIdx][sid] = cleanImg;
+          }
+        }
+      } else if ((added > 0 || updated > 0) && !state.popularWorks) {
+        state.popularImgShards = {};
+      }
+
+      if (added > 0 || updated > 0) {
+        markViewsDirty(['group', 'search']);
+        notifyListeners();
+        if (!silent) {
+          const parts = [];
+          if (added > 0) parts.push(`新規 ${added} 件`);
+          if (updated > 0) parts.push(`更新 ${updated} 件`);
+          root.UIUtils.showToast(`Annict最新作品を反映しました（${parts.join('・')}）`, 'success');
+        }
+      } else if (!silent) {
+        root.UIUtils.showToast('作品カタログはすでに最新状態です', 'info');
+      }
+
+      return data;
+    } catch (e) {
+      if (!silent) {
+        root.UIUtils.showToast(`最新作品の確認に失敗しました: ${e.message || '通信エラー'}`, 'warn');
+      }
+      return null;
+    } finally {
+      state.isSyncingPopular = false;
+    }
   }
 
   function getShardIndex(id) {
@@ -688,6 +762,7 @@
     taskQueue,
     refreshAllUsers,
     ensurePopularIndex,
-    ensurePopularImages
+    ensurePopularImages,
+    syncLatestPopularWorks
   };
 }(window));

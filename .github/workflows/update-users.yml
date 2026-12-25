@@ -7,12 +7,13 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: '実行する操作 (add: 追加, remove: 削除, refresh: 全員再取得)'
+        description: '実行する操作 (add: 追加, remove: 削除, refresh: 全員再取得, sync-catalog: 全作品カタログのみ同期)'
         required: true
         default: 'refresh'
         type: choice
         options:
           - refresh
+          - sync-catalog
           - add
           - remove
       username:
@@ -52,15 +53,17 @@ jobs:
             node bin/manage-user-cli.js remove "$TARGET_USER"
           fi
 
-      - name: Annict 新規登録アニメの自動検出・同期
-        run: node bin/sync-new-works.js
+      - name: Annict 公開全作品カタログ・種別・人気順の自動同期
+        run: node bin/sync-new-works.js --full
 
       - name: Annict データ取得 ＆ ジャンル照合 ＆ 分析実行
         env:
           ANNICT_TOKEN: ${{ secrets.ANNICT_TOKEN }}
         run: |
           ACTION="${{ github.event.inputs.action || github.event.client_payload.action || 'refresh' }}"
-          if [ "$ACTION" = "refresh" ] || [ "${{ github.event_name }}" = "schedule" ]; then
+          if [ "$ACTION" = "sync-catalog" ]; then
+            node scripts/rebuild-reports.js
+          elif [ "$ACTION" = "refresh" ] || [ "${{ github.event_name }}" = "schedule" ]; then
             node bin/annict-analyzer.js --fetch-only --refresh
           else
             node bin/annict-analyzer.js --fetch-only

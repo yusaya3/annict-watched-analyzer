@@ -13,6 +13,7 @@ const { GenreClient } = require('../lib/labs/genre-client.js');
 const { buildBootstrapPayload } = require('../scripts/build-bootstrap.js');
 const { PersistentMapCache } = require('../lib/services/cache-service.js');
 const { resolveSimilarityImage } = require('../lib/services/image-resolver.js');
+const { normalizeDbSeason, parseAnnictDbPage } = require('../lib/services/annict-catalog-sync.js');
 
 const SS_DIR = path.resolve(__dirname, '../scratch/v3_audit');
 
@@ -84,11 +85,53 @@ async function run() {
   assert.deepStrictEqual(StudioDictionary.resolveStudiosForAnime('怪物王女-Princess Resurrection-', builtWg), ['マッドハウス']);
   assert.deepStrictEqual(StudioDictionary.resolveStudiosForAnime('THE IDOLM@STER', builtWg), ['A-1 Pictures']);
 
-  // story 全128バケットスコア[0, 1000]クランプ & featured正規化 & popular #1 & メディア種別 検証
+  // story 全128バケットスコア[0, 1000]クランプ & featured正規化 & popular #1 & メディア種別 & Annict DB全件同期 検証
+  assert.strictEqual(normalizeDbSeason('2027年春'), '2027年春');
+  assert.strictEqual(normalizeDbSeason('2027年 (季節未登録)'), '2027年');
+  assert.strictEqual(normalizeDbSeason('-'), '');
+  const sampleDbHtml = `
+    <table><tbody>
+      <tr>
+        <td><a href="/works/99901">99901</a></td>
+        <td><picture><source type="image/webp" srcset="https://image.annict.com/a.webp 1x, https://image.annict.com/b.webp 2x"></picture></td>
+        <td><div>テスト最新作</div><div>てすと</div></td>
+        <td><dl>
+          <div><dt>メディア</dt><dd>TV</dd></div>
+          <div><dt>リリース時期</dt><dd>2027年 (季節未登録)</dd></div>
+          <div><dt>ウォッチ数</dt><dd>1,234</dd></div>
+          <div><dt>MyAnimeList</dt><dd><a href="https://myanimelist.net/anime/55555">55555</a></dd></div>
+          <div><dt>ステータス</dt><dd>公開</dd></div>
+        </dl></td>
+      </tr>
+      <tr>
+        <td><a href="/works/99902">99902</a></td>
+        <td><img src="/static/images/no-work-image.png"></td>
+        <td><div>非公開作品</div></td>
+        <td><dl>
+          <div><dt>メディア</dt><dd>TV</dd></div>
+          <div><dt>ステータス</dt><dd>非公開</dd></div>
+        </dl></td>
+      </tr>
+    </tbody></table>
+    <a href="/db/works?page=182">182</a>
+  `;
+  const parsedDb = parseAnnictDbPage(sampleDbHtml);
+  assert.strictEqual(parsedDb.maxPage, 182);
+  assert.strictEqual(parsedDb.rows.length, 1, 'Hidden works must be filtered out');
+  assert.strictEqual(parsedDb.rows[0].id, '99901');
+  assert.strictEqual(parsedDb.rows[0].season, '2027年');
+  assert.strictEqual(parsedDb.rows[0].watchersCount, 1234);
+  assert.strictEqual(parsedDb.rows[0].malId, '55555');
+  assert.strictEqual(parsedDb.rows[0].image, 'https://image.annict.com/b.webp');
+
   const popIndex = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../static/res/popular/index.json'), 'utf8'));
-  assert(popIndex.items.length > 17000, 'popular index item count too low');
+  assert(popIndex.items.length >= 18000, `popular index item count too low: ${popIndex.items.length}`);
   assert(popIndex.items[0][1].includes('まどか'), `popular #1 expected Madoka got ${popIndex.items[0][1]}`);
   assert.strictEqual(popIndex.items[0][3], 'T', `popular #1 expected media code T got ${popIndex.items[0][3]}`);
+  const popWithSeason = popIndex.items.filter(it => Boolean(it[2])).length;
+  assert(popWithSeason >= 13000, `Expected popular works with season >= 13000, got ${popWithSeason}`);
+  const has2027 = popIndex.items.some(it => String(it[2] || '').includes('2027'));
+  assert(has2027, 'Expected 2027 works to be present in popular index');
   const popMovie = popIndex.items.find(it => it[1] === '君の名は。');
   assert(popMovie && popMovie[3] === 'M', `expected 君の名は。 to have media code M, got ${popMovie?.[3]}`);
   const storyIdx = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../static/res/story/index.json'), 'utf8'));
@@ -320,6 +363,12 @@ async function run() {
     assert.strictEqual(gsJson.scored.category, 'romance');
     console.log(`  ✔ GET /api/genre-score?title=着せ恋 -> ${gsJson.title} (${gsJson.scored.category}, ${tGs} ms)`);
 
+    const popApiRes = await fetch(`${baseUrl}/api/popular_works`);
+    assert.strictEqual(popApiRes.status, 200);
+    const popApiJson = await popApiRes.json();
+    assert(popApiJson.count >= 18000 && popApiJson.works[0]?.media === 'T', 'GET /api/popular_works malformed');
+    console.log(`  ✔ GET /api/popular_works: ${popApiJson.count} 作品 (media付与確認)`);
+
     // 3. Playwright PC E2Eテスト
     console.log('\n[3/4] Playwright PC (1440x900) 全8ビュー総合検証...');
     const browser = await chromium.launch({ headless: true });
@@ -460,6 +509,13 @@ async function run() {
       return b && b.textContent !== '読込中' && parseInt(b.textContent.replace(/,/g, ''), 10) > 10000;
     }, { timeout: 10000 });
     await page.waitForSelector('#group-works-grid .anime-card-thumb', { timeout: 8000 });
+    assert.strictEqual(await page.locator('#btn-group-sync-latest').isVisible(), true, 'Catalog sync latest button must be visible on unwatched tab');
+    await page.selectOption('#group-sort-select', 'season-desc');
+    await page.waitForTimeout(150);
+    const firstNewestSeasonText = await page.locator('#group-works-grid .anime-card-meta').first().textContent();
+    assert(/202[6-9]年/.test(firstNewestSeasonText || ''), `Expected newest unwatched work to be 2026+, got: ${firstNewestSeasonText}`);
+    await page.selectOption('#group-sort-select', 'watchers');
+    await page.waitForTimeout(150);
     await page.click('#group-media-chips .chip-btn[data-media="SHORT"]');
     await page.waitForTimeout(150);
     const unwatchedShortMeta = await page.textContent('#group-results-meta');

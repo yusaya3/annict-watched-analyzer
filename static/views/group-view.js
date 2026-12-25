@@ -54,9 +54,17 @@
                 </div>
                 <span id="group-results-meta" class="small text-muted">表示中: 0 件</span>
               </div>
-              <p id="group-subtab-desc" class="card-desc" style="margin-top:0.45rem;">
-                選択メンバーのうち「誰か1人以上が見ている作品」の全一覧です。
-              </p>
+              <div class="card-header-row" style="margin-top:0.45rem;gap:0.5rem;">
+                <p id="group-subtab-desc" class="card-desc" style="margin:0;">
+                  選択メンバーのうち「誰か1人以上が見ている作品」の全一覧です。
+                </p>
+                <div id="group-unwatched-sync-bar" class="chips-wrap" style="display:none;gap:0.45rem;">
+                  <span id="group-popular-updated" class="small text-muted"></span>
+                  <button type="button" id="btn-group-sync-latest" class="btn btn-outline btn-xs" title="Annictの最新登録作品をチェックして反映">
+                    <i class="fa-solid fa-rotate"></i> 最新作品を確認
+                  </button>
+                </div>
+              </div>
             </div>
 
             <div class="stack-md" style="margin-bottom:1rem;">
@@ -121,18 +129,34 @@
           this.subtab = next;
           container.querySelectorAll('.subtab-btn').forEach(b => b.classList.toggle('active', b === btn));
 
-          const descEl = container.querySelector('#group-subtab-desc');
           const sortSel = container.querySelector('#group-sort-select');
           if (this.subtab === 'union') {
-            descEl.textContent = '選択メンバーのうち「誰か1人以上が見ている作品」の全一覧です。';
             sortSel.options[0].textContent = '視聴人数が多い順';
           } else {
-            const totalPop = (root.AppStore.state.popularWorks?.length || 17350).toLocaleString();
-            descEl.textContent = `Annict全作品インデックス（${totalPop}作）から、選択メンバーが「誰も見ていない」作品を人気順に探索できます。`;
             sortSel.options[0].textContent = 'Annict人気順';
           }
+          this.updateSubtabMeta();
           this.renderGrid();
         });
+      });
+
+      container.querySelector('#btn-group-sync-latest')?.addEventListener('click', async (e) => {
+        const btn = e.currentTarget;
+        if (!btn || btn.disabled) return;
+        const origHtml = btn.innerHTML;
+        btn.disabled = true;
+        btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> 確認中...';
+        try {
+          if (!root.AppStore.state.popularWorks) {
+            await root.AppStore.ensurePopularIndex();
+          }
+          await root.AppStore.syncLatestPopularWorks({ silent: false });
+          this.updateSubtabMeta();
+          this.renderGrid();
+        } finally {
+          btn.disabled = false;
+          btn.innerHTML = origHtml;
+        }
       });
 
       container.querySelector('#btn-group-toggle-members')?.addEventListener('click', (e) => {
@@ -270,7 +294,37 @@
       });
     },
 
+    updateSubtabMeta() {
+      const descEl = this.container?.querySelector('#group-subtab-desc');
+      const syncBar = this.container?.querySelector('#group-unwatched-sync-bar');
+      const updatedEl = this.container?.querySelector('#group-popular-updated');
+      if (!descEl) return;
+
+      if (this.subtab === 'union') {
+        descEl.textContent = '選択メンバーのうち「誰か1人以上が見ている作品」の全一覧です。';
+        if (syncBar) syncBar.style.display = 'none';
+      } else {
+        const count = root.AppStore.state.popularWorks?.length;
+        const countStr = count ? `（全 ${count.toLocaleString()} 作）` : '';
+        descEl.textContent = `Annict全公開作品インデックス${countStr}から、選択メンバーが「誰も見ていない」作品を人気順・放送時期順で探索できます。`;
+        if (syncBar) syncBar.style.display = 'flex';
+        if (updatedEl) {
+          const gen = root.AppStore.state.popularGeneratedAt;
+          if (gen) {
+            const d = new Date(gen);
+            const fmt = !Number.isNaN(d.getTime())
+              ? `${d.getFullYear()}/${String(d.getMonth() + 1).padStart(2, '0')}/${String(d.getDate()).padStart(2, '0')} 更新`
+              : '';
+            updatedEl.textContent = fmt;
+          } else {
+            updatedEl.textContent = '';
+          }
+        }
+      }
+    },
+
     renderGrid() {
+      this.updateSubtabMeta();
       const grid = this.container.querySelector('#group-works-grid');
       const unionBadge = this.container.querySelector('#badge-group-union');
       const unwatchedBadge = this.container.querySelector('#badge-group-unwatched');
@@ -337,7 +391,7 @@
           return;
         }
         if (metaEl) metaEl.textContent = '全作品インデックスを読み込み中...';
-        grid.innerHTML = '<div class="empty-box"><div class="spinner-sm"></div><p>Annict全作品インデックス (17,350件) を読み込み中...</p></div>';
+        grid.innerHTML = '<div class="empty-box"><div class="spinner-sm"></div><p>Annict全公開作品インデックスを読み込み中...</p></div>';
         return;
       }
 
