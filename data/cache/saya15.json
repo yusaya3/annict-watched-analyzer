@@ -1,7 +1,7 @@
 {
   "username": "saya15",
-  "fetchedAt": "2026-12-19T21:49:49.526Z",
-  "count": 820,
+  "fetchedAt": "2026-12-25T23:16:39.926Z",
+  "count": 823,
   "animes": [
     {
       "id": "16586",
@@ -9,6 +9,13 @@
       "image": "https://image.annict.com/aC849G6btRHl__dywwp2j0zpHCuWJ-A0mrvbozeG5yA/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13250/image/master-1096bbabba9e8f39c817d6204486bceb.jpg@webp",
       "season": "2026年秋",
       "url": "https://annict.com/works/16586"
+    },
+    {
+      "id": "15391",
+      "title": "とある暗部の少女共棲",
+      "image": "https://image.annict.com/PKqXrX_GcFqtvlxdJgyC6rmToPH42zxb8OfbmItnIpI/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13830/image/master-eac2199b1a63eb95cb056efab376c63a.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/15391"
     },
     {
       "id": "10404",
@@ -25,6 +32,13 @@
       "url": "https://annict.com/works/9236"
     },
     {
+      "id": "10258",
+      "title": "転生したら剣でしたII",
+      "image": "https://image.annict.com/GGGmMQ6oxhX62X1RrjfB3gLTy7gQHcKhm9e0J8C53hk/s:220:293/plain/s3://annict-user-contents/shrine/workimage/6942/image/master-38efcbf4be29dfcaf738abf0496c3281.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/10258"
+    },
+    {
       "id": "17108",
       "title": "どこよりも遠い場所にいる君へ",
       "image": "https://image.annict.com/jFys4qcRUD0TQJ_8JhbydyZ9zmbQOXsl20Tr4_y8Qvw/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13803/image/master-4081cccdb0641bc8dc9f3d22028152d3.jpg@webp",
@@ -39,11 +53,11 @@
       "url": "https://annict.com/works/12473"
     },
     {
-      "id": "16716",
-      "title": "ガールズ&パンツァー 最終章 第5話",
-      "image": "https://image.annict.com/TZQubNnYRtKOu-zLxYr4sfKI990CvdcierdtKHUIO18/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13371/image/master-dc1cab13332c0f3aefc7c476daa61613.jpg@webp",
+      "id": "17586",
+      "title": "冰剣の魔術師が世界を統べるⅡ",
+      "image": "https://image.annict.com/nz9F4oLnPv3y3yQelPT91FyJV0sdxUy8kkYRZ1lXDdo/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14311/image/master-9b70ebf49876a1210e8cf530442fd64f.jpg@webp",
       "season": "2026年秋",
-      "url": "https://annict.com/works/16716"
+      "url": "https://annict.com/works/17586"
     },
     {
       "id": "17314",
@@ -51,6 +65,13 @@
       "image": "https://image.annict.com/JEDpLaE04X7PkMY7MoASwSEFhDFXuYHBlhn0q83jUHY/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14042/image/master-535ae87becbb260f2e3fc9ad072dc31a.jpg@webp",
       "season": "2026年秋",
       "url": "https://annict.com/works/17314"
+    },
+    {
+      "id": "16716",
+      "title": "ガールズ&パンツァー 最終章 第5話",
+      "image": "https://image.annict.com/TZQubNnYRtKOu-zLxYr4sfKI990CvdcierdtKHUIO18/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13371/image/master-dc1cab13332c0f3aefc7c476daa61613.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/16716"
     },
     {
       "id": "16294",
@@ -383,7 +404,7 @@
     },
     {
       "id": "16129",
-      "title": "映画 ラブライブ！蓮ノ空女学院スクールアイドルクラブ Bloom Garden Party ",
+      "title": "映画 ラブライブ！蓮ノ空女学院スクールアイドルクラブ Bloom Garden Party",
       "image": "https://image.annict.com/0hUS6-UOWLTd5KGpEvX2-qP9s3PZKpO9n2VB7ziYOTw/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13153/image/master-6c38ae1f20422afd869d43e67b7497f9.jpg@webp",
       "season": "2026年春",
       "url": "https://annict.com/works/16129"

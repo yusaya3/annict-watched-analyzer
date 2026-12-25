@@ -165629,5 +165629,185 @@
     "studios": [
       "手塚プロダクション"
     ]
+  },
+  "とある暗部の少女共棲": {
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "tags": [
+      {
+        "name": "Primarily Female Cast",
+        "rank": 86
+      },
+      {
+        "name": "Female Protagonist",
+        "rank": 79
+      },
+      {
+        "name": "Super Power",
+        "rank": 75
+      },
+      {
+        "name": "Human Experimentation",
+        "rank": 73
+      },
+      {
+        "name": "Ojou-sama",
+        "rank": 60
+      },
+      {
+        "name": "Anti-Hero",
+        "rank": 60
+      },
+      {
+        "name": "Urban Fantasy",
+        "rank": 55
+      },
+      {
+        "name": "Urban",
+        "rank": 50
+      },
+      {
+        "name": "Criminal Organization",
+        "rank": 40
+      },
+      {
+        "name": "Crime",
+        "rank": 40
+      },
+      {
+        "name": "Dystopian",
+        "rank": 40
+      },
+      {
+        "name": "Gore",
+        "rank": 40
+      }
+    ],
+    "studios": [
+      "J.C.STAFF"
+    ]
+  },
+  "冰剣の魔術師が世界を統べるⅡ": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "tags": [
+      {
+        "name": "Male Protagonist",
+        "rank": 79
+      },
+      {
+        "name": "School",
+        "rank": 79
+      },
+      {
+        "name": "Magic",
+        "rank": 79
+      },
+      {
+        "name": "Crossdressing",
+        "rank": 60
+      },
+      {
+        "name": "Swordplay",
+        "rank": 60
+      },
+      {
+        "name": "Female Harem",
+        "rank": 60
+      },
+      {
+        "name": "Class Struggle",
+        "rank": 20
+      },
+      {
+        "name": "Ojou-sama",
+        "rank": 20
+      },
+      {
+        "name": "Elf",
+        "rank": 20
+      },
+      {
+        "name": "Maids",
+        "rank": 20
+      },
+      {
+        "name": "Fitness",
+        "rank": 20
+      },
+      {
+        "name": "War",
+        "rank": 20
+      },
+      {
+        "name": "Nudity",
+        "rank": 20
+      },
+      {
+        "name": "Female Protagonist",
+        "rank": 20
+      },
+      {
+        "name": "Primarily Female Cast",
+        "rank": 20
+      },
+      {
+        "name": "Shounen",
+        "rank": 20
+      }
+    ],
+    "studios": [
+      "ZERO-G"
+    ]
+  },
+  "映画 ラブライブ！蓮ノ空女学院スクールアイドルクラブ Bloom Garden Party": {
+    "genres": [
+      "Music",
+      "Slice of Life"
+    ],
+    "tags": [
+      {
+        "name": "Idol",
+        "rank": 100
+      },
+      {
+        "name": "Female Protagonist",
+        "rank": 96
+      },
+      {
+        "name": "Full CGI",
+        "rank": 96
+      },
+      {
+        "name": "Primarily Female Cast",
+        "rank": 96
+      },
+      {
+        "name": "Dancing",
+        "rank": 95
+      },
+      {
+        "name": "Ensemble Cast",
+        "rank": 88
+      },
+      {
+        "name": "Cute Girls Doing Cute Things",
+        "rank": 60
+      },
+      {
+        "name": "Yuri",
+        "rank": 60
+      },
+      {
+        "name": "School",
+        "rank": 60
+      }
+    ],
+    "studios": []
   }
 }
