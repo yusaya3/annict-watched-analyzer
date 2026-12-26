@@ -1,7 +1,7 @@
 {
   "username": "hitobi_syuto",
-  "fetchedAt": "2026-12-23T23:38:00.233Z",
-  "count": 983,
+  "fetchedAt": "2026-12-26T22:36:14.354Z",
+  "count": 989,
   "animes": [
     {
       "id": "9236",
@@ -18,11 +18,25 @@
       "url": "https://annict.com/works/17298"
     },
     {
-      "id": "17108",
-      "title": "どこよりも遠い場所にいる君へ",
-      "image": "https://image.annict.com/jFys4qcRUD0TQJ_8JhbydyZ9zmbQOXsl20Tr4_y8Qvw/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13803/image/master-4081cccdb0641bc8dc9f3d22028152d3.jpg@webp",
+      "id": "17539",
+      "title": "世界最強の魔女、始めました",
+      "image": "https://image.annict.com/Aq9d5TcbhKEwHpKPy7ZbqaHy1RDL179eqi7HiJfKSPQ/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14273/image/master-9b83b692b802eafe147aa9a6143461bb.jpg@webp",
       "season": "2026年秋",
-      "url": "https://annict.com/works/17108"
+      "url": "https://annict.com/works/17539"
+    },
+    {
+      "id": "16602",
+      "title": "てつりょー！meet with 鉄道むすめ",
+      "image": "https://image.annict.com/wkh6kDOSqROr5DMMI0objmpj-1Q8BhMcU34GK5WBpBU/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13258/image/master-4dc7b1a38c0c54f3a2d2e680bc386fd8.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/16602"
+    },
+    {
+      "id": "11196",
+      "title": "マジカル★エクスプローラー",
+      "image": "https://image.annict.com/Wop0IqLKiLVbw5_wRcqUid7bAPhDNHWBEGTgLz4Uw64/s:220:293/plain/s3://annict-user-contents/shrine/workimage/7560/image/master-1d568e2101eed3f1224c0f1b6590299e.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/11196"
     },
     {
       "id": "16708",
@@ -30,6 +44,27 @@
       "image": "https://image.annict.com/V6dgyY7F7ks7IFnTp1zFW1262DYubEzxKnAln4tmyRM/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13358/image/master-9a27a8f127f543250e617d8f4f714061.jpg@webp",
       "season": "2026年秋",
       "url": "https://annict.com/works/16708"
+    },
+    {
+      "id": "17108",
+      "title": "どこよりも遠い場所にいる君へ",
+      "image": "https://image.annict.com/jFys4qcRUD0TQJ_8JhbydyZ9zmbQOXsl20Tr4_y8Qvw/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13803/image/master-4081cccdb0641bc8dc9f3d22028152d3.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/17108"
+    },
+    {
+      "id": "17586",
+      "title": "冰剣の魔術師が世界を統べるⅡ",
+      "image": "https://image.annict.com/nz9F4oLnPv3y3yQelPT91FyJV0sdxUy8kkYRZ1lXDdo/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14311/image/master-9b70ebf49876a1210e8cf530442fd64f.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/17586"
+    },
+    {
+      "id": "13957",
+      "title": "ロメリア戦記",
+      "image": "https://image.annict.com/D-ff64NQ0koyP4oYGy2t6wOwKvv7LRqFTS7fJr2AqlU/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13355/image/master-f5b23c1f52d166bdebd62390cead1063.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/13957"
     },
     {
       "id": "17314",
@@ -235,6 +270,13 @@
       "url": "https://annict.com/works/17057"
     },
     {
+      "id": "13889",
+      "title": "追放された転生重騎士はゲーム知識で無双する",
+      "image": "https://image.annict.com/K2Jih8eFBsp7qgHuyZ_yoXUMl3Vkq6b5vFsvPSTnKj4/s:220:293/plain/s3://annict-user-contents/shrine/workimage/10716/image/master-1e65182ee5bc216ca9185772f53d64d8.jpg@webp",
+      "season": "2026年夏",
+      "url": "https://annict.com/works/13889"
+    },
+    {
       "id": "16606",
       "title": "ここは俺に任せて先に行けと言ってから10年がたったら伝説になっていた。",
       "image": "https://image.annict.com/QHkUjsvvh3YNIm5BfkCmsyGS9O_NCL_8GQcg_cqk9eY/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13261/image/master-1ac47c141a5c2f34019c8b0813a85e9d.jpg@webp",
@@ -263,18 +305,18 @@
       "url": "https://annict.com/works/17353"
     },
     {
-      "id": "16023",
-      "title": "ヒロイン？聖女？いいえ、オールワークスメイドです（誇）！",
-      "image": "https://image.annict.com/k_e0nmy02t6H-Pnh5OFzwrjiWdFJq8O0R7gP8-UjKZQ/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12608/image/master-490243428a434b1b9b0b7d98cb0f3bea.jpg@webp",
-      "season": "2026年夏",
-      "url": "https://annict.com/works/16023"
-    },
-    {
       "id": "17131",
       "title": "落第賢者の学院無双 ～二度目の転生、Sランクチート魔術師冒険録～",
       "image": "https://image.annict.com/rNh9rO3zyGf9TEHT3e_UdEba3uwUgX8PBObIfzna6fc/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13819/image/master-144b3bb55ac940b6aff40be5f4351498.jpg@webp",
       "season": "2026年夏",
       "url": "https://annict.com/works/17131"
+    },
+    {
+      "id": "16023",
+      "title": "ヒロイン？聖女？いいえ、オールワークスメイドです（誇）！",
+      "image": "https://image.annict.com/k_e0nmy02t6H-Pnh5OFzwrjiWdFJq8O0R7gP8-UjKZQ/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12608/image/master-490243428a434b1b9b0b7d98cb0f3bea.jpg@webp",
+      "season": "2026年夏",
+      "url": "https://annict.com/works/16023"
     },
     {
       "id": "16519",
@@ -284,18 +326,18 @@
       "url": "https://annict.com/works/16519"
     },
     {
-      "id": "16405",
-      "title": "いびってこない義母と義姉",
-      "image": "https://image.annict.com/Dx6E139C_jZImKheOJlnMIseEoS9P-e3-OWS2rVL78g/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13057/image/master-68f8958db02c56130ea41e69b8df4076.jpg@webp",
-      "season": "2026年夏",
-      "url": "https://annict.com/works/16405"
-    },
-    {
       "id": "16538",
       "title": "手札が多めのビクトリア",
       "image": "https://image.annict.com/Jp4QMLYPC8eqy5_cbV_xOIwujSGClJstSCtkn9Lg838/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13197/image/master-a03297c312c70198eb6c5702b4f9e8f3.jpg@webp",
       "season": "2026年夏",
       "url": "https://annict.com/works/16538"
+    },
+    {
+      "id": "16405",
+      "title": "いびってこない義母と義姉",
+      "image": "https://image.annict.com/Dx6E139C_jZImKheOJlnMIseEoS9P-e3-OWS2rVL78g/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13057/image/master-68f8958db02c56130ea41e69b8df4076.jpg@webp",
+      "season": "2026年夏",
+      "url": "https://annict.com/works/16405"
     },
     {
       "id": "14969",

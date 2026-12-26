@@ -1,7 +1,7 @@
 {
   "username": "saya15",
-  "fetchedAt": "2026-12-25T23:16:39.926Z",
-  "count": 823,
+  "fetchedAt": "2026-12-26T22:35:59.366Z",
+  "count": 824,
   "animes": [
     {
       "id": "16586",
@@ -39,6 +39,13 @@
       "url": "https://annict.com/works/10258"
     },
     {
+      "id": "14903",
+      "title": "魔法少女育成計画restart",
+      "image": "https://image.annict.com/3Sah1yB3D5eLvqjdYRIbdExSeTEEFdTymyZ2c7U8_f4/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11534/image/master-9e1a470782727ca42431a3c6f11a192a.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/14903"
+    },
+    {
       "id": "17108",
       "title": "どこよりも遠い場所にいる君へ",
       "image": "https://image.annict.com/jFys4qcRUD0TQJ_8JhbydyZ9zmbQOXsl20Tr4_y8Qvw/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13803/image/master-4081cccdb0641bc8dc9f3d22028152d3.jpg@webp",
@@ -60,18 +67,18 @@
       "url": "https://annict.com/works/17586"
     },
     {
-      "id": "17314",
-      "title": "バーテックスフォース",
-      "image": "https://image.annict.com/JEDpLaE04X7PkMY7MoASwSEFhDFXuYHBlhn0q83jUHY/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14042/image/master-535ae87becbb260f2e3fc9ad072dc31a.jpg@webp",
-      "season": "2026年秋",
-      "url": "https://annict.com/works/17314"
-    },
-    {
       "id": "16716",
       "title": "ガールズ&パンツァー 最終章 第5話",
       "image": "https://image.annict.com/TZQubNnYRtKOu-zLxYr4sfKI990CvdcierdtKHUIO18/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13371/image/master-dc1cab13332c0f3aefc7c476daa61613.jpg@webp",
       "season": "2026年秋",
       "url": "https://annict.com/works/16716"
+    },
+    {
+      "id": "17314",
+      "title": "バーテックスフォース",
+      "image": "https://image.annict.com/JEDpLaE04X7PkMY7MoASwSEFhDFXuYHBlhn0q83jUHY/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14042/image/master-535ae87becbb260f2e3fc9ad072dc31a.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/17314"
     },
     {
       "id": "16294",

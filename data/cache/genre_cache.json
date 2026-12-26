@@ -163020,7 +163020,9 @@
   "転生したら剣でしたII": {
     "genres": [],
     "tags": [],
-    "studios": []
+    "studios": [
+      "C2C"
+    ]
   },
   "闇芝居 十七期": {
     "genres": [
@@ -165808,6 +165810,642 @@
         "rank": 60
       }
     ],
+    "studios": [
+      "サブリメイション"
+    ]
+  },
+  "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。 ～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～": {
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Fantasy",
+      "Slice of Life"
+    ],
+    "tags": [
+      {
+        "name": "Surreal Comedy",
+        "rank": 96
+      },
+      {
+        "name": "Slapstick",
+        "rank": 90
+      },
+      {
+        "name": "Found Family",
+        "rank": 86
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 80
+      },
+      {
+        "name": "Magic",
+        "rank": 73
+      },
+      {
+        "name": "Chibi",
+        "rank": 72
+      },
+      {
+        "name": "Exiled",
+        "rank": 71
+      },
+      {
+        "name": "Urban Fantasy",
+        "rank": 70
+      },
+      {
+        "name": "Parody",
+        "rank": 68
+      },
+      {
+        "name": "Shounen",
+        "rank": 60
+      },
+      {
+        "name": "Delinquents",
+        "rank": 60
+      },
+      {
+        "name": "Swordplay",
+        "rank": 60
+      },
+      {
+        "name": "Gore",
+        "rank": 53
+      },
+      {
+        "name": "Assassins",
+        "rank": 40
+      },
+      {
+        "name": "Female Harem",
+        "rank": 40
+      },
+      {
+        "name": "Dragons",
+        "rank": 33
+      },
+      {
+        "name": "Gangs",
+        "rank": 20
+      }
+    ],
+    "studios": [
+      "P.A.WORKS"
+    ]
+  },
+  "世界最強の魔女、始めました": {
+    "genres": [
+      "Action",
+      "Comedy",
+      "Fantasy"
+    ],
+    "tags": [
+      {
+        "name": "Virtual World",
+        "rank": 95
+      },
+      {
+        "name": "Meta",
+        "rank": 86
+      },
+      {
+        "name": "Travel",
+        "rank": 85
+      },
+      {
+        "name": "Primarily Female Cast",
+        "rank": 85
+      },
+      {
+        "name": "Magic",
+        "rank": 84
+      },
+      {
+        "name": "Cute Girls Doing Cute Things",
+        "rank": 82
+      },
+      {
+        "name": "Parody",
+        "rank": 82
+      },
+      {
+        "name": "Female Protagonist",
+        "rank": 79
+      },
+      {
+        "name": "Shounen",
+        "rank": 50
+      },
+      {
+        "name": "Witch",
+        "rank": 46
+      },
+      {
+        "name": "Exiled",
+        "rank": 40
+      },
+      {
+        "name": "Estranged Family",
+        "rank": 40
+      },
+      {
+        "name": "Medieval",
+        "rank": 30
+      },
+      {
+        "name": "Elf",
+        "rank": 26
+      },
+      {
+        "name": "Coastal",
+        "rank": 20
+      },
+      {
+        "name": "Dungeon",
+        "rank": 20
+      },
+      {
+        "name": "Cult",
+        "rank": 20
+      },
+      {
+        "name": "Dragons",
+        "rank": 20
+      },
+      {
+        "name": "Spearplay",
+        "rank": 10
+      },
+      {
+        "name": "Religion",
+        "rank": 10
+      },
+      {
+        "name": "Pandemic",
+        "rank": 10
+      },
+      {
+        "name": "Shrine Maiden",
+        "rank": 10
+      },
+      {
+        "name": "Gods",
+        "rank": 10
+      },
+      {
+        "name": "Fishing",
+        "rank": 10
+      },
+      {
+        "name": "Gambling",
+        "rank": 10
+      }
+    ],
+    "studios": [
+      "Bridge",
+      "Aisle"
+    ]
+  },
+  "テムパル～アイテムの力～": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ],
+    "tags": [
+      {
+        "name": "Virtual World",
+        "rank": 95
+      },
+      {
+        "name": "Slapstick",
+        "rank": 93
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 92
+      },
+      {
+        "name": "Video Games",
+        "rank": 89
+      },
+      {
+        "name": "Primarily Adult Cast",
+        "rank": 82
+      },
+      {
+        "name": "Swordplay",
+        "rank": 82
+      },
+      {
+        "name": "Magic",
+        "rank": 80
+      },
+      {
+        "name": "Shounen",
+        "rank": 60
+      },
+      {
+        "name": "Marriage",
+        "rank": 51
+      }
+    ],
+    "studios": [
+      "J.C.STAFF"
+    ]
+  },
+  "獣王武神ダンデヴァイン": {
+    "genres": [
+      "Action",
+      "Mecha"
+    ],
+    "tags": [
+      {
+        "name": "Heterosexual",
+        "rank": 79
+      },
+      {
+        "name": "Kaiju",
+        "rank": 79
+      },
+      {
+        "name": "Super Robot",
+        "rank": 79
+      },
+      {
+        "name": "Love Triangle",
+        "rank": 79
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 73
+      },
+      {
+        "name": "Meta",
+        "rank": 65
+      },
+      {
+        "name": "Primarily Teen Cast",
+        "rank": 60
+      },
+      {
+        "name": "Guns",
+        "rank": 60
+      },
+      {
+        "name": "School",
+        "rank": 40
+      },
+      {
+        "name": "Food",
+        "rank": 20
+      },
+      {
+        "name": "Parody",
+        "rank": 20
+      }
+    ],
+    "studios": [
+      "ライデンフィルム",
+      "Kayac Animation"
+    ]
+  },
+  "DARK MACHINE THE ANIMATION": {
+    "genres": [
+      "Mecha",
+      "Sci-Fi"
+    ],
+    "tags": [
+      {
+        "name": "Video Games",
+        "rank": 100
+      },
+      {
+        "name": "Real Robot",
+        "rank": 79
+      },
+      {
+        "name": "CGI",
+        "rank": 60
+      },
+      {
+        "name": "Super Robot",
+        "rank": 45
+      }
+    ],
+    "studios": [
+      "Production +h"
+    ]
+  },
+  "dreamland": {
+    "genres": [
+      "Psychological"
+    ],
+    "tags": [],
+    "studios": [
+      "Ellipse",
+      "La Chouette Compagnie"
+    ]
+  },
+  "彼女の友達 ミニアニメ劇場": {
+    "genres": [
+      "Drama",
+      "Ecchi",
+      "Romance"
+    ],
+    "tags": [
+      {
+        "name": "Chibi",
+        "rank": 79
+      }
+    ],
+    "studios": []
+  },
+  "ごーすと・みーつ・ぎゃる！": {
+    "genres": [
+      "Comedy",
+      "Fantasy"
+    ],
+    "tags": [
+      {
+        "name": "Gyaru",
+        "rank": 60
+      },
+      {
+        "name": "Ghost",
+        "rank": 60
+      },
+      {
+        "name": "Primarily Female Cast",
+        "rank": 60
+      },
+      {
+        "name": "Idol",
+        "rank": 50
+      },
+      {
+        "name": "Cute Girls Doing Cute Things",
+        "rank": 20
+      }
+    ],
+    "studios": [
+      "AtoriE"
+    ]
+  },
+  "てつりょー！meet with 鉄道むすめ": {
+    "genres": [
+      "Slice of Life"
+    ],
+    "tags": [
+      {
+        "name": "Trains",
+        "rank": 100
+      },
+      {
+        "name": "Female Protagonist",
+        "rank": 100
+      },
+      {
+        "name": "Cute Girls Doing Cute Things",
+        "rank": 100
+      },
+      {
+        "name": "Travel",
+        "rank": 93
+      },
+      {
+        "name": "Iyashikei",
+        "rank": 77
+      },
+      {
+        "name": "School Club",
+        "rank": 76
+      },
+      {
+        "name": "Primarily Female Cast",
+        "rank": 64
+      },
+      {
+        "name": "College",
+        "rank": 60
+      },
+      {
+        "name": "Primarily Adult Cast",
+        "rank": 60
+      },
+      {
+        "name": "Yuri",
+        "rank": 57
+      },
+      {
+        "name": "Chibi",
+        "rank": 50
+      },
+      {
+        "name": "Work",
+        "rank": 30
+      }
+    ],
+    "studios": [
+      "イーストフィッシュスタジオ"
+    ]
+  },
+  "追放された転生重騎士はゲーム知識で無双する": {
+    "genres": [
+      "Action",
+      "Fantasy"
+    ],
+    "tags": [
+      {
+        "name": "Exiled",
+        "rank": 91
+      },
+      {
+        "name": "Isekai",
+        "rank": 89
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 88
+      },
+      {
+        "name": "Reincarnation",
+        "rank": 87
+      },
+      {
+        "name": "CGI",
+        "rank": 86
+      },
+      {
+        "name": "Dungeon",
+        "rank": 80
+      },
+      {
+        "name": "Swordplay",
+        "rank": 77
+      },
+      {
+        "name": "Class Struggle",
+        "rank": 76
+      },
+      {
+        "name": "Estranged Family",
+        "rank": 75
+      },
+      {
+        "name": "Magic",
+        "rank": 72
+      },
+      {
+        "name": "Gore",
+        "rank": 66
+      },
+      {
+        "name": "Fishing",
+        "rank": 60
+      },
+      {
+        "name": "Medieval",
+        "rank": 53
+      },
+      {
+        "name": "Survival",
+        "rank": 50
+      },
+      {
+        "name": "Royal Affairs",
+        "rank": 46
+      },
+      {
+        "name": "Travel",
+        "rank": 40
+      },
+      {
+        "name": "Meta",
+        "rank": 40
+      },
+      {
+        "name": "Female Harem",
+        "rank": 20
+      }
+    ],
+    "studios": [
+      "GoHands"
+    ]
+  },
+  "佐々木とピーちゃん Season2": {
+    "genres": [
+      "Comedy",
+      "Fantasy",
+      "Mahou Shoujo"
+    ],
+    "tags": [
+      {
+        "name": "Economics",
+        "rank": 88
+      },
+      {
+        "name": "Isekai",
+        "rank": 88
+      },
+      {
+        "name": "Magic",
+        "rank": 83
+      },
+      {
+        "name": "Work",
+        "rank": 83
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 82
+      },
+      {
+        "name": "Urban Fantasy",
+        "rank": 82
+      },
+      {
+        "name": "Urban",
+        "rank": 79
+      },
+      {
+        "name": "Archery",
+        "rank": 79
+      },
+      {
+        "name": "Swordplay",
+        "rank": 79
+      },
+      {
+        "name": "Animals",
+        "rank": 76
+      },
+      {
+        "name": "Super Power",
+        "rank": 75
+      },
+      {
+        "name": "Police",
+        "rank": 72
+      },
+      {
+        "name": "Reincarnation",
+        "rank": 63
+      },
+      {
+        "name": "Age Gap",
+        "rank": 62
+      },
+      {
+        "name": "Medieval",
+        "rank": 60
+      },
+      {
+        "name": "Food",
+        "rank": 60
+      },
+      {
+        "name": "Maids",
+        "rank": 60
+      },
+      {
+        "name": "Guns",
+        "rank": 60
+      },
+      {
+        "name": "School",
+        "rank": 60
+      },
+      {
+        "name": "Female Harem",
+        "rank": 52
+      },
+      {
+        "name": "Yandere",
+        "rank": 42
+      },
+      {
+        "name": "LGBTQ+ Themes",
+        "rank": 20
+      }
+    ],
+    "studios": [
+      "SILVER LINK."
+    ]
+  },
+  "蒼き伝承 ウェルシュ＆シェダー": {
+    "genres": [],
+    "tags": [],
+    "studios": [
+      "スタジオマスケット"
+    ]
+  },
+  "ダークサモナーとデキている ミニアニメ劇場": {
+    "genres": [],
+    "tags": [],
     "studios": []
   }
 }

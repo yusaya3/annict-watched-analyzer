@@ -1,7 +1,7 @@
 {
   "username": "fs495",
-  "fetchedAt": "2026-12-22T23:38:50.567Z",
-  "count": 810,
+  "fetchedAt": "2026-12-26T22:36:22.142Z",
+  "count": 812,
   "animes": [
     {
       "id": "16290",
@@ -23,6 +23,20 @@
       "image": "https://image.annict.com/xHhf7Pi_TA3pxEkMKZQOjDl95tyx4Iket2TcW1DEKic/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11640/image/master-820e10105a607e9579c9f82b257ed2c7.jpg@webp",
       "season": "2026年秋",
       "url": "https://annict.com/works/14998"
+    },
+    {
+      "id": "10258",
+      "title": "転生したら剣でしたII",
+      "image": "https://image.annict.com/GGGmMQ6oxhX62X1RrjfB3gLTy7gQHcKhm9e0J8C53hk/s:220:293/plain/s3://annict-user-contents/shrine/workimage/6942/image/master-38efcbf4be29dfcaf738abf0496c3281.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/10258"
+    },
+    {
+      "id": "12849",
+      "title": "佐々木とピーちゃん Season2",
+      "image": "https://image.annict.com/6GlwfTL3r9XkZDWaMwu-yFqpBuTamnl8jzJo64NhR7k/s:220:293/plain/s3://annict-user-contents/shrine/workimage/9459/image/master-7cdfbc1956d2eca154c24524f1ae5020.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/12849"
     },
     {
       "id": "16646",
@@ -116,18 +130,18 @@
       "url": "https://annict.com/works/17353"
     },
     {
-      "id": "16023",
-      "title": "ヒロイン？聖女？いいえ、オールワークスメイドです（誇）！",
-      "image": "https://image.annict.com/k_e0nmy02t6H-Pnh5OFzwrjiWdFJq8O0R7gP8-UjKZQ/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12608/image/master-490243428a434b1b9b0b7d98cb0f3bea.jpg@webp",
-      "season": "2026年夏",
-      "url": "https://annict.com/works/16023"
-    },
-    {
       "id": "17131",
       "title": "落第賢者の学院無双 ～二度目の転生、Sランクチート魔術師冒険録～",
       "image": "https://image.annict.com/rNh9rO3zyGf9TEHT3e_UdEba3uwUgX8PBObIfzna6fc/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13819/image/master-144b3bb55ac940b6aff40be5f4351498.jpg@webp",
       "season": "2026年夏",
       "url": "https://annict.com/works/17131"
+    },
+    {
+      "id": "16023",
+      "title": "ヒロイン？聖女？いいえ、オールワークスメイドです（誇）！",
+      "image": "https://image.annict.com/k_e0nmy02t6H-Pnh5OFzwrjiWdFJq8O0R7gP8-UjKZQ/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12608/image/master-490243428a434b1b9b0b7d98cb0f3bea.jpg@webp",
+      "season": "2026年夏",
+      "url": "https://annict.com/works/16023"
     },
     {
       "id": "16468",
@@ -1551,18 +1565,18 @@
       "url": "https://annict.com/works/9426"
     },
     {
-      "id": "10143",
-      "title": "とんでもスキルで異世界放浪メシ",
-      "image": "https://image.annict.com/g602Qk8GhjNqAhhp-ME9zOI3F-U2bwlKMcfUlILMKuE/s:220:293/plain/s3://annict-user-contents/shrine/workimage/6870/image/master-fc9f3501cbdf1954e4da266077ca17dd.jpg@webp",
-      "season": "2023年冬",
-      "url": "https://annict.com/works/10143"
-    },
-    {
       "id": "7407",
       "title": "痛いのは嫌なので防御力に極振りしたいと思います。2",
       "image": "https://image.annict.com/RB3IQRX8EOfHeXQyQPURedkyuQ5s9FfUM9byZKQrh3Y/s:220:293/plain/s3://annict-user-contents/shrine/workimage/4480/image/master-fe3e2778d87bf1a5ec332864f66cbc73.jpg@webp",
       "season": "2023年冬",
       "url": "https://annict.com/works/7407"
+    },
+    {
+      "id": "10143",
+      "title": "とんでもスキルで異世界放浪メシ",
+      "image": "https://image.annict.com/g602Qk8GhjNqAhhp-ME9zOI3F-U2bwlKMcfUlILMKuE/s:220:293/plain/s3://annict-user-contents/shrine/workimage/6870/image/master-fc9f3501cbdf1954e4da266077ca17dd.jpg@webp",
+      "season": "2023年冬",
+      "url": "https://annict.com/works/10143"
     },
     {
       "id": "9655",
@@ -4498,18 +4512,18 @@
       "url": "https://annict.com/works/170"
     },
     {
-      "id": "1620",
-      "title": "ぱにぽにだっしゅ！",
-      "image": "https://image.annict.com/Vj6wTxz037jtprtQctw8GfbSJWgkSBenB2YaEDt8MtQ/s:220:293/plain/s3://annict-user-contents/shrine/workimage/723/image/master-b213f79b72488c23e8ef57baa19a577d.jpg@webp",
-      "season": "2005年夏",
-      "url": "https://annict.com/works/1620"
-    },
-    {
       "id": "379",
       "title": "かみちゅ!",
       "image": "https://image.annict.com/6LlUZqzm-mAmrowKhoHw0m67Z_c-y5b6jRUaB8Uon4U/s:220:293/plain/s3://annict-user-contents/shrine/workimage/481/image/master-fbbfd1f0c8ca7d77354c2a137aea5a57.jpg@webp",
       "season": "2005年夏",
       "url": "https://annict.com/works/379"
+    },
+    {
+      "id": "1620",
+      "title": "ぱにぽにだっしゅ！",
+      "image": "https://image.annict.com/Vj6wTxz037jtprtQctw8GfbSJWgkSBenB2YaEDt8MtQ/s:220:293/plain/s3://annict-user-contents/shrine/workimage/723/image/master-b213f79b72488c23e8ef57baa19a577d.jpg@webp",
+      "season": "2005年夏",
+      "url": "https://annict.com/works/1620"
     },
     {
       "id": "862",
