@@ -166447,5 +166447,215 @@
     "genres": [],
     "tags": [],
     "studios": []
+  },
+  "転生した大聖女は、聖女であることをひた隠す": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "tags": [
+      {
+        "name": "Female Protagonist",
+        "rank": 88
+      },
+      {
+        "name": "Reincarnation",
+        "rank": 83
+      },
+      {
+        "name": "Dragons",
+        "rank": 71
+      },
+      {
+        "name": "Magic",
+        "rank": 70
+      },
+      {
+        "name": "Swordplay",
+        "rank": 60
+      },
+      {
+        "name": "Primarily Male Cast",
+        "rank": 60
+      },
+      {
+        "name": "CGI",
+        "rank": 46
+      },
+      {
+        "name": "Creature Taming",
+        "rank": 33
+      },
+      {
+        "name": "Shounen",
+        "rank": 20
+      }
+    ],
+    "studios": [
+      "Felix Film"
+    ]
+  },
+  "天は赤い河のほとり": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Fantasy",
+      "Romance"
+    ],
+    "tags": [
+      {
+        "name": "Shoujo",
+        "rank": 86
+      },
+      {
+        "name": "Female Protagonist",
+        "rank": 85
+      },
+      {
+        "name": "War",
+        "rank": 79
+      },
+      {
+        "name": "Time Manipulation",
+        "rank": 77
+      },
+      {
+        "name": "Politics",
+        "rank": 76
+      },
+      {
+        "name": "Royal Affairs",
+        "rank": 75
+      },
+      {
+        "name": "Historical",
+        "rank": 72
+      },
+      {
+        "name": "Isekai",
+        "rank": 67
+      },
+      {
+        "name": "Kingdom Management",
+        "rank": 65
+      },
+      {
+        "name": "Swordplay",
+        "rank": 65
+      },
+      {
+        "name": "Heterosexual",
+        "rank": 60
+      },
+      {
+        "name": "Magic",
+        "rank": 60
+      },
+      {
+        "name": "Indigenous Cultures",
+        "rank": 50
+      },
+      {
+        "name": "Foreign",
+        "rank": 48
+      },
+      {
+        "name": "Travel",
+        "rank": 33
+      },
+      {
+        "name": "Desert",
+        "rank": 30
+      },
+      {
+        "name": "Language Barrier",
+        "rank": 26
+      },
+      {
+        "name": "Tanned Skin",
+        "rank": 10
+      }
+    ],
+    "studios": [
+      "タツノコプロ"
+    ]
+  },
+  "生徒会にも穴はある！": {
+    "genres": [
+      "Comedy",
+      "Ecchi",
+      "Slice of Life"
+    ],
+    "tags": [
+      {
+        "name": "School Club",
+        "rank": 100
+      },
+      {
+        "name": "Slapstick",
+        "rank": 93
+      },
+      {
+        "name": "School",
+        "rank": 88
+      },
+      {
+        "name": "Primarily Teen Cast",
+        "rank": 87
+      },
+      {
+        "name": "Nudity",
+        "rank": 82
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 80
+      },
+      {
+        "name": "Mixed Gender Harem",
+        "rank": 79
+      },
+      {
+        "name": "Femboy",
+        "rank": 72
+      },
+      {
+        "name": "Ensemble Cast",
+        "rank": 72
+      },
+      {
+        "name": "Female Protagonist",
+        "rank": 71
+      },
+      {
+        "name": "Found Family",
+        "rank": 70
+      },
+      {
+        "name": "Shounen",
+        "rank": 70
+      },
+      {
+        "name": "Heterosexual",
+        "rank": 66
+      },
+      {
+        "name": "Episodic",
+        "rank": 60
+      },
+      {
+        "name": "LGBTQ+ Themes",
+        "rank": 50
+      },
+      {
+        "name": "Meta",
+        "rank": 40
+      }
+    ],
+    "studios": [
+      "Passione"
+    ]
   }
 }

@@ -1,7 +1,7 @@
 {
   "username": "fs495",
-  "fetchedAt": "2026-12-26T22:36:22.142Z",
-  "count": 812,
+  "fetchedAt": "2026-12-27T22:45:56.292Z",
+  "count": 815,
   "animes": [
     {
       "id": "16290",
@@ -11,11 +11,25 @@
       "url": "https://annict.com/works/16290"
     },
     {
+      "id": "15941",
+      "title": "生徒会にも穴はある！",
+      "image": "https://image.annict.com/t_FvLt-dczjc2yERsaIRqbbU-mD7Yp3UWXMZeM01RcE/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12535/image/master-5d104400ff9a85e675ee883703612da5.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/15941"
+    },
+    {
       "id": "17089",
       "title": "どうも、好きな人に惚れ薬を依頼された魔女です。",
       "image": "https://image.annict.com/z1dscIJVvieMXUV_XhAtzGAxqYGy_-v2g3_U1fX5qQY/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13778/image/master-174e73d730d79c2938800951775c82e7.jpg@webp",
       "season": "2026年秋",
       "url": "https://annict.com/works/17089"
+    },
+    {
+      "id": "17539",
+      "title": "世界最強の魔女、始めました",
+      "image": "https://image.annict.com/Aq9d5TcbhKEwHpKPy7ZbqaHy1RDL179eqi7HiJfKSPQ/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14273/image/master-9b83b692b802eafe147aa9a6143461bb.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/17539"
     },
     {
       "id": "14998",
@@ -37,6 +51,13 @@
       "image": "https://image.annict.com/6GlwfTL3r9XkZDWaMwu-yFqpBuTamnl8jzJo64NhR7k/s:220:293/plain/s3://annict-user-contents/shrine/workimage/9459/image/master-7cdfbc1956d2eca154c24524f1ae5020.jpg@webp",
       "season": "2026年秋",
       "url": "https://annict.com/works/12849"
+    },
+    {
+      "id": "15600",
+      "title": "転生した大聖女は、聖女であることをひた隠す",
+      "image": "https://image.annict.com/t3k8gBsTEKWfo9HMmVjTfq3hYRJsoR9LupzShpo3obw/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12213/image/master-ab400cdb61076297e9fb5205dec10c65.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/15600"
     },
     {
       "id": "16646",
@@ -1565,18 +1586,18 @@
       "url": "https://annict.com/works/9426"
     },
     {
-      "id": "7407",
-      "title": "痛いのは嫌なので防御力に極振りしたいと思います。2",
-      "image": "https://image.annict.com/RB3IQRX8EOfHeXQyQPURedkyuQ5s9FfUM9byZKQrh3Y/s:220:293/plain/s3://annict-user-contents/shrine/workimage/4480/image/master-fe3e2778d87bf1a5ec332864f66cbc73.jpg@webp",
-      "season": "2023年冬",
-      "url": "https://annict.com/works/7407"
-    },
-    {
       "id": "10143",
       "title": "とんでもスキルで異世界放浪メシ",
       "image": "https://image.annict.com/g602Qk8GhjNqAhhp-ME9zOI3F-U2bwlKMcfUlILMKuE/s:220:293/plain/s3://annict-user-contents/shrine/workimage/6870/image/master-fc9f3501cbdf1954e4da266077ca17dd.jpg@webp",
       "season": "2023年冬",
       "url": "https://annict.com/works/10143"
+    },
+    {
+      "id": "7407",
+      "title": "痛いのは嫌なので防御力に極振りしたいと思います。2",
+      "image": "https://image.annict.com/RB3IQRX8EOfHeXQyQPURedkyuQ5s9FfUM9byZKQrh3Y/s:220:293/plain/s3://annict-user-contents/shrine/workimage/4480/image/master-fe3e2778d87bf1a5ec332864f66cbc73.jpg@webp",
+      "season": "2023年冬",
+      "url": "https://annict.com/works/7407"
     },
     {
       "id": "9655",
@@ -4512,18 +4533,18 @@
       "url": "https://annict.com/works/170"
     },
     {
-      "id": "379",
-      "title": "かみちゅ!",
-      "image": "https://image.annict.com/6LlUZqzm-mAmrowKhoHw0m67Z_c-y5b6jRUaB8Uon4U/s:220:293/plain/s3://annict-user-contents/shrine/workimage/481/image/master-fbbfd1f0c8ca7d77354c2a137aea5a57.jpg@webp",
-      "season": "2005年夏",
-      "url": "https://annict.com/works/379"
-    },
-    {
       "id": "1620",
       "title": "ぱにぽにだっしゅ！",
       "image": "https://image.annict.com/Vj6wTxz037jtprtQctw8GfbSJWgkSBenB2YaEDt8MtQ/s:220:293/plain/s3://annict-user-contents/shrine/workimage/723/image/master-b213f79b72488c23e8ef57baa19a577d.jpg@webp",
       "season": "2005年夏",
       "url": "https://annict.com/works/1620"
+    },
+    {
+      "id": "379",
+      "title": "かみちゅ!",
+      "image": "https://image.annict.com/6LlUZqzm-mAmrowKhoHw0m67Z_c-y5b6jRUaB8Uon4U/s:220:293/plain/s3://annict-user-contents/shrine/workimage/481/image/master-fbbfd1f0c8ca7d77354c2a137aea5a57.jpg@webp",
+      "season": "2005年夏",
+      "url": "https://annict.com/works/379"
     },
     {
       "id": "862",

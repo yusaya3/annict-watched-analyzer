@@ -1,8 +1,15 @@
 {
   "username": "tmist",
-  "fetchedAt": "2026-12-26T22:36:27.337Z",
-  "count": 540,
+  "fetchedAt": "2026-12-27T22:46:01.386Z",
+  "count": 542,
   "animes": [
+    {
+      "id": "16290",
+      "title": "薬屋のひとりごと 第3期",
+      "image": "https://image.annict.com/S_yJtv6c-KXQQ0yxBcps1yqGlOOijr7vOzDpTnDJXnk/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12990/image/master-7f461413c4cac404418482251d2900ee.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/16290"
+    },
     {
       "id": "17053",
       "title": "FX戦士くるみちゃん",
@@ -191,6 +198,13 @@
       "image": "https://image.annict.com/mwzDqfvFNXONYOrJtjs5JZlapewlqZkrQAI3piBDmHk/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13221/image/master-e7e715fc17dd13a9255f575ab7a08234.jpg@webp",
       "season": "2026年夏",
       "url": "https://annict.com/works/16555"
+    },
+    {
+      "id": "16808",
+      "title": "うちの弟どもがすみません",
+      "image": "https://image.annict.com/6bgOKx_K6vLEpzE4-kmbbuPNWNRE_8B-kpjEDCOnJxw/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13443/image/master-9855de52b282f3ae64998c0430116f4a.jpg@webp",
+      "season": "2026年夏",
+      "url": "https://annict.com/works/16808"
     },
     {
       "id": "16632",
@@ -1089,18 +1103,18 @@
       "url": "https://annict.com/works/13993"
     },
     {
-      "id": "13709",
-      "title": "ロックは淑女の嗜みでして",
-      "image": "https://image.annict.com/4WW0yTzljKa3h72AZCyv2KZYCUgxt81i7e_R2qdBFug/s:220:293/plain/s3://annict-user-contents/shrine/workimage/10504/image/master-20d09f8cf5ad7fded209dc5bc01a4b25.jpg@webp",
-      "season": "2025年春",
-      "url": "https://annict.com/works/13709"
-    },
-    {
       "id": "13836",
       "title": "アポカリプスホテル",
       "image": "https://image.annict.com/awN-ZmuXZA7ksDIODXEx7GFf-ACtO__EMfSieAB1iaQ/s:220:293/plain/s3://annict-user-contents/shrine/workimage/10653/image/master-4ed154f0ae43c04c84aa057d21c8cac1.jpg@webp",
       "season": "2025年春",
       "url": "https://annict.com/works/13836"
+    },
+    {
+      "id": "13709",
+      "title": "ロックは淑女の嗜みでして",
+      "image": "https://image.annict.com/4WW0yTzljKa3h72AZCyv2KZYCUgxt81i7e_R2qdBFug/s:220:293/plain/s3://annict-user-contents/shrine/workimage/10504/image/master-20d09f8cf5ad7fded209dc5bc01a4b25.jpg@webp",
+      "season": "2025年春",
+      "url": "https://annict.com/works/13709"
     },
     {
       "id": "14300",

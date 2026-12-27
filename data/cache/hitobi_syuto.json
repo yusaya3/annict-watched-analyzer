@@ -1,7 +1,7 @@
 {
   "username": "hitobi_syuto",
-  "fetchedAt": "2026-12-26T22:36:14.354Z",
-  "count": 989,
+  "fetchedAt": "2026-12-27T22:45:48.564Z",
+  "count": 991,
   "animes": [
     {
       "id": "9236",
@@ -23,6 +23,13 @@
       "image": "https://image.annict.com/Aq9d5TcbhKEwHpKPy7ZbqaHy1RDL179eqi7HiJfKSPQ/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14273/image/master-9b83b692b802eafe147aa9a6143461bb.jpg@webp",
       "season": "2026年秋",
       "url": "https://annict.com/works/17539"
+    },
+    {
+      "id": "15600",
+      "title": "転生した大聖女は、聖女であることをひた隠す",
+      "image": "https://image.annict.com/t3k8gBsTEKWfo9HMmVjTfq3hYRJsoR9LupzShpo3obw/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12213/image/master-ab400cdb61076297e9fb5205dec10c65.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/15600"
     },
     {
       "id": "16602",
@@ -450,6 +457,13 @@
       "image": "https://image.annict.com/oB3UoH2ThSfbJcQk057MRXAkpt-oz9PKcTFN_slb8LE/s:220:293/plain/s3://annict-user-contents/shrine/workimage/7534/image/master-fbc3789708d2c933950168a7d2d6df98.jpg@webp",
       "season": "2026年夏",
       "url": "https://annict.com/works/11119"
+    },
+    {
+      "id": "17121",
+      "title": "天は赤い河のほとり",
+      "image": "https://image.annict.com/RijUiD70cEIKQPVpbxAjwXRqENJD1VDEJoSXNuvQcyc/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13810/image/master-96b2782e02b679582aed6772f12ae79d.jpg@webp",
+      "season": "2026年夏",
+      "url": "https://annict.com/works/17121"
     },
     {
       "id": "17192",
@@ -1509,18 +1523,18 @@
       "url": "https://annict.com/works/13820"
     },
     {
-      "id": "13709",
-      "title": "ロックは淑女の嗜みでして",
-      "image": "https://image.annict.com/4WW0yTzljKa3h72AZCyv2KZYCUgxt81i7e_R2qdBFug/s:220:293/plain/s3://annict-user-contents/shrine/workimage/10504/image/master-20d09f8cf5ad7fded209dc5bc01a4b25.jpg@webp",
-      "season": "2025年春",
-      "url": "https://annict.com/works/13709"
-    },
-    {
       "id": "13836",
       "title": "アポカリプスホテル",
       "image": "https://image.annict.com/awN-ZmuXZA7ksDIODXEx7GFf-ACtO__EMfSieAB1iaQ/s:220:293/plain/s3://annict-user-contents/shrine/workimage/10653/image/master-4ed154f0ae43c04c84aa057d21c8cac1.jpg@webp",
       "season": "2025年春",
       "url": "https://annict.com/works/13836"
+    },
+    {
+      "id": "13709",
+      "title": "ロックは淑女の嗜みでして",
+      "image": "https://image.annict.com/4WW0yTzljKa3h72AZCyv2KZYCUgxt81i7e_R2qdBFug/s:220:293/plain/s3://annict-user-contents/shrine/workimage/10504/image/master-20d09f8cf5ad7fded209dc5bc01a4b25.jpg@webp",
+      "season": "2025年春",
+      "url": "https://annict.com/works/13709"
     },
     {
       "id": "14300",

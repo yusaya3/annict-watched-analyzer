@@ -1,7 +1,7 @@
 {
   "username": "saya15",
-  "fetchedAt": "2026-12-26T22:35:59.366Z",
-  "count": 824,
+  "fetchedAt": "2026-12-27T22:45:35.242Z",
+  "count": 825,
   "animes": [
     {
       "id": "16586",
@@ -93,6 +93,13 @@
       "image": "https://image.annict.com/HRL2v_aBUq1_ncMccZy7cMu4PG89wlU7Oh5JTqqmoy8/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13721/image/master-732a8b5a667c048bb3e3a7f7e8fa8949.jpg@webp",
       "season": "2026年秋",
       "url": "https://annict.com/works/16454"
+    },
+    {
+      "id": "17635",
+      "title": "テムパル～アイテムの力～",
+      "image": "https://image.annict.com/NpyG8opqXZkfLiqqtt3q5T7B8npl_4Ffbr1r7N7iFYQ/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14337/image/master-92bade9850b76583d662aeff056a8c01.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/17635"
     },
     {
       "id": "17039",
