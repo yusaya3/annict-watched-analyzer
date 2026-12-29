@@ -1,8 +1,22 @@
 {
   "username": "saya15",
-  "fetchedAt": "2026-12-27T22:45:35.242Z",
-  "count": 825,
+  "fetchedAt": "2026-12-29T02:08:42.017Z",
+  "count": 828,
   "animes": [
+    {
+      "id": "16290",
+      "title": "薬屋のひとりごと 第3期",
+      "image": "https://image.annict.com/S_yJtv6c-KXQQ0yxBcps1yqGlOOijr7vOzDpTnDJXnk/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12990/image/master-7f461413c4cac404418482251d2900ee.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/16290"
+    },
+    {
+      "id": "17053",
+      "title": "FX戦士くるみちゃん",
+      "image": "https://image.annict.com/HGyLLBrYdVpn0BDdyM2tkxGtACd9_TESu2EkJRcl2JU/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13747/image/master-6693365674e145bda2038a04c8805348.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/17053"
+    },
     {
       "id": "16586",
       "title": "青春ブタ野郎はディアフレンドの夢を見ない",
@@ -191,6 +205,13 @@
       "image": "https://image.annict.com/1XzVoit3HhuSBy94KNJ8p3KNvvGYU6f-VIC11VlAoEk/s:220:293/plain/s3://annict-user-contents/shrine/workimage/5006/image/master-12a9006b3f219d72e3048a9f722fb49e.jpg@webp",
       "season": "2026年夏",
       "url": "https://annict.com/works/7915"
+    },
+    {
+      "id": "13889",
+      "title": "追放された転生重騎士はゲーム知識で無双する",
+      "image": "https://image.annict.com/K2Jih8eFBsp7qgHuyZ_yoXUMl3Vkq6b5vFsvPSTnKj4/s:220:293/plain/s3://annict-user-contents/shrine/workimage/10716/image/master-1e65182ee5bc216ca9185772f53d64d8.jpg@webp",
+      "season": "2026年夏",
+      "url": "https://annict.com/works/13889"
     },
     {
       "id": "11193",

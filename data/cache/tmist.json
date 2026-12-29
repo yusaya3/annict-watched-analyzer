@@ -1,7 +1,7 @@
 {
   "username": "tmist",
-  "fetchedAt": "2026-12-27T22:46:01.386Z",
-  "count": 542,
+  "fetchedAt": "2026-12-29T02:09:04.771Z",
+  "count": 543,
   "animes": [
     {
       "id": "16290",
@@ -37,6 +37,13 @@
       "image": "https://image.annict.com/Y2BCjiYns1_R9cESQVYCi6XYciu2ddIsFFtWRletBU0/s:220:293/plain/s3://annict-user-contents/shrine/workimage/8970/image/master-f7f7bc823b169310e9ef297f26d22227.jpg@webp",
       "season": "2026年秋",
       "url": "https://annict.com/works/12473"
+    },
+    {
+      "id": "17314",
+      "title": "バーテックスフォース",
+      "image": "https://image.annict.com/JEDpLaE04X7PkMY7MoASwSEFhDFXuYHBlhn0q83jUHY/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14042/image/master-535ae87becbb260f2e3fc9ad072dc31a.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/17314"
     },
     {
       "id": "16294",

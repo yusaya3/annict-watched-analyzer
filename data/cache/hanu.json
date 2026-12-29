@@ -1,8 +1,15 @@
 {
   "username": "hanu",
-  "fetchedAt": "2026-12-26T22:36:06.615Z",
-  "count": 615,
+  "fetchedAt": "2026-12-29T02:08:49.242Z",
+  "count": 625,
   "animes": [
+    {
+      "id": "15941",
+      "title": "生徒会にも穴はある！",
+      "image": "https://image.annict.com/t_FvLt-dczjc2yERsaIRqbbU-mD7Yp3UWXMZeM01RcE/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12535/image/master-5d104400ff9a85e675ee883703612da5.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/15941"
+    },
     {
       "id": "17053",
       "title": "FX戦士くるみちゃん",
@@ -60,11 +67,25 @@
       "url": "https://annict.com/works/14903"
     },
     {
+      "id": "15600",
+      "title": "転生した大聖女は、聖女であることをひた隠す",
+      "image": "https://image.annict.com/t3k8gBsTEKWfo9HMmVjTfq3hYRJsoR9LupzShpo3obw/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12213/image/master-ab400cdb61076297e9fb5205dec10c65.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/15600"
+    },
+    {
       "id": "11196",
       "title": "マジカル★エクスプローラー",
       "image": "https://image.annict.com/Wop0IqLKiLVbw5_wRcqUid7bAPhDNHWBEGTgLz4Uw64/s:220:293/plain/s3://annict-user-contents/shrine/workimage/7560/image/master-1d568e2101eed3f1224c0f1b6590299e.jpg@webp",
       "season": "2026年秋",
       "url": "https://annict.com/works/11196"
+    },
+    {
+      "id": "16563",
+      "title": "#ゾンビさがしてます",
+      "image": "https://image.annict.com/tYagOeUwbdkB5Wl8Vq7Ul7rXZfTfF9_rwKOt0xLYGrQ/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13228/image/master-0fe8d5d9e96a3f85d9dc48e64c1a2221.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/16563"
     },
     {
       "id": "15285",
@@ -95,6 +116,13 @@
       "url": "https://annict.com/works/13957"
     },
     {
+      "id": "17025",
+      "title": "信者ゼロの女神サマと始める異世界攻略",
+      "image": "https://image.annict.com/22ZI27erD--a-psPu16m3J2ezfI0pT5pjAXsTZgTQzc/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13715/image/master-ce1175e457b51bd3c916d05ef90d0ccd.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/17025"
+    },
+    {
       "id": "17314",
       "title": "バーテックスフォース",
       "image": "https://image.annict.com/JEDpLaE04X7PkMY7MoASwSEFhDFXuYHBlhn0q83jUHY/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14042/image/master-535ae87becbb260f2e3fc9ad072dc31a.jpg@webp",
@@ -102,11 +130,25 @@
       "url": "https://annict.com/works/17314"
     },
     {
+      "id": "16635",
+      "title": "超巡！超条先輩",
+      "image": "https://image.annict.com/vDmDPtzMVG4F5rAMoRp8avUWkbttzRlDtb9fnUjXljs/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13283/image/master-0c6e1a8f9abc9d7f8a973b7cf6cacbaf.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/16635"
+    },
+    {
       "id": "16294",
       "title": "GROTESQQQUE -グロテスク-",
       "image": "https://image.annict.com/P-ibcUW112ITRCJa5LGNUuJZvgzmd77G5QvcMSkWsLs/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14817/image/master-56ce3f39ed76a7bc30ba27c1d65c9b07.jpg@webp",
       "season": "2026年秋",
       "url": "https://annict.com/works/16294"
+    },
+    {
+      "id": "17229",
+      "title": "転生ゴブリンだけど質問ある？",
+      "image": "https://image.annict.com/-iH482RrJpwwN5tW2R3ug0gZbbuVQs0-Slx1MnSUu2U/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13950/image/master-62669f8f8d9062edd5040b7376a092da.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/17229"
     },
     {
       "id": "17818",
@@ -144,6 +186,13 @@
       "url": "https://annict.com/works/17132"
     },
     {
+      "id": "17295",
+      "title": "TANK CHAIR-戦車椅子-",
+      "image": "https://image.annict.com/kuzXwVnIn9O3yoS-nokuolfgkCOvVP682xCyUd50CRw/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14024/image/master-6aae1458d11c2e52bef6df7306027e25.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/17295"
+    },
+    {
       "id": "17636",
       "title": "獣王武神ダンデヴァイン",
       "image": "https://image.annict.com/Dg6MIb38iRayOcyef2Fw5Lq9du5ZFseHfsw3aWla1iU/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14338/image/master-1e307cf8c55c18454c17f670a03817f2.jpg@webp",
@@ -165,6 +214,13 @@
       "url": "https://annict.com/works/17547"
     },
     {
+      "id": "16295",
+      "title": "朱色の仮面",
+      "image": "https://image.annict.com/2KtUhATXNm9xud-WrjgKW8V8aRHB1FbcPXJXuw2xGDg/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12995/image/master-b1fd6a566bf9632f4c39f7cd9a7288a1.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/16295"
+    },
+    {
       "id": "17039",
       "title": "装甲騎兵ボトムズ 灰色の魔女",
       "image": "https://image.annict.com/wVdLNpMS8-_UPVNx7Se81u1Npxa_hKtE09EUUggjWBo/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13731/image/master-6e9c726b5c869402a7baf196ea3dbcc8.jpg@webp",
@@ -184,6 +240,13 @@
       "image": "https://image.annict.com/YmE5BiC9MfWiUP4n1YfeZRkYihCuQPstQ15tei6fs0Q/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13760/image/master-526c4cf4fdce1808e3abc606d895fb4a.jpg@webp",
       "season": "2026年秋",
       "url": "https://annict.com/works/17071"
+    },
+    {
+      "id": "16593",
+      "title": "ホテル・インヒューマンズ 第2期",
+      "image": "https://image.annict.com/t--z45ZXkrOP5MHab1qZnEdgKWtTbSQx2IGsdZ7HarA/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13253/image/master-79986c4aba97c66e42091e628fa3213f.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/16593"
     },
     {
       "id": "17556",
@@ -324,6 +387,13 @@
       "image": "https://image.annict.com/UMUnup4Q4uc_0JJGRaaKZuDBgDrPUrpmLKCgFH7qs84/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13504/image/master-38a1bb436c9e9ac578b7196bbcde7a5c.jpg@webp",
       "season": "2026年夏",
       "url": "https://annict.com/works/16856"
+    },
+    {
+      "id": "13889",
+      "title": "追放された転生重騎士はゲーム知識で無双する",
+      "image": "https://image.annict.com/K2Jih8eFBsp7qgHuyZ_yoXUMl3Vkq6b5vFsvPSTnKj4/s:220:293/plain/s3://annict-user-contents/shrine/workimage/10716/image/master-1e65182ee5bc216ca9185772f53d64d8.jpg@webp",
+      "season": "2026年夏",
+      "url": "https://annict.com/works/13889"
     },
     {
       "id": "16606",
@@ -1432,18 +1502,18 @@
       "url": "https://annict.com/works/16835"
     },
     {
-      "id": "17318",
-      "title": "Mr.War -最強の元軍人-",
-      "image": "https://image.annict.com/iayrQst9nMv_cxlLR791knfSzD0GHyXNztrk6Y3c6fs/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14044/image/master-defe7c5f0378970a14d6921254f05774.jpg@webp",
-      "season": "2026年冬",
-      "url": "https://annict.com/works/17318"
-    },
-    {
       "id": "17319",
       "title": "心臓に復讐を誓って",
       "image": "https://image.annict.com/CZiew1Cy24jtMcKPFdW0_6VIatQgwYjD-sBP4vTBZxI/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14045/image/master-fa6f8c0c35b4289593eaf201034ab915.jpg@webp",
       "season": "2026年冬",
       "url": "https://annict.com/works/17319"
+    },
+    {
+      "id": "17318",
+      "title": "Mr.War -最強の元軍人-",
+      "image": "https://image.annict.com/iayrQst9nMv_cxlLR791knfSzD0GHyXNztrk6Y3c6fs/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14044/image/master-defe7c5f0378970a14d6921254f05774.jpg@webp",
+      "season": "2026年冬",
+      "url": "https://annict.com/works/17318"
     },
     {
       "id": "14333",
@@ -1887,18 +1957,18 @@
       "url": "https://annict.com/works/13604"
     },
     {
-      "id": "11307",
-      "title": "公女殿下の家庭教師",
-      "image": "https://image.annict.com/O0KO_VnkrIW3yPgYuuskqG81c9VwDDIomORzg31_ykY/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11404/image/master-1779a0b3a68df8602935b1849656d1e1.jpg@webp",
-      "season": "2025年夏",
-      "url": "https://annict.com/works/11307"
-    },
-    {
       "id": "13809",
       "title": "雨と君と",
       "image": "https://image.annict.com/t2E34F3LDwYq3MMSOtcEocNFGxv4K2e0LSudjN2Tzlk/s:220:293/plain/s3://annict-user-contents/shrine/workimage/10621/image/master-6b120d1ea4586b44b0bdfcb182b0a063.jpg@webp",
       "season": "2025年夏",
       "url": "https://annict.com/works/13809"
+    },
+    {
+      "id": "11307",
+      "title": "公女殿下の家庭教師",
+      "image": "https://image.annict.com/O0KO_VnkrIW3yPgYuuskqG81c9VwDDIomORzg31_ykY/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11404/image/master-1779a0b3a68df8602935b1849656d1e1.jpg@webp",
+      "season": "2025年夏",
+      "url": "https://annict.com/works/11307"
     },
     {
       "id": "10353",
@@ -2020,18 +2090,18 @@
       "url": "https://annict.com/works/15000"
     },
     {
-      "id": "15292",
-      "title": "気絶勇者と暗殺姫",
-      "image": "https://image.annict.com/-VCd-x8aDlj-snQ0lICv2j8drc1lvjw8J7xATgF9Mws/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11915/image/master-b452cab8948db856e61bbd3b41fed83a.jpg@webp",
-      "season": "2025年夏",
-      "url": "https://annict.com/works/15292"
-    },
-    {
       "id": "15528",
       "title": "ブスに花束を。",
       "image": "https://image.annict.com/klORQ0XDDTKnkNUCqg9blS4mclh9w-Pc8nG0Z3_OIZU/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12141/image/master-599aa92bf39b32c407750dc70d77f00b.jpg@webp",
       "season": "2025年夏",
       "url": "https://annict.com/works/15528"
+    },
+    {
+      "id": "15292",
+      "title": "気絶勇者と暗殺姫",
+      "image": "https://image.annict.com/-VCd-x8aDlj-snQ0lICv2j8drc1lvjw8J7xATgF9Mws/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11915/image/master-b452cab8948db856e61bbd3b41fed83a.jpg@webp",
+      "season": "2025年夏",
+      "url": "https://annict.com/works/15292"
     },
     {
       "id": "14605",
@@ -2559,18 +2629,18 @@
       "url": "https://annict.com/works/13710"
     },
     {
-      "id": "14785",
-      "title": "RINGING FATE",
-      "image": "https://image.annict.com/1RzsrzGm7qiVCiO22K0Hk6m0LWauV9VqDlOddi0tyaQ/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11356/image/master-459e0dcabc90a6e2e955c56173f7b7be.jpg@webp",
-      "season": "2025年冬",
-      "url": "https://annict.com/works/14785"
-    },
-    {
       "id": "14897",
       "title": "ツインズひなひま",
       "image": "https://image.annict.com/Io38x1c1owV78DgV7fsxcZFem5NV1eo64NPRhJyhmh4/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11527/image/master-cf57bb943bbdcd1b84c70b1449023dd6.jpg@webp",
       "season": "2025年冬",
       "url": "https://annict.com/works/14897"
+    },
+    {
+      "id": "14785",
+      "title": "RINGING FATE",
+      "image": "https://image.annict.com/1RzsrzGm7qiVCiO22K0Hk6m0LWauV9VqDlOddi0tyaQ/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11356/image/master-459e0dcabc90a6e2e955c56173f7b7be.jpg@webp",
+      "season": "2025年冬",
+      "url": "https://annict.com/works/14785"
     },
     {
       "id": "10596",

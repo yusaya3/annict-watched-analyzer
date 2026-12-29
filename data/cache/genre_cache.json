@@ -166657,5 +166657,327 @@
     "studios": [
       "Passione"
     ]
+  },
+  "#ゾンビさがしてます": {
+    "genres": [
+      "Action",
+      "Comedy",
+      "Horror",
+      "Mystery",
+      "Supernatural"
+    ],
+    "tags": [
+      {
+        "name": "Zombie",
+        "rank": 91
+      },
+      {
+        "name": "Post-Apocalyptic",
+        "rank": 90
+      },
+      {
+        "name": "Travel",
+        "rank": 85
+      },
+      {
+        "name": "Female Protagonist",
+        "rank": 82
+      },
+      {
+        "name": "Urban",
+        "rank": 80
+      },
+      {
+        "name": "Survival",
+        "rank": 80
+      },
+      {
+        "name": "Cute Girls Doing Cute Things",
+        "rank": 74
+      },
+      {
+        "name": "Primarily Female Cast",
+        "rank": 70
+      },
+      {
+        "name": "Tomboy",
+        "rank": 65
+      },
+      {
+        "name": "Tanned Skin",
+        "rank": 60
+      },
+      {
+        "name": "CGI",
+        "rank": 56
+      },
+      {
+        "name": "Cars",
+        "rank": 53
+      },
+      {
+        "name": "Shounen",
+        "rank": 52
+      },
+      {
+        "name": "Gyaru",
+        "rank": 48
+      },
+      {
+        "name": "Fashion",
+        "rank": 40
+      },
+      {
+        "name": "Archery",
+        "rank": 40
+      },
+      {
+        "name": "Coming of Age",
+        "rank": 40
+      },
+      {
+        "name": "Gore",
+        "rank": 36
+      }
+    ],
+    "studios": [
+      "スタジオコメット"
+    ]
+  },
+  "信者ゼロの女神サマと始める異世界攻略": {
+    "genres": [
+      "Adventure",
+      "Fantasy"
+    ],
+    "tags": [
+      {
+        "name": "Isekai",
+        "rank": 88
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 80
+      },
+      {
+        "name": "Gods",
+        "rank": 72
+      },
+      {
+        "name": "Magic",
+        "rank": 65
+      },
+      {
+        "name": "Female Harem",
+        "rank": 50
+      },
+      {
+        "name": "Dungeon",
+        "rank": 20
+      },
+      {
+        "name": "Elf",
+        "rank": 20
+      },
+      {
+        "name": "Monster Girl",
+        "rank": 20
+      },
+      {
+        "name": "Kemonomimi",
+        "rank": 20
+      },
+      {
+        "name": "Love Triangle",
+        "rank": 20
+      },
+      {
+        "name": "Slapstick",
+        "rank": 20
+      },
+      {
+        "name": "Seinen",
+        "rank": 20
+      },
+      {
+        "name": "Demons",
+        "rank": 20
+      }
+    ],
+    "studios": [
+      "HORNETS"
+    ]
+  },
+  "超巡！超条先輩": {
+    "genres": [
+      "Comedy",
+      "Slice of Life"
+    ],
+    "tags": [
+      {
+        "name": "Super Power",
+        "rank": 84
+      },
+      {
+        "name": "Police",
+        "rank": 84
+      },
+      {
+        "name": "Shounen",
+        "rank": 80
+      },
+      {
+        "name": "Primarily Adult Cast",
+        "rank": 68
+      },
+      {
+        "name": "Real Robot",
+        "rank": 60
+      },
+      {
+        "name": "Parody",
+        "rank": 56
+      },
+      {
+        "name": "Meta",
+        "rank": 50
+      },
+      {
+        "name": "Surreal Comedy",
+        "rank": 40
+      },
+      {
+        "name": "Urban",
+        "rank": 33
+      }
+    ],
+    "studios": [
+      "ARVO ANIMATION"
+    ]
+  },
+  "転生ゴブリンだけど質問ある？": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Drama",
+      "Fantasy",
+      "Romance"
+    ],
+    "tags": [
+      {
+        "name": "Goblin",
+        "rank": 100
+      },
+      {
+        "name": "Reincarnation",
+        "rank": 84
+      },
+      {
+        "name": "Isekai",
+        "rank": 80
+      },
+      {
+        "name": "Female Harem",
+        "rank": 68
+      },
+      {
+        "name": "Magic",
+        "rank": 60
+      },
+      {
+        "name": "Nudity",
+        "rank": 20
+      },
+      {
+        "name": "Seinen",
+        "rank": 20
+      }
+    ],
+    "studios": [
+      "BAKKKA"
+    ]
+  },
+  "朱色の仮面": {
+    "genres": [
+      "Action",
+      "Drama",
+      "Supernatural"
+    ],
+    "tags": [
+      {
+        "name": "Seinen",
+        "rank": 75
+      },
+      {
+        "name": "Curses",
+        "rank": 66
+      },
+      {
+        "name": "Magic",
+        "rank": 50
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 46
+      },
+      {
+        "name": "Gore",
+        "rank": 20
+      },
+      {
+        "name": "Cult",
+        "rank": 20
+      },
+      {
+        "name": "Orphan",
+        "rank": 20
+      }
+    ],
+    "studios": [
+      "100studio"
+    ]
+  },
+  "ホテル・インヒューマンズ 第2期": {
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "tags": [
+      {
+        "name": "Episodic",
+        "rank": 79
+      },
+      {
+        "name": "Inn",
+        "rank": 73
+      },
+      {
+        "name": "Crime",
+        "rank": 73
+      },
+      {
+        "name": "Work",
+        "rank": 73
+      },
+      {
+        "name": "Assassins",
+        "rank": 66
+      },
+      {
+        "name": "Guns",
+        "rank": 50
+      },
+      {
+        "name": "Female Protagonist",
+        "rank": 50
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 50
+      }
+    ],
+    "studios": [
+      "Bridge"
+    ]
   }
 }

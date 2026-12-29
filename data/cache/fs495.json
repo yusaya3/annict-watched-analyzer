@@ -1,7 +1,7 @@
 {
   "username": "fs495",
-  "fetchedAt": "2026-12-27T22:45:56.292Z",
-  "count": 815,
+  "fetchedAt": "2026-12-29T02:08:59.578Z",
+  "count": 816,
   "animes": [
     {
       "id": "16290",
@@ -58,6 +58,13 @@
       "image": "https://image.annict.com/t3k8gBsTEKWfo9HMmVjTfq3hYRJsoR9LupzShpo3obw/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12213/image/master-ab400cdb61076297e9fb5205dec10c65.jpg@webp",
       "season": "2026年秋",
       "url": "https://annict.com/works/15600"
+    },
+    {
+      "id": "17025",
+      "title": "信者ゼロの女神サマと始める異世界攻略",
+      "image": "https://image.annict.com/22ZI27erD--a-psPu16m3J2ezfI0pT5pjAXsTZgTQzc/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13715/image/master-ce1175e457b51bd3c916d05ef90d0ccd.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/17025"
     },
     {
       "id": "16646",
