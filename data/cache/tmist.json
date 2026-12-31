@@ -1,7 +1,7 @@
 {
   "username": "tmist",
-  "fetchedAt": "2026-12-31T00:16:54.391Z",
-  "count": 547,
+  "fetchedAt": "2026-12-31T23:59:04.961Z",
+  "count": 550,
   "animes": [
     {
       "id": "16290",
@@ -9,6 +9,13 @@
       "image": "https://image.annict.com/S_yJtv6c-KXQQ0yxBcps1yqGlOOijr7vOzDpTnDJXnk/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12990/image/master-7f461413c4cac404418482251d2900ee.jpg@webp",
       "season": "2026年秋",
       "url": "https://annict.com/works/16290"
+    },
+    {
+      "id": "15941",
+      "title": "生徒会にも穴はある！",
+      "image": "https://image.annict.com/t_FvLt-dczjc2yERsaIRqbbU-mD7Yp3UWXMZeM01RcE/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12535/image/master-5d104400ff9a85e675ee883703612da5.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/15941"
     },
     {
       "id": "17053",
@@ -37,6 +44,13 @@
       "image": "https://image.annict.com/z1dscIJVvieMXUV_XhAtzGAxqYGy_-v2g3_U1fX5qQY/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13778/image/master-174e73d730d79c2938800951775c82e7.jpg@webp",
       "season": "2026年秋",
       "url": "https://annict.com/works/17089"
+    },
+    {
+      "id": "16602",
+      "title": "てつりょー！meet with 鉄道むすめ",
+      "image": "https://image.annict.com/wkh6kDOSqROr5DMMI0objmpj-1Q8BhMcU34GK5WBpBU/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13258/image/master-4dc7b1a38c0c54f3a2d2e680bc386fd8.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/16602"
     },
     {
       "id": "17108",
@@ -86,6 +100,13 @@
       "image": "https://image.annict.com/wVdLNpMS8-_UPVNx7Se81u1Npxa_hKtE09EUUggjWBo/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13731/image/master-6e9c726b5c869402a7baf196ea3dbcc8.jpg@webp",
       "season": "2026年秋",
       "url": "https://annict.com/works/17039"
+    },
+    {
+      "id": "13731",
+      "title": "DARK MACHINE THE ANIMATION",
+      "image": "https://image.annict.com/3miic9HvCBWk64ZQifFAIg6G6X0c_6XJ4YPAjR36ZS4/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13387/image/master-b308138ab792a18b933971a12fb2704f.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/13731"
     },
     {
       "id": "18425",
@@ -1362,18 +1383,18 @@
       "url": "https://annict.com/works/12566"
     },
     {
-      "id": "14785",
-      "title": "RINGING FATE",
-      "image": "https://image.annict.com/1RzsrzGm7qiVCiO22K0Hk6m0LWauV9VqDlOddi0tyaQ/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11356/image/master-459e0dcabc90a6e2e955c56173f7b7be.jpg@webp",
-      "season": "2025年冬",
-      "url": "https://annict.com/works/14785"
-    },
-    {
       "id": "14897",
       "title": "ツインズひなひま",
       "image": "https://image.annict.com/Io38x1c1owV78DgV7fsxcZFem5NV1eo64NPRhJyhmh4/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11527/image/master-cf57bb943bbdcd1b84c70b1449023dd6.jpg@webp",
       "season": "2025年冬",
       "url": "https://annict.com/works/14897"
+    },
+    {
+      "id": "14785",
+      "title": "RINGING FATE",
+      "image": "https://image.annict.com/1RzsrzGm7qiVCiO22K0Hk6m0LWauV9VqDlOddi0tyaQ/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11356/image/master-459e0dcabc90a6e2e955c56173f7b7be.jpg@webp",
+      "season": "2025年冬",
+      "url": "https://annict.com/works/14785"
     },
     {
       "id": "10074",

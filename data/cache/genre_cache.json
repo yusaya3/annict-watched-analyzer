@@ -167125,5 +167125,94 @@
     "studios": [
       "feel."
     ]
+  },
+  "紫禁・御猫房〜紫禁城猫警備室〜": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "tags": [
+      {
+        "name": "Anthropomorphism",
+        "rank": 50
+      },
+      {
+        "name": "Gender Bending",
+        "rank": 20
+      },
+      {
+        "name": "Martial Arts",
+        "rank": 20
+      },
+      {
+        "name": "Historical",
+        "rank": 20
+      }
+    ],
+    "studios": [
+      "Colored Pencil Animation"
+    ]
+  },
+  "Battle Spirits [Re] 絶界の空": {
+    "genres": [
+      "Action",
+      "Fantasy"
+    ],
+    "tags": [
+      {
+        "name": "Card Battle",
+        "rank": 79
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 60
+      },
+      {
+        "name": "CGI",
+        "rank": 60
+      }
+    ],
+    "studios": [
+      "BN Pictures"
+    ]
+  },
+  "探偵はもう、死んでいる。Season2": {
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Mystery",
+      "Romance",
+      "Supernatural"
+    ],
+    "tags": [
+      {
+        "name": "Heterosexual",
+        "rank": 73
+      },
+      {
+        "name": "Detective",
+        "rank": 72
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 66
+      },
+      {
+        "name": "Aliens",
+        "rank": 50
+      },
+      {
+        "name": "Female Protagonist",
+        "rank": 50
+      },
+      {
+        "name": "Idol",
+        "rank": 20
+      }
+    ],
+    "studios": [
+      "ENGI"
+    ]
   }
 }

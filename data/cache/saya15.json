@@ -1,7 +1,7 @@
 {
   "username": "saya15",
-  "fetchedAt": "2026-12-31T00:16:33.836Z",
-  "count": 829,
+  "fetchedAt": "2026-12-31T23:58:43.775Z",
+  "count": 831,
   "animes": [
     {
       "id": "16290",
@@ -109,6 +109,13 @@
       "url": "https://annict.com/works/16294"
     },
     {
+      "id": "16906",
+      "title": "野生のラスボスが現れた！ 第2期",
+      "image": "https://image.annict.com/7DSsC-MwWsmO_9so16dR8VMP8QrUrtBVpESCQXxNeXM/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13557/image/master-8cff8f837a3c773a23984f6a9ca86c24.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/16906"
+    },
+    {
       "id": "16454",
       "title": "BanG Dream! Ave Mujica prima aurora",
       "image": "https://image.annict.com/HRL2v_aBUq1_ncMccZy7cMu4PG89wlU7Oh5JTqqmoy8/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13721/image/master-732a8b5a667c048bb3e3a7f7e8fa8949.jpg@webp",
@@ -128,6 +135,13 @@
       "image": "https://image.annict.com/wVdLNpMS8-_UPVNx7Se81u1Npxa_hKtE09EUUggjWBo/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13731/image/master-6e9c726b5c869402a7baf196ea3dbcc8.jpg@webp",
       "season": "2026年秋",
       "url": "https://annict.com/works/17039"
+    },
+    {
+      "id": "13731",
+      "title": "DARK MACHINE THE ANIMATION",
+      "image": "https://image.annict.com/3miic9HvCBWk64ZQifFAIg6G6X0c_6XJ4YPAjR36ZS4/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13387/image/master-b308138ab792a18b933971a12fb2704f.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/13731"
     },
     {
       "id": "12433",
