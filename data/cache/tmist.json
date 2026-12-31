@@ -1,7 +1,7 @@
 {
   "username": "tmist",
-  "fetchedAt": "2026-12-29T02:09:04.771Z",
-  "count": 543,
+  "fetchedAt": "2026-12-31T00:16:54.391Z",
+  "count": 547,
   "animes": [
     {
       "id": "16290",
@@ -25,6 +25,20 @@
       "url": "https://annict.com/works/9236"
     },
     {
+      "id": "17298",
+      "title": "塩対応の佐藤さんが俺にだけ甘い",
+      "image": "https://image.annict.com/9EAjPcAK1pCSD2o8R4GyM5qiXYUlsPp5bxK4s0gSm1o/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14027/image/master-64057107f92ff28a4aa3c235fefa6cc9.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/17298"
+    },
+    {
+      "id": "17089",
+      "title": "どうも、好きな人に惚れ薬を依頼された魔女です。",
+      "image": "https://image.annict.com/z1dscIJVvieMXUV_XhAtzGAxqYGy_-v2g3_U1fX5qQY/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13778/image/master-174e73d730d79c2938800951775c82e7.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/17089"
+    },
+    {
       "id": "17108",
       "title": "どこよりも遠い場所にいる君へ",
       "image": "https://image.annict.com/jFys4qcRUD0TQJ_8JhbydyZ9zmbQOXsl20Tr4_y8Qvw/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13803/image/master-4081cccdb0641bc8dc9f3d22028152d3.jpg@webp",
@@ -46,11 +60,25 @@
       "url": "https://annict.com/works/17314"
     },
     {
+      "id": "16635",
+      "title": "超巡！超条先輩",
+      "image": "https://image.annict.com/vDmDPtzMVG4F5rAMoRp8avUWkbttzRlDtb9fnUjXljs/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13283/image/master-0c6e1a8f9abc9d7f8a973b7cf6cacbaf.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/16635"
+    },
+    {
       "id": "16294",
       "title": "GROTESQQQUE -グロテスク-",
       "image": "https://image.annict.com/P-ibcUW112ITRCJa5LGNUuJZvgzmd77G5QvcMSkWsLs/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14817/image/master-56ce3f39ed76a7bc30ba27c1d65c9b07.jpg@webp",
       "season": "2026年秋",
       "url": "https://annict.com/works/16294"
+    },
+    {
+      "id": "17813",
+      "title": "魔法の姉妹ルルットリリィ 第2クール",
+      "image": "https://image.annict.com/gS8RJrBc9_LnsrIyBfiB6pDkm58W5m5707mIPaHPO9I/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14540/image/master-5ef973bd9479da5e442f806e7181db45.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/17813"
     },
     {
       "id": "17039",
@@ -1572,18 +1600,18 @@
       "url": "https://annict.com/works/9754"
     },
     {
-      "id": "11084",
-      "title": "ダンジョンの中のひと",
-      "image": "https://image.annict.com/FUdQBMAuSDbStKIl02d9nQPJSwtbqWTSGtUHr7mmG90/s:220:293/plain/s3://annict-user-contents/shrine/workimage/9326/image/master-12171b489e16745fd7eff8a9b1d82c76.jpg@webp",
-      "season": "2024年夏",
-      "url": "https://annict.com/works/11084"
-    },
-    {
       "id": "10624",
       "title": "先輩はおとこのこ",
       "image": "https://image.annict.com/6GAyeZBwZsajQMXClBzBQe5Jh8H0vbK1fpWDDdiVVN0/s:220:293/plain/s3://annict-user-contents/shrine/workimage/7154/image/master-783599fef1e33a083d0c463e0554d2c3.jpg@webp",
       "season": "2024年夏",
       "url": "https://annict.com/works/10624"
+    },
+    {
+      "id": "11084",
+      "title": "ダンジョンの中のひと",
+      "image": "https://image.annict.com/FUdQBMAuSDbStKIl02d9nQPJSwtbqWTSGtUHr7mmG90/s:220:293/plain/s3://annict-user-contents/shrine/workimage/9326/image/master-12171b489e16745fd7eff8a9b1d82c76.jpg@webp",
+      "season": "2024年夏",
+      "url": "https://annict.com/works/11084"
     },
     {
       "id": "12776",

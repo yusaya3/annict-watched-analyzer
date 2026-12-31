@@ -1,7 +1,7 @@
 {
   "username": "saya15",
-  "fetchedAt": "2026-12-29T02:08:42.017Z",
-  "count": 828,
+  "fetchedAt": "2026-12-31T00:16:33.836Z",
+  "count": 829,
   "animes": [
     {
       "id": "16290",
@@ -58,6 +58,13 @@
       "image": "https://image.annict.com/3Sah1yB3D5eLvqjdYRIbdExSeTEEFdTymyZ2c7U8_f4/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11534/image/master-9e1a470782727ca42431a3c6f11a192a.jpg@webp",
       "season": "2026年秋",
       "url": "https://annict.com/works/14903"
+    },
+    {
+      "id": "17367",
+      "title": "千歳くんはラムネ瓶のなか 第2クール",
+      "image": "https://image.annict.com/h8k_kUq7yKDlmp1fSSOvtZg12ES63aBz8erASQcAc6w/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14092/image/master-0f8e3aa9fc7fb471e12a5610e568274d.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/17367"
     },
     {
       "id": "17108",

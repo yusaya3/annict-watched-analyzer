@@ -1,7 +1,7 @@
 {
   "username": "hanu",
-  "fetchedAt": "2026-12-29T02:08:49.242Z",
-  "count": 625,
+  "fetchedAt": "2026-12-31T00:16:43.621Z",
+  "count": 628,
   "animes": [
     {
       "id": "15941",
@@ -86,6 +86,13 @@
       "image": "https://image.annict.com/tYagOeUwbdkB5Wl8Vq7Ul7rXZfTfF9_rwKOt0xLYGrQ/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13228/image/master-0fe8d5d9e96a3f85d9dc48e64c1a2221.jpg@webp",
       "season": "2026年秋",
       "url": "https://annict.com/works/16563"
+    },
+    {
+      "id": "17367",
+      "title": "千歳くんはラムネ瓶のなか 第2クール",
+      "image": "https://image.annict.com/h8k_kUq7yKDlmp1fSSOvtZg12ES63aBz8erASQcAc6w/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14092/image/master-0f8e3aa9fc7fb471e12a5610e568274d.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/17367"
     },
     {
       "id": "15285",
@@ -564,6 +571,13 @@
       "url": "https://annict.com/works/17147"
     },
     {
+      "id": "16808",
+      "title": "うちの弟どもがすみません",
+      "image": "https://image.annict.com/6bgOKx_K6vLEpzE4-kmbbuPNWNRE_8B-kpjEDCOnJxw/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13443/image/master-9855de52b282f3ae64998c0430116f4a.jpg@webp",
+      "season": "2026年夏",
+      "url": "https://annict.com/works/16808"
+    },
+    {
       "id": "15623",
       "title": "BLACK TORCH",
       "image": "https://image.annict.com/hBJUMrWVCqRaqJzWIS-rIE4pwnEudVm8H3fVS9TpNYg/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12239/image/master-ba4b80982eb78fbe1fbb7dd04d616729.jpg@webp",
@@ -597,6 +611,13 @@
       "image": "https://image.annict.com/-vr0jx2VNXBWrxJAu_1xDTKY5GZ7cbGIv3YuOJy09Z4/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14107/image/master-b785867c75db81f106eae3672fc5a428.jpg@webp",
       "season": "2026年夏",
       "url": "https://annict.com/works/17379"
+    },
+    {
+      "id": "17121",
+      "title": "天は赤い河のほとり",
+      "image": "https://image.annict.com/RijUiD70cEIKQPVpbxAjwXRqENJD1VDEJoSXNuvQcyc/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13810/image/master-96b2782e02b679582aed6772f12ae79d.jpg@webp",
+      "season": "2026年夏",
+      "url": "https://annict.com/works/17121"
     },
     {
       "id": "17192",
@@ -1502,18 +1523,18 @@
       "url": "https://annict.com/works/16835"
     },
     {
-      "id": "17319",
-      "title": "心臓に復讐を誓って",
-      "image": "https://image.annict.com/CZiew1Cy24jtMcKPFdW0_6VIatQgwYjD-sBP4vTBZxI/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14045/image/master-fa6f8c0c35b4289593eaf201034ab915.jpg@webp",
-      "season": "2026年冬",
-      "url": "https://annict.com/works/17319"
-    },
-    {
       "id": "17318",
       "title": "Mr.War -最強の元軍人-",
       "image": "https://image.annict.com/iayrQst9nMv_cxlLR791knfSzD0GHyXNztrk6Y3c6fs/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14044/image/master-defe7c5f0378970a14d6921254f05774.jpg@webp",
       "season": "2026年冬",
       "url": "https://annict.com/works/17318"
+    },
+    {
+      "id": "17319",
+      "title": "心臓に復讐を誓って",
+      "image": "https://image.annict.com/CZiew1Cy24jtMcKPFdW0_6VIatQgwYjD-sBP4vTBZxI/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14045/image/master-fa6f8c0c35b4289593eaf201034ab915.jpg@webp",
+      "season": "2026年冬",
+      "url": "https://annict.com/works/17319"
     },
     {
       "id": "14333",
@@ -1726,18 +1747,18 @@
       "url": "https://annict.com/works/16418"
     },
     {
-      "id": "15583",
-      "title": "さわらないで小手指くん",
-      "image": "https://image.annict.com/d0uepZ7_hi7pcSpQ08JaLCxi3V6V5aMAjFrh80WfNhk/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12195/image/master-f70a279b58a34c908f56d96f8a385242.jpg@webp",
-      "season": "2025年秋",
-      "url": "https://annict.com/works/15583"
-    },
-    {
       "id": "15109",
       "title": "キミと越えて恋になる",
       "image": "https://image.annict.com/Czw7J8qx3ywdd-8RlRpAm3qgAV88HfrITumdvgNivLI/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11776/image/master-98b72f0d42dc708a26b2b93afa7855ef.jpg@webp",
       "season": "2025年秋",
       "url": "https://annict.com/works/15109"
+    },
+    {
+      "id": "15583",
+      "title": "さわらないで小手指くん",
+      "image": "https://image.annict.com/d0uepZ7_hi7pcSpQ08JaLCxi3V6V5aMAjFrh80WfNhk/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12195/image/master-f70a279b58a34c908f56d96f8a385242.jpg@webp",
+      "season": "2025年秋",
+      "url": "https://annict.com/works/15583"
     },
     {
       "id": "15322",
@@ -1957,18 +1978,18 @@
       "url": "https://annict.com/works/13604"
     },
     {
-      "id": "13809",
-      "title": "雨と君と",
-      "image": "https://image.annict.com/t2E34F3LDwYq3MMSOtcEocNFGxv4K2e0LSudjN2Tzlk/s:220:293/plain/s3://annict-user-contents/shrine/workimage/10621/image/master-6b120d1ea4586b44b0bdfcb182b0a063.jpg@webp",
-      "season": "2025年夏",
-      "url": "https://annict.com/works/13809"
-    },
-    {
       "id": "11307",
       "title": "公女殿下の家庭教師",
       "image": "https://image.annict.com/O0KO_VnkrIW3yPgYuuskqG81c9VwDDIomORzg31_ykY/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11404/image/master-1779a0b3a68df8602935b1849656d1e1.jpg@webp",
       "season": "2025年夏",
       "url": "https://annict.com/works/11307"
+    },
+    {
+      "id": "13809",
+      "title": "雨と君と",
+      "image": "https://image.annict.com/t2E34F3LDwYq3MMSOtcEocNFGxv4K2e0LSudjN2Tzlk/s:220:293/plain/s3://annict-user-contents/shrine/workimage/10621/image/master-6b120d1ea4586b44b0bdfcb182b0a063.jpg@webp",
+      "season": "2025年夏",
+      "url": "https://annict.com/works/13809"
     },
     {
       "id": "10353",
@@ -1999,18 +2020,18 @@
       "url": "https://annict.com/works/12927"
     },
     {
-      "id": "13593",
-      "title": "クレバテス-魔獣の王と赤子と屍の勇者-",
-      "image": "https://image.annict.com/LvlcGvZAJcZc_Y2boHG3ExedcsO5fDnO8bJwA5tAVEA/s:220:293/plain/s3://annict-user-contents/shrine/workimage/10373/image/master-519dd3582bbd69361e57999ede7a7196.jpg@webp",
-      "season": "2025年夏",
-      "url": "https://annict.com/works/13593"
-    },
-    {
       "id": "13811",
       "title": "まったく最近の探偵ときたら",
       "image": "https://image.annict.com/wbyxzpFoxsuzLE_cTkOmUJS4ur713Hj5AgzJ83eAmJE/s:220:293/plain/s3://annict-user-contents/shrine/workimage/10622/image/master-6a4c3cccffb666993a4b1971e2b487d6.jpg@webp",
       "season": "2025年夏",
       "url": "https://annict.com/works/13811"
+    },
+    {
+      "id": "13593",
+      "title": "クレバテス-魔獣の王と赤子と屍の勇者-",
+      "image": "https://image.annict.com/LvlcGvZAJcZc_Y2boHG3ExedcsO5fDnO8bJwA5tAVEA/s:220:293/plain/s3://annict-user-contents/shrine/workimage/10373/image/master-519dd3582bbd69361e57999ede7a7196.jpg@webp",
+      "season": "2025年夏",
+      "url": "https://annict.com/works/13593"
     },
     {
       "id": "10986",
@@ -2629,18 +2650,18 @@
       "url": "https://annict.com/works/13710"
     },
     {
-      "id": "14897",
-      "title": "ツインズひなひま",
-      "image": "https://image.annict.com/Io38x1c1owV78DgV7fsxcZFem5NV1eo64NPRhJyhmh4/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11527/image/master-cf57bb943bbdcd1b84c70b1449023dd6.jpg@webp",
-      "season": "2025年冬",
-      "url": "https://annict.com/works/14897"
-    },
-    {
       "id": "14785",
       "title": "RINGING FATE",
       "image": "https://image.annict.com/1RzsrzGm7qiVCiO22K0Hk6m0LWauV9VqDlOddi0tyaQ/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11356/image/master-459e0dcabc90a6e2e955c56173f7b7be.jpg@webp",
       "season": "2025年冬",
       "url": "https://annict.com/works/14785"
+    },
+    {
+      "id": "14897",
+      "title": "ツインズひなひま",
+      "image": "https://image.annict.com/Io38x1c1owV78DgV7fsxcZFem5NV1eo64NPRhJyhmh4/s:220:293/plain/s3://annict-user-contents/shrine/workimage/11527/image/master-cf57bb943bbdcd1b84c70b1449023dd6.jpg@webp",
+      "season": "2025年冬",
+      "url": "https://annict.com/works/14897"
     },
     {
       "id": "10596",

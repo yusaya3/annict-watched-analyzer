@@ -166979,5 +166979,151 @@
     "studios": [
       "Bridge"
     ]
+  },
+  "魔法の姉妹ルルットリリィ 第2クール": {
+    "genres": [
+      "Mahou Shoujo",
+      "Music"
+    ],
+    "tags": [
+      {
+        "name": "Primarily Child Cast",
+        "rank": 100
+      },
+      {
+        "name": "Primarily Female Cast",
+        "rank": 100
+      },
+      {
+        "name": "Idol",
+        "rank": 80
+      },
+      {
+        "name": "Fairy",
+        "rank": 79
+      },
+      {
+        "name": "Spearplay",
+        "rank": 79
+      },
+      {
+        "name": "Urban",
+        "rank": 79
+      },
+      {
+        "name": "Urban Fantasy",
+        "rank": 79
+      },
+      {
+        "name": "Coming of Age",
+        "rank": 79
+      },
+      {
+        "name": "Henshin",
+        "rank": 79
+      },
+      {
+        "name": "Female Protagonist",
+        "rank": 79
+      },
+      {
+        "name": "Family Life",
+        "rank": 79
+      },
+      {
+        "name": "School",
+        "rank": 79
+      },
+      {
+        "name": "Magic",
+        "rank": 79
+      },
+      {
+        "name": "Kids",
+        "rank": 79
+      },
+      {
+        "name": "Primarily Teen Cast",
+        "rank": 73
+      },
+      {
+        "name": "Aliens",
+        "rank": 73
+      },
+      {
+        "name": "Coastal",
+        "rank": 60
+      },
+      {
+        "name": "Ships",
+        "rank": 40
+      }
+    ],
+    "studios": [
+      "ぴえろ"
+    ]
+  },
+  "千歳くんはラムネ瓶のなか 第2クール": {
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "tags": [
+      {
+        "name": "Primarily Teen Cast",
+        "rank": 98
+      },
+      {
+        "name": "School",
+        "rank": 97
+      },
+      {
+        "name": "Female Harem",
+        "rank": 93
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 86
+      },
+      {
+        "name": "Philosophy",
+        "rank": 82
+      },
+      {
+        "name": "Coming of Age",
+        "rank": 81
+      },
+      {
+        "name": "Shounen",
+        "rank": 60
+      },
+      {
+        "name": "Primarily Female Cast",
+        "rank": 60
+      },
+      {
+        "name": "Rehabilitation",
+        "rank": 56
+      },
+      {
+        "name": "Rural",
+        "rank": 51
+      },
+      {
+        "name": "Baseball",
+        "rank": 40
+      },
+      {
+        "name": "Basketball",
+        "rank": 33
+      },
+      {
+        "name": "Detective",
+        "rank": 20
+      }
+    ],
+    "studios": [
+      "feel."
+    ]
   }
 }
