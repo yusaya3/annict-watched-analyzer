@@ -1003,4 +1003,20 @@
     padding: 0.1rem 0.38rem;
     font-size: 0.66rem;
   }
+
+  .search-field {
+    min-width: 0;
+  }
+}
+
+/* モバイル・タッチデバイスで入力フォーカス時にブラウザが自動拡大（iOS Safari 16px未満ズーム）するのを防止 */
+@media (max-width: 1024px), (hover: none) and (pointer: coarse) {
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+  textarea,
+  select,
+  .input-text,
+  .input-clean,
+  .select-control {
+    font-size: 16px;
+  }
 }
