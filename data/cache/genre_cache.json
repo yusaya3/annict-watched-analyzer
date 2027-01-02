@@ -167214,5 +167214,77 @@
     "studios": [
       "ENGI"
     ]
+  },
+  "アオのハコ Season2": {
+    "genres": [
+      "Romance",
+      "Slice of Life",
+      "Sports"
+    ],
+    "tags": [
+      {
+        "name": "Primarily Teen Cast",
+        "rank": 94
+      },
+      {
+        "name": "Heterosexual",
+        "rank": 94
+      },
+      {
+        "name": "Athletics",
+        "rank": 92
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 84
+      },
+      {
+        "name": "School",
+        "rank": 82
+      },
+      {
+        "name": "Badminton",
+        "rank": 80
+      },
+      {
+        "name": "Iyashikei",
+        "rank": 77
+      },
+      {
+        "name": "Coming of Age",
+        "rank": 75
+      },
+      {
+        "name": "Basketball",
+        "rank": 70
+      },
+      {
+        "name": "Female Protagonist",
+        "rank": 66
+      },
+      {
+        "name": "School Club",
+        "rank": 66
+      },
+      {
+        "name": "Shounen",
+        "rank": 53
+      },
+      {
+        "name": "Unrequited Love",
+        "rank": 36
+      },
+      {
+        "name": "Acrobatics",
+        "rank": 35
+      },
+      {
+        "name": "Snowscape",
+        "rank": 30
+      }
+    ],
+    "studios": [
+      "Electric Circus"
+    ]
   }
 }

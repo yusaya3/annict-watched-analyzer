@@ -1,7 +1,7 @@
 {
   "username": "tmist",
-  "fetchedAt": "2026-12-31T23:59:04.961Z",
-  "count": 550,
+  "fetchedAt": "2027-01-02T00:26:28.139Z",
+  "count": 553,
   "animes": [
     {
       "id": "16290",
@@ -23,6 +23,13 @@
       "image": "https://image.annict.com/HGyLLBrYdVpn0BDdyM2tkxGtACd9_TESu2EkJRcl2JU/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13747/image/master-6693365674e145bda2038a04c8805348.jpg@webp",
       "season": "2026年秋",
       "url": "https://annict.com/works/17053"
+    },
+    {
+      "id": "15795",
+      "title": "アオのハコ Season2",
+      "image": "https://image.annict.com/cdozXewvUTlzZ8jhIVMy7n-pPl2nNVtpEuEwgERqE4w/s:220:293/plain/s3://annict-user-contents/shrine/workimage/12411/image/master-0a40ebcb966390a0e098b0076ecf606d.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/15795"
     },
     {
       "id": "9236",
@@ -53,6 +60,13 @@
       "url": "https://annict.com/works/16602"
     },
     {
+      "id": "16563",
+      "title": "#ゾンビさがしてます",
+      "image": "https://image.annict.com/tYagOeUwbdkB5Wl8Vq7Ul7rXZfTfF9_rwKOt0xLYGrQ/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13228/image/master-0fe8d5d9e96a3f85d9dc48e64c1a2221.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/16563"
+    },
+    {
       "id": "17108",
       "title": "どこよりも遠い場所にいる君へ",
       "image": "https://image.annict.com/jFys4qcRUD0TQJ_8JhbydyZ9zmbQOXsl20Tr4_y8Qvw/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13803/image/master-4081cccdb0641bc8dc9f3d22028152d3.jpg@webp",
@@ -74,18 +88,18 @@
       "url": "https://annict.com/works/17314"
     },
     {
-      "id": "16635",
-      "title": "超巡！超条先輩",
-      "image": "https://image.annict.com/vDmDPtzMVG4F5rAMoRp8avUWkbttzRlDtb9fnUjXljs/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13283/image/master-0c6e1a8f9abc9d7f8a973b7cf6cacbaf.jpg@webp",
-      "season": "2026年秋",
-      "url": "https://annict.com/works/16635"
-    },
-    {
       "id": "16294",
       "title": "GROTESQQQUE -グロテスク-",
       "image": "https://image.annict.com/P-ibcUW112ITRCJa5LGNUuJZvgzmd77G5QvcMSkWsLs/s:220:293/plain/s3://annict-user-contents/shrine/workimage/14817/image/master-56ce3f39ed76a7bc30ba27c1d65c9b07.jpg@webp",
       "season": "2026年秋",
       "url": "https://annict.com/works/16294"
+    },
+    {
+      "id": "16635",
+      "title": "超巡！超条先輩",
+      "image": "https://image.annict.com/vDmDPtzMVG4F5rAMoRp8avUWkbttzRlDtb9fnUjXljs/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13283/image/master-0c6e1a8f9abc9d7f8a973b7cf6cacbaf.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/16635"
     },
     {
       "id": "17813",
@@ -107,6 +121,13 @@
       "image": "https://image.annict.com/3miic9HvCBWk64ZQifFAIg6G6X0c_6XJ4YPAjR36ZS4/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13387/image/master-b308138ab792a18b933971a12fb2704f.jpg@webp",
       "season": "2026年秋",
       "url": "https://annict.com/works/13731"
+    },
+    {
+      "id": "15716",
+      "title": "Battle Spirits [Re] 絶界の空",
+      "image": "https://image.annict.com/p6uz5XSIGZLF-9kK9XdaGh1hWuANlu40AZNVsWGwJKo/s:220:293/plain/s3://annict-user-contents/shrine/workimage/13995/image/master-284906a09c230ce916bd99b00c9a68f9.jpg@webp",
+      "season": "2026年秋",
+      "url": "https://annict.com/works/15716"
     },
     {
       "id": "18425",

@@ -1,7 +1,7 @@
 {
   "username": "saya15",
-  "fetchedAt": "2026-12-31T23:58:43.775Z",
-  "count": 831,
+  "fetchedAt": "2027-01-02T00:26:11.938Z",
+  "count": 832,
   "animes": [
     {
       "id": "16290",
@@ -1766,6 +1766,13 @@
       "image": "https://image.annict.com/5ggMPRPSbEubbouY755ZPuS5hE_1gLMtnXfwvVzd440/s:220:293/plain/s3://annict-user-contents/shrine/workimage/6911/image/master-d49c6c19968ba2a3f5dc961e36e69d94.jpg@webp",
       "season": "2023年春",
       "url": "https://annict.com/works/10220"
+    },
+    {
+      "id": "9833",
+      "title": "異世界でチート能力を手にした俺は、現実世界をも無双する ～レベルアップは人生を変えた～",
+      "image": "https://image.annict.com/svrT3N6rjpysOkoMAlxZkOPXrde6xv4l_p2A3y9K1CI/s:220:293/plain/s3://annict-user-contents/shrine/workimage/6778/image/master-b26616c2eebbd151fee3b0bab8618426.jpg@webp",
+      "season": "2023年春",
+      "url": "https://annict.com/works/9833"
     },
     {
       "id": "9516",
